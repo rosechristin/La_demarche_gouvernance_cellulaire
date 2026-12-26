@@ -10,8 +10,6 @@ La démarche Gouvernance Cellulaire est définie dans ce document et déposée e
 
 Marque, logos et ce document sont en accès libre. Vous devez simplement inclure un lien vers https://gouvernancecellulaire.org/ quand vous l’utilisez.
 
-![image](https://github.com/user-attachments/assets/a12869c7-a063-4a99-b087-d63b3f64113f)
-
 # Table des matières 
 
 ### 1 Introduction
