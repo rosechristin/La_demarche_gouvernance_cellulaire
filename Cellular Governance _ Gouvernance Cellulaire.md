@@ -1,16 +1,16 @@
-# La démarche Gouvernance cellulaire version 3.4
- 
+# La démarche Gouvernance cellulaire version 3.5
+
 Construisez votre propre organisation avec une palette d’outils & une constitution repère.
 
+[**Vous pouvez proposer des améliorations ici**](https://github.com/rosechristin/La_demarche_gouvernance_cellulaire/issues) en créant une « issue » : https://github.com/rosechristin/La_demarche_gouvernance_cellulaire/issues
 
-**Vous pouvez proposer des améliorations ici** en créant une « issue » : https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire
+démarche gouvernance Cellulaire® est une marque déposée ainsi que gouvernance cellulaire® et les logos associés ([lien logo](https://user-images.githubusercontent.com/38285180/110956828-cb248c80-8329-11eb-982b-9c91dfeba4be.png))
 
-La démarche Gouvernance Cellulaire®, Gouvernance Cellulaire® et Cellular Governance® sont des marques déposées ainsi que les logos associés. [lien  logo](https://user-images.githubusercontent.com/38285180/110956828-cb248c80-8329-11eb-982b-9c91dfeba4be.png)
+La démarche Gouvernance Cellulaire est définie dans ce document et déposée en open source sur github.
 
-La démarche Gouvernance Cellulaire est définie dans ce document et déposée en open source sur github. 
-Marque, logos et ce document sont en accès libre.  Vous devez simplement inclure un lien vers https://gouvernancecellulaire.org/ quand vous l’utilisez.
+Marque, logos et ce document sont en accès libre. Vous devez simplement inclure un lien vers https://gouvernancecellulaire.org/ quand vous l’utilisez.
+
 ![image](https://github.com/user-attachments/assets/a12869c7-a063-4a99-b087-d63b3f64113f)
-
 
 # Table des matières 
 
