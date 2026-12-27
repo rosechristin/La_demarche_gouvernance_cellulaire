@@ -213,236 +213,122 @@ Nous n'avons pas d'investisseur financier en attente de contrepartie.
 
 # 2  Les principes fondamentaux
  
-### 2.1  L’efficacité-humaniste* & son autodiagnostic
+### 2.1 L’efficacité-humaniste* & son autodiagnostic
+
 *Des conditions pour que les décisions prises soient suivies d’effets.*
 
+<!-- Visuel de la diapositive 12 non reproduit : schéma de l’efficacité-humaniste et de son autodiagnostic.
+Dans le Markdown 3.4, une image existait à cet emplacement :
 ![image](https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire/assets/38285180/ee959be6-a164-4942-b62e-de34823b2b78)
+Légende 3.4 : Figure 2.1 L’efficacité-humaniste & son autodiagnostic. -->
 
-Figure 2.1 L’efficacité-humaniste & son autodiagnostic
+#### Intentions
 
-####  Intentions
-
-Créer des conditions pour que les décisions prises soient suivies d’effets et pour que les membres soient de plus en plus dynamisés au fil du temps (cf « Egrégore »).
+Créer des conditions pour que les décisions prises soient suivies d’effets et pour que les membres soient de plus en plus dynamisés au fil du temps (cf « Egrégore »).
 
 Concrètement, la démarche vise à agir ensemble en se stimulant mutuellement sans contraindre qui que ce soit excessivement : ni l’un à faire ce qui était attendu de lui par un/des autres, ni l’autre à subir que ce ne soit pas fait.
 
-####  Fonctionnement au quotidien
+#### Fonctionnement au quotidien
 
 Il nous paraît sain de nourrir
-- la cohésion et l’authenticité, (espace lien), 
+
+- la cohésion et l’authenticité, (espace lien),
 - l’adhésion à un projet commun qui résonne pour chacun (espace sens),
 - une organisation qui permette à chacun d’agir en auto-détermination et de se solliciter mutuellement (espace organisation).
 
-Pour cultiver cela au quotidien, deux éléments sont déterminants : 
-- donner l’opportunité à un collègue qui ne tient pas compte de certaines décisions de prendre du recul (cf « Pilotage de soi »),
-- tenir une tension avec une exigence décomplexée tant qu’une option nouvelle n’apparaît pas	(cf « Exigence de solidarité »).
+Pour cultiver cela au quotidien, deux éléments sont déterminants :
 
-####  Autodiagnostic
+- donner l’opportunité à un collègue qui ne tient pas compte de certaines décisions de prendre du recul (cf « Pilotage de soi »),
+- tenir une tension avec une exigence décomplexée tant qu’une option nouvelle n’apparaît pas (cf « Exigence de solidarité »).
 
-Le plus efficace pour démarrer nous semble de demander à l’équipe dans quel espace elle pense qu’elle a le plus à gagner. (espace lien, organisation ou sens). Si plusieurs dimensions sont retenues, il est pertinent de construire un plan d’action passant successivement par les trois dimensions. 
+#### Autodiagnostic
 
+Le plus efficace pour démarrer nous semble de demander à l’équipe dans quel espace elle pense qu’elle a le plus à gagner. (espace lien, organisation ou sens). Si plusieurs dimensions sont retenues, il est pertinent de construire un plan d’action passant successivement par les trois dimensions.
 
-En effet, nous avons observé que si l’autorité ou la « verticalité » manque, (cf « organisation »), l’équipe risque d’être attirée vers une exigence de la posture de l’autre (cf « espace organisation, choix, autonomie »).
+En effet, nous avons observé que si l’autorité ou la « verticalité » manque, (cf « organisation »), l’équipe risque d’être attirée vers une exigence de la posture de l’autre (cf « espace organisation, choix, autonomie »).
 La relation peut se dégrader au point d’amener une séparation pour incompatibilité relationnelle.
 Le collectif considérera que la personne n’avait pas la posture adéquate.
 
 (*) travail issu de l’œuvre de William Schutz sur l’Elément humain
 
-### 2.2 Estime de soi*
+### 2.2 Culture agir-apprendre
+
+<!-- Visuel de la diapositive 14 non reproduit : cycles Action, Perception, Apprentissages et Ré décision, avec « Retour d’expérience = TENSION » et « Ambition / Envie = TENSION ». -->
 
 #### Intention
 
-La démarche gouvernance cellulaire cherche à prendre soin de notre estime de Soi car nous pensons que 
+C’est dans l’action qu’on apprend, ce n’est jamais fini.
 
- - Quelqu’un avec une bonne estime de soi dispose d’une capacité d’ajustements inventifs face à la situation comme en relation.
- - Quelqu’un avec une estime de soi dégradée déclenche souvent des rigidités qui l’empêchent de s’adapter et l’aveuglent.
- - L’estime de soi est la première motivation à agir au travail selon William Schutz et une source de sérénité importante.
+L’objectif n’est pas de chercher « LA bonne » décision mais de s’accorder sur ce quoi faire dans la prochaine période.
 
-#### Fonctionnement de l'estime de soi
+Il est possible de prendre une nouvelle décision dès qu’une tension apparaît.
 
-Ma motivation grandit quand je me rapproche de la personne que je souhaiterais être.
+Le collectif a appris par la mise en œuvre de la décision précédente.
 
-Mon estime de moi est nourrie quand je me sens important, compétent et apprécié, tant par les autres qu’à mes propres yeux.
+#### Cycles
 
-Quand l’estime de soi se dégrade, nos comportements répétitifs négatifs apparaissent. Ils sont probablement liés à des peurs. 
+*L’action* quotidienne amène les personnes à *percevoir* ce qui est en train de se passer, à en tirer des *apprentissages*, à réfléchir et à choisir une nouvelle *décision*.
 
-La peur principale de ne pas être capable de faire face, les peurs secondaires sont d’être abandonné, humilié ou rejeté.
+Ce cycle se produit soit individuellement pour chacun dans ses rôles, soit par une demande vers un autre rôle, soit par une décision collective quand le sujet concerne tout le cercle).
 
-#### Responsabilités 
+Ces quatre phases se répètent sans début précis ni fin.
 
-l’organisme est responsable de créer les meilleures conditions possibles pour permettre cela. 
+#### Tension
 
-Chacun est responsable de percevoir son estime de soi et de mettre en place les actions nécessaires pour l’améliorer si besoin.
+La tension est ce qui apparaît dans les phases Perception et Apprentissages. Elle est soit désagréable si le résultat n’est pas celui qu’on attendait, soit motivante si le résultat permet d’aller plus loin. Dans les deux cas, la tension va être utilisée comme une tension pour mieux faire.
 
-(*) travail issu de l’œuvre de William Schutz sur l’Elément humain
+#### Posture
 
-### 2.3 Principe de choix - souveraineté 
+La posture consiste à ne pas sombrer dans la culture du blâme ou de la plainte en considérant que les problèmes viennent soit de mes collègues, soit de mon incompétence.
 
-#### Liberté 
+Elle vise à Agir au mieux même si ce n’est pas parfait, observer le résultat et améliorer.
 
-Chacun décide en son for intérieur des actions les plus pertinentes à mettre en place pour remplir ses rôles. Chacun décide en particulier de sa liste de priorisation, de sa présence dans une réunion ou ailleurs.
+### 2.3 Principe de liberté personnelle
+
+#### Liberté
+
+Chacun·e décide en son for intérieur des actions les plus pertinentes à mettre en place pour remplir ses rôles. Chacun·e décide en particulier de sa liste de priorisation, de sa présence dans une réunion ou ailleurs.
+
+Cette liberté n’est pas obligatoire, chacun·e peut demander à être guidé·e. La demande peut être faite au rôle pilotage, au cercle ou à tout autre rôle.
 
 #### Assumer
 
-Cette liberté est rendue possible par le fait que chacun assume les conséquences de ses choix, de son travail. Assumer signifie observer les résultats, percevoir les tensions présentes en soi et chez les autres, actualiser sa représentation des choses et décider de la suite. Assumer est aussi en lien avec le fait que le collectif va chercher des solutions ne passant pas par moi quand je ne réponds pas aux besoins.
+Cette liberté est rendue possible par le fait que Chacun·e assume les conséquences de ses choix, de son travail. Assumer signifie observer les résultats, percevoir les tensions présentes en soi et chez les autres, actualiser sa représentation des choses et décider de la suite. Assumer est aussi en lien avec le fait que le collectif va chercher des solutions ne passant pas par moi quand je ne réponds pas aux besoins.
 
 #### Sortie de rôle
 
-Il est possible de démissionner à tout moment d’un rôle. Il est également possible que le rôle soit affecté différemment à tout moment.
+Il est possible de démissionner à tout moment d’un rôle.
 
-Plus de réflexions [ici](https://www.youtube.com/watch?v=KtS1X0sqbQQ).
+Il est également possible que le rôle soit affecté différemment à tout moment (à quelqu’un d’autre, en complément ou en remplacement).
 
-### 2.4 Culture essai-apprentissage
+Plus de réflexions [ici](https://www.youtube.com/watch?v=KtS1X0sqbQQ)
 
-#### Intention 
-La logique de la décision par consentement est liée à la culture essai-apprentissage. L’objectif n’est pas de chercher « LA bonne » décision mais de s’accorder sur ce qui va être expérimenté dans la prochaine période.
-Il est possible de prendre une nouvelle décision dès qu’une tension apparaît.
-Le collectif est alors riche des enseignements apportés par la mise en œuvre de la décision précédente.
+### 2.4 Souveraineté et lien
 
-#### Cycles  
-L’action quotidienne amène les personnes à percevoir ce qui est en train de se passer , en tirer des enseignements ((apprentissages) puis à repérer comment ce pourrait être abordé d’une manière plus pertinente et enfin à choisir une décision (soit directement pour ceux qui sont dans leur rôle, soit par une demande vers un autre rôle, soit par une décision collective si le sujet est une redevabilité de tout le cercle).
+#### Souveraineté
 
-Ces quatre phases sont nommées Action/Perception/Apprentissages/Décision (on les retrouve dans la roue de Deming Plan/Do/Check/Act). Elles se répètent sans début précis ni fin.
+Fonctionner en souveraineté signifie que chacun est libre d’agir pour ses rôles, en choisissant ce qui lui paraît le plus pertinent.
 
-#### Tension 
-La tension est ce qui apparaît dans les phases Perception et Apprentissages. Elle est centrale pour établir une façon de travailler ensemble efficace et humaniste de manière continue
-
-#### Posture 
-La posture vise à ne pas sombrer dans la culture du blâme ou de la plainte en considérant que les problèmes viennent soit de mes collègues, soit de mon incompétence. Elle propose de considérer que « assumer ses responsabilités » consiste à décider comment ajuster en permanence son action avec lucidité.
-
-### 2.5  Responsabilité de Tension
-
-#### Responsabilité de membre 
-
-Chaque membre gouvernant a la responsabilité de ressentir les tensions qu’il éprouve entre la façon dont les choses se passent et la façon dont elles se passeraient selon son idéal.
-
-Il a également la responsabilité et le pouvoir de tenter de réduire ces tensions par ses autorités, ou par des demandes concrètes
-
-Une tension est une « tension vers » (envie) ou « tension par » (rejet).
-
-#### Responsabilité d'organisme 
-
-Pour réaliser sa raison d’être tout en prenant en compte les humains qui la composent, l'organisme a la responsabilité de mettre en œuvre des processus de travail et une organisation (organigrammes, règles et politiques) afin de :
-- préserver la liberté de chacun de s’orienter et de choisir (liberté),
-- considérer chaque personne et chaque élan comme ayant de la valeur (inclusion, égalité),
-- soutenir les tensions ressenties par les membres et de chercher une réponse (entraide, amour, fraternité).
-
-#### Tension de rôle 
-
-Les tensions de rôles amènent à réaliser son rôle au plus proche de son propre idéal.
-Elles entraînent une demande adressée à un rôle. Les relations de rôle à rôle ne se préoccupent pas de sensibilité ni de susceptibilité.
-
-#### Tension de personne 
-
-Quand des personnes sont touchées à l’occasion du travail inter-rôles, elles peuvent ressentir une tension personnelle. Celle-ci peut aboutir à une demande adressée à un rôle, à une personne ou à tout le cercle.
-
-Elle entraine par exemple une demande de régulation pour travailler la relation ou une demande de temps de sens pour approfondir un questionnement éthique, une réflexion de raison d'être, etc.
-
-##### Tension de cercle 
-
-La tension de cercle est relative directement à la réalisation des raisons d’être et redevabilités du cercle. Les actions demandées s’adressent :
-- soit au rôle lead,
-- soit à tous les membres du cercle,
-- soit au cercle en mode consentement dans une réunion dédiée.
-
-### 2.6 Non violence active 
-
-![image](https://github.com/user-attachments/assets/24a33219-e02f-425d-a1b2-13cc110bcc82)
-
-Figure 2.6 : Non violence active 
-
-#### Besoin d’agressivité créatrice  
-
-La gestion par tensions fait appel au courage de chaque membre gouvernant. 
-
-En effet, il a été dit, dans le principe de gestion par tension, que chaque membre gouvernant a la responsabilité de ressentir les décalages qu’il éprouve entre la façon dont les choses se passent et son idéal, puis de tenter de réduire ces écarts par ses autorités, ou par des demandes concrètes.
-
-Dans la relation interpersonnelle, cela demande de faire appel à une agressivité saine. 
-
-La perception de l’écart entre ce qu’il se passe et ce qu’on aurait voulu est fréquemment vécue comme une violence. 
-Une façon d’aggraver cette violence est d’attaquer les rôles dont l’action a déclenché un ressenti désagréable. 
-Une autre façon d’aggraver cette violence est de subir la douleur ou l’inconfort sans rien dire. 
-
-Eviter ces deux pièges du maintien de la violence passe par l’utilisation de l’agressivité ressentie. 
-L’agressivité est l’énergie d’action que l’on ressent à ce moment. 
-
-Proposition de la démarche gouvernance cellulaire 
-La démarche gouvernance cellulaire propose d’utiliser cette énergie d’action de manière saine en la transformant en demande adressée à un rôle de l’équipe. 
-
-En savoir plus sur la non-violence active [ici](https://bampenova.teachizy.fr/formations/respect-des-personnes).
-
-### 2.7 Responsabilités de membre gouvernant
-
-#### Soin de la relation 
-Quand un conflit semble prendre beaucoup d’intensité, chacun doit alerter les protagonistes en leur disant « Si j’étais à votre place j’aurais besoin d’une régulation ». Chacun est libre de décider s’il sollicite une régulation ou non. 
-
-#### Priorisation
-
-Chacun examine régulièrement les prochaines actions utiles à ses rôles et déclenche celle qui lui paraît apporter le plus. Il a autorité pour ce choix lié à ses rôles. Il ne peut pas exercer de contrôle sur un autre rôle.
-
-#### Suivi
-
-Chacun tient à jour un suivi des projets et actions à venir pour ses rôles. Il décide jusqu’où agir et quand s’arrêter parce que la journée est finie. Chacun assume les conséquences de ses choix :
-- sur le collectif en mode ajustement itératif,
-- sur ses rôles qui pourront, par exemple, être affectés différemment.
-
-#### Priorité de coopération   
-
-- Prendre en compte les demandes des autres membres (c’est-à-dire inscrire dans sa liste d’actions, pas exécuter immédiatement).
-- Si un membre le demande, participer à une réunion (sauf réunion de régulation qui n’a pas de sens si elle est imposée).
-- Décider de ses actions en fonction des priorités et stratégies du cercle.
-
-#### Transparence sur demande 
-
-- Projets et actions : partager tout projet ou action engagée.
-- Priorité relative : donner à voir son choix concernant l’ordre de priorité de ses projets et actions à venir.
-- Projections : fournir une date à laquelle seront probablement terminés ses projets et actions. Ce n’est pas un engagement qui lie 
-mais une estimation qui peut varier en fonction des imprévus.
-- Check-list et indicateurs : renseigner les check-list et indicateurs qui concernent ses rôles.
-
-### 2.8 Réciprocité 
-
-#### Exercice du pouvoir
-
-Le leadership tournant est systématisé par la gouvernance en mode rôles : chaque personne affectée à un rôle est leader de son rôle, tous les membres et collègues de l'organisme sont soumis aux décisions qu’elle prend dans l’exercice de ce rôle. 
-
-#### Groupe solidaire 
-
-Une équipe qui fonctionne en mode solidaire est plus saine et sécurisante pour ses membres.
-
-**La solidarité sera privilégiée comme ligne directrice utile.**
-
-#### Membre solitaire 
-
-Au sein d’un groupe, un membre agissant au bénéfice de ses intérêts personnels cumule des gains. Ce faisant, il met en danger le groupe.
-
-**La lucidité et la fermeté seront également privilégiées comme ligne directrice utile pour contrer de tels comportements.**
-
-Plus de réflexions [ici](https://youtu.be/ChkzJPO45qc?si=risyPFAKxP8KPz4m).
-
-### 2.9 Souveraineté et lien
-
-#### Souveraineté 
-Fonctionner en souveraineté signifie que chacun est libre d’agir pour ses rôles selon son discernement en choisissant ce qui lui semble le plus pertinent.
-
-L’avantage de la souveraineté est la responsabilisation qu’elle permet, la possibilité qu’elle offre à chacun d’opter pour ce qui lui paraît préférable, avec la créativité et la motivation qui peuvent en découler.
+L’avantage est la responsabilisation, la possibilité qu’à chacun d’opter pour ce qui lui paraît préférable, avec créativité et motivation.
 
 L’inconvénient de la souveraineté est l’indépendance : chacun peut agir selon ses souhaits sans prise en compte des collègues.
 
-#### Lien 
-L’émotion peut être accueillie et reconnue si elle est là. 
+#### Lien
 
-Fonctionner en lien nécessite d’entendre la position des collègues sur un sujet avant et après une décision. 
+L’émotion peut être accueillie et reconnue si elle est là.
 
-Ce peut être à l’occasion d’une sollicitation d’avis ou de l’expression d’une tension. 
+Fonctionner en lien nécessite d’entendre la position des collègues sur un sujet avant et après une décision.
 
-Connaître l’avis des collègues permet d’en tenir compte sans s’imposer de le suivre. 
+Ce peut être à l’occasion d’une sollicitation d’avis ou de l’expression d’une tension.
+
+Connaître l’avis des collègues permet d’en tenir compte sans s’imposer de le suivre.
 
 L’avantage du lien est que chacun peut se sentir entendu et important.
 
-L’inconvénient est le temps que cela prend et le risque que certains renoncent à ce qui leur semble pertinent par peur de déplaire. 
+L’inconvénient est le temps que cela prend et le risque que certains renoncent à ce qui leur semble pertinent par peur de déplaire.
 
 #### Souveraineté et lien
+
 Il s’agit de trouver le moyen de ne renoncer ni à sa souveraineté, ni à la qualité du lien.
 
 Toute la démarche gouvernance cellulaire vise cet équilibre subtil.
@@ -451,93 +337,13 @@ Chacun est déclaré souverain dans ses rôles et invité à fonctionner dans un
 
 La culture de travail se construit chemin faisant, en se mettant d’accord sur l’équilibre souveraineté/lien.
 
-### 2.10 distinction personne et rôle
-
-#### Intention
-Cet élément distingue les relations visées entre humains et entre rôles.
-
-Distinguer les rôles de notre personne permet de prendre soin de nous : nous ne sommes pas le résultat de notre travail. Si notre travail échoue, cela ne signifie pas que nous sommes incompétents mais que nous avons à agir différemment. 
-
-D’autre part, des conditions relationnelles pénibles peuvent épuiser même en situation de réussite. 
-Nos besoins en tant que rôle et en tant que personne sont différents dans la relation et parfois opposés. 
-
-#### Relation entre humain∙es
-En tant que personne, nous avons notre vécu, nos valeurs profondes. Selon les situations, des zones aveugles font que nous sommes plus ou moins capables, de décider avec du recul de notre attitude. 
-
-Nous avons besoin de relations où il est possible d’établir des liens humains suffisamment rassurants, dans lesquels nous nous sentons appréciés, importants et compétents. 
-
-La relation met l’accent sur **le prendre soin**. Des outils comme le « marcher-parler » peuvent soutenir cette démarche.
-
-#### Relation entre rôles
-En tant que rôle, pour assurer nos redevabilités, nous avons besoin que les autres accomplissent certaines tâches. 
-
-La distinction humain-rôle permet de s’adresser aux rôles tenus par des collègues sans craindre de déclencher leur susceptibilité (car les rôles n’ont pas de susceptibilité). 
-
-Nous avons besoin de relations où il est possible d’exprimer une demande claire et directe, ou de faire des propositions innovantes de manière décomplexée, sans se limiter
-
-La relation met l’accent sur **l’expression directe**, des outils comme le temps d’opération ou la décision par consentement sont aidants. 
-
-#### Proposition de la démarche  gouvernance cellulaire 
-Avec la démarche gouvernance cellulaire, l’humain et l’opérationnel sont pris en compte. 
-Les temps de régulation personnelles et les temps de régulation opérationnels sont planifiés à des moments distincts afin de ne pas tout mélanger.
-
-L’équilibre visé cherche à prendre soin du confort, des possibles douleurs et susceptibilités des personnes et ne pas laisser les égos vexés limiter la conduite des rôles.
-
-Des équipes qui déplorent une habitude de trop privilégier l'un des deux pourront choisir de modifier cet équilibre, par exemple en provocant un temps de palabre. 
-
-### 2.11  Egrégore d'équipe 
-
-#### Intention
-*Définition : l’égrégore est l’énergie de groupe constituée par les désirs des personnes unies dans un but commun*
-
-Cette énergie est motivante ou pesante. Elle est mouvante et adaptable.
-
-Elle amène à se connecter à ce qui est vivant, à repérer ce qui se dévitalise et à s’ajuster.
-
-#### Etapes favorables à la phase de lancement 
-
- - Rappel de l’objectif et des livrables
- - Construction du cadre de fonctionnement relationnel
- - Mise en lien humain (qui je suis en tant que personne)
- - Construction de l’égrégore d’équipe (Expression par chacun de ce qui le motive dans le projet et dans l’équipe)
- - Formalisation de nos ambitions/attendus de groupe, éventuellement de notre raison d’être
- - Clarification de nos rôles à l’intérieur du groupe de travail
- - Formalisation de notre fonctionnement (circuit des demandes mutuelles, processus de décision…)
-
-#### Process pour cultiver cette énergie d’équipe (exemples)
-
- - Expression de ce qui motive chacun dans l’équipe
- - Partage d’informations quand c’est nécessaire
- - Exprimer ses enjeux « ici et aujourd’hui » (personnels, de rôle, équipe, organisme, société, ou environnement)
- - Moment de « palabre », (soit un temps de parole sur un sujet de fond avec « bâton de parole »)
- - Eviter de déclencher des susceptibilités, et ne pas laisser les égos vexés dicter notre conduite
- - Affecter au moins un rôle pour chacun∙e, lui permettant de contribuer avec ses talents
- - Effectuer un tour de table, utiliser un photolangage
- - Moments informels de relation (les pauses sont des moments importants et productifs pour l’égrégore)
-
-### 2.12  Contentement 
-
-#### Se contenter 
-
-- L’idée est de faire de son mieux, individuellement et collectivement et d’apprendre à se contenter de ce « mieux ».
-- Je consens à une décision d’autrui parce que j’accueille que notre collectif (ou mon interlocuteur) en est là de son développement et non là où je voudrais qu’il soit. Je m’en contente.
-
-#### Se contenter est rendu possible par
-
-- Les boucles itératives : nous faisons de notre mieux dans l’instant, observons les résultats, ressentons une tension quand ils ne correspondent pas à l’idéal que nous cherchions, intégrons mieux le fonctionnement du monde, du collectif et de nous-même, devenons capable de décider de la suite.
-- L’alternative de l’autoritarisme : si je ne me contente pas de ce que nous faisons, je risque d’imposer involontairement mon option dans une prise de pouvoir sur les autres.
-
-#### Contentement 
-
-De cette discipline peut apparaître un contentement sain pour nous, humains.
-
-### 2.13 Frustration 
+### 2.5 Frustration
 
 #### Intention
 
 Clarifier notre rapport à la frustration.
 
-#### Rapport à la frustration   
+#### Rapport à la frustration
 
 Nous considérons inéluctable que de la frustration apparaisse au travail.
 La frustration est une tension vers ce qui correspondrait mieux à mon idéal.
@@ -547,12 +353,259 @@ Nous considérons une équipe performante du point de vue humain comme du point 
 - savoir la repérer, la nommer si besoin,
 - distinguer la frustration nécessitant une action de celle nécessitant un consentement.
 
-Nous considérons que cette capacité à composer avec la frustration varie selon les enjeux, les moments, les personnes. 
-Nous cherchons à vivre en paix avec ces variations tout en étant dans l’intention de cultiver un haut niveau de tolérance à la frustration grâce aux différents processus et réunions.
+Nous considérons que cette capacité à composer avec la frustration varie selon les enjeux, les moments, les personnes.
+Nous cherchons à vivre en paix avec ces variations tout en étant dans l’intention de cultiver un haut niveau de tolérance à la frustration grâce aux différents processus et temps de réunions.
 
-#### Bénéfice   
+#### Bénéfice
 
 La gestion d’un haut niveau de frustration aide à préserver la fluidité dans l’équipe et développe le bien-être et l’efficacité.
+
+### 2.6 Contentement
+
+#### Se contenter
+
+- L’idée est de faire de son mieux, individuellement et collectivement et d’apprendre à se contenter de ce « mieux ».
+- Je consens à une décision d’autrui parce que j’accueille que notre collectif (ou mon interlocuteur) en est là de son développement et non là où je voudrais qu’il soit. Je m’en contente.
+
+#### Se contenter est rendu possible par
+
+- Les boucles itératives : nous faisons de notre mieux dans l’instant, observons les résultats, ressentons une tension quand ils ne correspondent pas à l’idéal que nous cherchions, intégrons mieux le fonctionnement du monde, du collectif et de nous-même, devenons capable de décider de la suite.
+- L’alternative de l’autoritarisme : si je ne me contente pas de ce que nous faisons, je risque d’imposer involontairement mon option dans une prise de pouvoir sur les autres.
+
+#### Contentement
+
+De cette discipline peut apparaître un contentement sain pour nous, humains.
+
+### 2.7 Egrégore & lancement d’équipe
+
+#### Définition
+
+*Définition : l’égrégore est l’énergie de groupe constituée par les désirs des personnes unies dans un but commun.*
+
+Cette énergie est motivante ou pesante. Elle est mouvante et adaptable.
+
+#### Intention
+
+Un lancement d’équipe vise à allumer l’énergie du groupe réuni dans un but commun en prenant en compte le lien humain, le sens et l’organisation.
+
+#### Lancement d'une équipe : comment favoriser une énergie de groupe positive
+
+- Construction d’une intention claire : cadrage au service de ce qui est attendu (de l’équipe, du projet…), éventuellement objectifs, livrables et délai
+- Choix et recrutement des personnes pour constituer l’équipe
+- Partage de l’intention initiale avec les membres de ‘l’équipe
+- Construction d’un cadre de confiance relationnelle
+- Mise en lien humain (qui je suis en tant que personne)
+- Construction de l’égrégore d’équipe (Expression par chacun de ce qui le motive dans le projet et dans l’équipe, de ce qu’il a envie de vivre)
+- Appropriation et enrichissement des redevabilités de l’équipe (qu’est-ce que j’espère que notre équipe apportera, à qui ?), et/ou de la raison d’être
+- Clarification des rôles à l’intérieur du groupe de travail, autonomie dans les rôles, droits et devoirs des membres
+- Formalisation de notre fonctionnement (circuit des demandes mutuelles, processus de décisions collectives, quelles réunions, pour quoi faire…)
+- Stratégie d’action : décider des prochaines actions
+
+#### Ingrédients pour cultiver cette énergie d’équipe
+
+Même chose plus :
+
+- Rétrospective et re-décision
+- Toutes les diapos de ce document
+
+### 2.8 L’estime de soi *
+
+#### Intention
+
+La démarche gouvernance cellulaire cherche à prendre soin de notre estime de Soi car nous pensons que :
+
+- Quelqu’un avec une bonne estime de soi dispose d’une capacité d’ajustements inventifs face à la situation comme en relation.
+- Quelqu’un avec une estime de soi dégradée déclenche souvent des rigidités qui l’empêchent de s’adapter et l’aveuglent.
+- L’estime de soi est la première motivation à agir au travail et une source de sérénité importante.
+
+#### Fonctionnement de l’estime de soi
+
+Ma motivation grandit quand je me rapproche de la personne que je souhaiterais être.
+
+Mon estime de moi est nourrie quand je me sens important, compétent et apprécié, tant par les autres qu’à mes propres yeux.
+
+Quand l’estime de soi se dégrade, nos comportements répétitifs négatifs apparaissent. Ils sont probablement liés à des peurs.
+
+La peur principale est de ne pas être capable de faire face, les peurs secondaires sont d’être abandonné, humilié ou rejeté.
+
+#### Responsabilités
+
+l’organisme est responsable de créer les meilleures conditions possibles pour permettre cela.
+
+Chacun est responsable de percevoir son estime de soi et de mettre en place les actions nécessaires pour l’améliorer si besoin.
+
+(*) travail issu de l’œuvre de William Schutz sur l’Elément humain
+
+### 2.9 Distinction personne / rôle
+
+<!-- Visuel de la diapositive 22 non reproduit : « Les deux pieds », entre personne et rôle, pied humain et pied du cadre. -->
+
+#### Intention
+
+Cet élément distingue les relations visées entre humains et entre rôles.
+
+Distinguer les rôles de notre personne permet de prendre soin de nous : nous ne sommes pas le résultat de notre travail. Si notre travail échoue, cela ne signifie pas que nous sommes incompétents mais que nous avons à agir différemment.
+
+D’autre part, des conditions relationnelles pénibles peuvent épuiser même en situation de réussite.
+
+Nos besoins en tant que rôle et en tant que personne sont différents dans la relation et parfois opposés.
+
+#### Relation entre humain∙es
+
+En tant que personne, nous avons notre vécu, nos valeurs profondes. Selon les situations, des zones aveugles font que nous sommes plus ou moins capables, de décider avec du recul de notre attitude.
+
+Nous avons besoin de relations où il est possible d’établir des liens humains suffisamment rassurants, dans lesquels nous nous sentons appréciés, importants et compétents.
+
+La relation met l’accent sur **le prendre soin**. Des outils comme le « marcher-parler » peuvent soutenir cette démarche.
+
+#### Relation entre rôles
+
+En tant que rôle, pour assurer nos redevabilités, nous avons besoin que les autres accomplissent certaines tâches.
+
+La distinction humain-rôle permet de s’adresser aux rôles tenus par des collègues sans craindre de déclencher leur susceptibilité (car les rôles n’ont pas de susceptibilité).
+
+Nous avons besoin de relations où il est possible d’exprimer une demande claire et directe, ou de faire des propositions innovantes de manière décomplexée, sans se limiter.
+
+La relation met l’accent sur **l’expression directe**, des outils comme le temps d’opération ou la décision par consentement sont aidants.
+
+#### Marcher sur ses deux pieds
+
+Avec la démarche gouvernance cellulaire, l’humain et l’opérationnel sont pris en compte : le pied des personnes, et le pied du cadre.
+
+Les temps de régulation personnelles et les temps de régulation opérationnels sont planifiés à des moments distincts afin de ne pas tout mélanger.
+
+L’équilibre visé cherche à prendre soin du confort, des possibles douleurs et susceptibilités des personnes et ne pas laisser les égos vexés limiter la conduite des rôles.
+
+Des équipes qui déplorent une habitude de trop privilégier l’un des deux pourront choisir de modifier cet équilibre, par exemple en provocant un temps de palabre.
+
+### 2.10 L’assertivité radicale
+
+<!-- Visuel de la diapositive 24 non reproduit : violence vécue, contre-violence, passivité ou fuite, agressivité et agressivité saine.
+Dans le Markdown 3.4, une image existait dans l’ancienne section 2.6 :
+![image](https://github.com/user-attachments/assets/24a33219-e02f-425d-a1b2-13cc110bcc82)
+Légende 3.4 : Figure 2.6 : Non violence active. -->
+
+#### Besoin d’agressivité créatrice
+
+La gestion par tensions fait appel au courage de chaque membre gouvernant.
+
+En effet, il a été dit, dans le principe de gestion par tension, que chaque membre gouvernant a la responsabilité de ressentir les décalages qu’il éprouve entre la façon dont les choses se passent et son idéal, puis de tenter de réduire ces écarts par ses autorités, ou par des demandes concrètes.
+
+Dans la relation interpersonnelle, cela demande de faire appel à une agressivité saine.
+
+La perception de l’écart entre ce qu’il se passe et ce qu’on aurait voulu est fréquemment vécue comme une violence.
+
+Une façon d’aggraver cette violence est d’attaquer les rôles dont l’action a déclenché un ressenti désagréable.
+
+Une autre façon d’aggraver cette violence est de subir la douleur ou l’inconfort sans rien dire.
+
+Eviter ces deux pièges du maintien de la violence passe par l’utilisation de l’agressivité ressentie.
+
+L’agressivité est l’énergie d’action que l’on ressent à ce moment.
+
+#### Agressivité saine avec la démarche gouvernance cellulaire
+
+La démarche gouvernance cellulaire propose d’utiliser cette énergie de manière saine par une demande adressée de manière décomplexée à un rôle de l’équipe, c’est l’assertivité radicale.
+
+En savoir plus sur la non-violence active [ici](https://bampenova.teachizy.fr/formations/respect-des-personnes)
+
+### 2.11 Responsabilité de tension
+
+#### Responsabilité de membre
+
+Chaque membre gouvernant a la responsabilité de ressentir les tensions qu’il éprouve entre la façon dont les choses se passent et la façon dont elles se passeraient selon son idéal.
+
+Il a également la responsabilité et le pouvoir de tenter de réduire ces tensions par ses autorités, ou par des demandes concrètes
+
+Une tension est une « tension vers » (envie) ou « tension par » (rejet).
+
+#### Responsabilité d’organisme
+
+Pour réaliser sa raison d’être tout en prenant en compte les humains qui la composent, l’organisme a la responsabilité de mettre en œuvre des processus de travail et une organisation (organigrammes, règles et politiques) afin de :
+
+- préserver la liberté de chacun de s’orienter et de choisir (liberté),
+- considérer chaque personne et chaque élan comme ayant de la valeur (inclusion, égalité),
+- soutenir les tensions ressenties par les membres et de chercher une réponse (entraide, amour, fraternité).
+
+#### Tension de rôle
+
+Les tensions de rôles amènent à réaliser son rôle au plus proche de son propre idéal.
+
+Elles entraînent une demande adressée à un rôle. Les relations de rôle à rôle ne se préoccupent pas de sensibilité ni de susceptibilité.
+
+#### Tension de personne
+
+Quand des personnes sont touchées à l’occasion du travail inter-rôles, elles peuvent ressentir une tension personnelle.
+
+Celle-ci peut aboutir à une demande adressée à un rôle, à une personne ou à tout le cercle.
+
+Elle entraîne par exemple une demande de régulation pour travailler la relation, une demande de temps de sens pour approfondir un questionnement éthique, une réflexion de raison d'être, etc.
+
+##### Tension de cercle
+
+La tension de cercle est relative directement à la réalisation des raisons d’être et redevabilités du cercle.
+
+Les actions demandées s’adressent :
+
+- soit au rôle lead,
+- soit à tous les membres du cercle,
+- soit au cercle en mode consentement dans une réunion dédiée.
+
+### 2.12 Responsabilités de membre participant à la gouvernance
+
+#### Soin de la relation
+
+Chacun prend soin du terreau des relations dans la durée.
+
+Lorsque l’intensité d’un désaccord augmente, chacun est invité à contribuer à l’ajustement en signalant ce qu’il perçoit. Par exemple : « je perçois qu’un temps de régulation pourrait être aidant, ou que nous en parlions tous les deux. ». Les personnes concernées sont libres de leur réponse.
+
+#### Recadrage
+
+Quand une règle est transgressée, chaque membre s'attache à l'appliquer dès qu'elle est rappelée.
+
+#### Priorisation
+
+Chacun examine régulièrement les prochaines actions utiles à ses rôles et déclenche celle qui lui paraît apporter le plus. Il a autorité pour ce choix lié à ses rôles. Il ne peut pas exercer de contrôle sur un autre rôle.
+
+#### Suivi
+
+Chacun tient à jour un suivi des projets et actions à venir pour ses rôles. Il décide jusqu’où agir et quand s’arrêter parce que la journée est finie. Chacun assume les conséquences de ses choix :
+
+- sur le collectif en mode ajustement itératif,
+- sur ses rôles qui pourront, par exemple, être affectés différemment.
+
+#### Priorité de coopération
+
+- Prendre en compte les demandes des autres membres (c’est-à-dire inscrire dans sa liste d’actions, pas exécuter immédiatement).
+- Si un membre le demande, participer à une réunion (sauf temps de régulation qui n’a pas de sens si elle est imposée).
+- Décider de ses actions en fonction des priorités et stratégies du cercle.
+
+#### Transparence sur demande
+
+- Partager l’avancement de tout projet ou action.
+- Donner à voir son choix concernant l’ordre de priorité de ses projets et actions à venir.
+- Fournir une date à laquelle seront probablement terminés ses projets et actions. Ce n’est pas un engagement mais une estimation qui pourra évoluer en fonction des imprévus.
+- Renseigner les check-list et indicateurs qui concernent ses rôles.
+
+### 2.13 Réciprocité
+
+#### Exercice du pouvoir
+
+Le leadership tournant est systématisé par la gouvernance en mode rôles : chaque personne affectée à un rôle est leader de son rôle, tous les membres et collègues de l’organisme sont soumis aux décisions qu’elle prend dans l’exercice de ce rôle.
+
+#### Groupe solidaire
+
+Une équipe qui fonctionne en mode solidaire est plus saine et sécurisante pour ses membres.
+
+**La solidarité sera privilégiée comme ligne directrice utile.**
+
+#### Membre solitaire
+
+Au sein d’un groupe, un membre agissant au bénéfice de ses intérêts personnels cumule des gains. Ce faisant, il met en danger le groupe.
+
+**La lucidité et la fermeté seront également privilégiées comme ligne directrice utile pour contrer de tels comportements.**
+
+Plus de réflexions [ici](https://youtu.be/ChkzJPO45qc?si=risyPFAKxP8KPz4m).
 
 # 3 Constitution repère
 
