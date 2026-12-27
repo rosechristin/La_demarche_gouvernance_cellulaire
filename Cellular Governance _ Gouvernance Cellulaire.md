@@ -100,12 +100,13 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 
 ### 1.1 Présentation de ce document
 
-#### Quoi : 
-Ce guide est un recueil d’éléments qui permettent de comprendre et de mettre en œuvre la démarche Gouvernance Cellulaire. C’est un ensemble clef en main de bonnes pratiques éprouvées qui peuvent aider les organismes à mieux fonctionner.
+#### Quoi :
+
+Ce guide est un recueil d’éléments qui permettent de comprendre et de mettre en œuvre la démarche gouvernance Cellulaire. C’est un ensemble clef en main de bonnes pratiques éprouvées qui peuvent aider les organismes à mieux fonctionner.
 
 Il permet en particulier à chaque organisme d’écrire sa propre constitution, en fonction de son contexte et sa culture, qui veille à l’équilibre éthique entre « agir » et « prendre soin ». Chacun peut s’approprier ces éléments en les adaptant.
 
-Ce guide est en constante évolution, et sous licence CCbySA.
+Ce guide est en constante évolution et sous licence CCbySA.
 
 #### Structure du document :
 
@@ -115,8 +116,7 @@ Ce guide est en constante évolution, et sous licence CCbySA.
 - Des éléments complémentaires : Ce sont des processus, des outils, des rôles… qui vous sont proposés pour vous permettre d’enrichir votre constitution.
 - Une boîte à outils : un ensemble d’éléments pour vous aider à mieux mettre en œuvre la démarche gouvernance cellulaire.
 
-
-### 1.2  La démarche gouvernance cellulaire   
+### 1.2 La démarche gouvernance cellulaire
 
 #### Intention
 
@@ -124,12 +124,13 @@ La démarche gouvernance cellulaire propose un cadre de référence progressif p
 
 #### Au-delà des modèles : une pratique continue
 
-C'est un outil pour co-construire un diagnostic puis décider d'actions concrètes et construire la constitution de son organisme. 
+C'est un outil pour co-construire un diagnostic puis décider d'actions concrètes et construire la constitution de son organisme.
 
-La constitution repère avec ses éléments cœurs et ses 4 rôles structurels est un modèle de constitution possible. Chaque équipe modifie ou supprime des éléments cœurs et ajoute des éléments optionnels. 
+La constitution repère avec ses éléments cœurs et ses 4 rôles structurels est un modèle de constitution possible. Chaque équipe modifie ou supprime des éléments cœurs et ajoute des éléments optionnels.
 
 Votre organisme s'inscrit dans la démarche de gouvernance cellulaire dès qu’il essaie d'améliorer son fonctionnement en utilisant cette démarche.
-Cette logique d’ajustement est permanente. La démarche ne s’arrête jamais. 
+
+Cette logique d’ajustement est permanente. La démarche ne s’arrête jamais.
 
 Votre organisme continuera à ajuster son curseur managérial et ses processus en fonction des tensions que vivront ses membres. Une tension est le fait de ressentir une motivation (tension vers) ou une crispation (tension par).
 
@@ -137,13 +138,13 @@ Votre organisme continuera à ajuster son curseur managérial et ses processus e
 
 Un objectif de ce document est de permettre à chacun d’acquérir seul les connaissances de la démarche gouvernance cellulaire par la lecture et l’expérimentation. Toutefois, nous avons constaté qu’il est précieux d’avoir des formations ou des accompagnements pour simplifier la montée en compétences et développer son autonomie dans la démarche.
 
-### 1.3  Philosophie
+### 1.3 Philosophie
 
-#### Contribuer au Vivant 
+#### Contribuer au Vivant
 
-Permettre à chaque personne, aux projets et aux organisations de manifester le pouvoir créateur qui les anime dans l’exercice de leurs responsabilités avec humanité.
+*Permettre à chaque personne, aux projets et aux organismes de manifester le pouvoir créateur qui les anime dans l’exercice de leurs responsabilités avec humanisme.*
 
-Nous observons que beaucoup de gens ne se reconnaissent plus dans les systèmes hiérarchisés et cherchent des alternatives. Nous en faisons partie. Dans le même temps, des entreprises constatent la lenteur des processus hiérarchiques et inventent des façons de faire plus agiles. 
+Nous observons que beaucoup de gens ne se satisfont plus des systèmes hiérarchisés et cherchent des alternatives. Nous en faisons partie. Dans le même temps, des entreprises constatent la lenteur des processus hiérarchiques et inventent des façons de faire plus agiles.
 
 Nous pensons que ces deux quêtes sont favorisées par un mode de gouvernance visant à :
 
@@ -151,58 +152,64 @@ Nous pensons que ces deux quêtes sont favorisées par un mode de gouvernance vi
 - stimuler la coopération (avec les autres, notre environnement et le monde),
 - faire ensemble en prenant soin les uns des autres.
 
-#### Posture 
+#### Posture
 
 Nous avons l’intime conviction que ce mouvement vers plus d’harmonie est facilité par :
-- une qualité de présence et d’accueil qui autorise les expérimentations innovantes de soi et des autres,
-- une recherche permanente d’ajustements vers un équilibre sain en tirant les enseignements des expériences vécues,
-- la détente des rigidités sur ce qui était attendu en abordant les écarts entre ce qui était prévu et ce qui arrive avec curiosité et confiance en sa capacité à rebondir.
 
-- Le travail individuel et collectif sur :
+- une qualité de présence et d’accueil qui autorise les expérimentations innovantes de soi et des autres.
+- Une recherche permanente d’ajustements vers un équilibre sain en tirant les enseignements des expériences vécues.
+- La détente des rigidités sur ce qui était attendu en abordant les écarts entre ce qui était prévu et ce qui arrive avec curiosité et confiance en sa capacité à rebondir.
+- le travail individuel et collectif sur :
   - la présence au monde (méditation…),
   - la conscience des autres (travail de la relation) et du monde,
+  - la conscience de soi (se connaitre),
   - le choix des actions en responsabilité et leur réalisation.
 
-#### Notre contribution 
+#### Notre contribution
 
-Nous participons à cet élan collectif en proposant une forme évolutive suffisamment explicite « de méthode du faire ensemble » pour servir de repère.
+Nous participons à cet élan collectif en proposant une forme évolutive suffisamment explicite « de méthode du faire ensemble » pour servir de repère.
 
-Elle est brevetée en bien public inaliénable, sous  ouverte (open source) « CCbySA ».
+Elle est brevetée en bien public inaliénable, sous licence ouverte (open source) « CCbySA ».
 
-### 1.4  Trois piliers éthiques
+### 1.4 Trois piliers éthiques
 
 #### Intention
-Cet élément présente trois piliers qui sous-tendent la raison d’être de la démarche gouvernance cellulaire.
+
+Cet élément présente trois piliers qui sous-tendent la raison d’être de la gouvernance cellulaire.
 
 Selon ces trois piliers inspirés de la permaculture, chaque projet est une opportunité de soutenir l’évolution des individus, de renforcer le collectif et de prendre soin de l’éco-système Terre.
 
-#### Individus 
+#### Individus
+
 Notre manière de faire des projets nous permet d’en apprendre plus sur nous-même, de développer nos compétences et notre créativité, d’apprivoiser les peurs et les réflexes de stress qui apparaissent quand nous nous éloignons de notre zone de confort.
 
-#### Collectif 
+#### Collectif
+
 Notre mode de fonctionnement collectif est l’occasion de cultiver la confiance en soi, dans l’équipe, dans les processus et dans le mouvement de la vie.
 
-#### Ecosystème global 
+#### Ecosystème global
+
 La façon dont est pensé notre projet amène à prendre soin ou à restaurer les conditions de vie de l’ensemble des humains et à préserver ou à régénérer les biotopes.
 
-### 1.5  Raison d’être de la démarche gouvernance cellulaire
+### 1.5 Raison d’être de la démarche gouvernance cellulaire
 
 *La démarche gouvernance cellulaire disparaîtra le jour où les humains n’en auront plus besoin pour :*
- - *laisser chacun engager ce qui lui paraît utile pour la l’organisme,*
- - *se demander ce dont ils ont besoin et traverser les conflits de manière bénéfique*,
- - *actualiser une raison d’être ajustée et suffisamment motivante*.
+
+- *laisser chacun engager ce qui lui paraît utile pour l’organisme,*
+- *se demander ce dont ils ont besoin et traverser les conflits de manière bénéfique,*
+- *actualiser une raison d’être ajustée et suffisamment motivante.*
 
 #### Contribution au monde
 
 Offrir une démarche pour créer sa propre gouvernance, avec une constitution repère et une palette d’outils complémentaires, car nous considérons les professionnels capables de construire leur propre organisation saine et performante par ajustements successifs.
 
-#### Pour nos contributeurs :
+#### Pour ses créateur·ices :
 
 Donner forme et expérimenter notre rêve d'un monde de coopération efficace et humaniste.
 
-#### Pour nos investisseurs :
+#### Pour ses investisseurs :
 
-Nous n'avons pas d'investisseur financier en attente de contrepartie. 
+Nous n'avons pas d'investisseur financier en attente de contrepartie.
 
 # 2  Les principes fondamentaux
  
