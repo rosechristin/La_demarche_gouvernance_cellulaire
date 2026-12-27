@@ -96,7 +96,7 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 1. Licence
 2. Contributeur.ices
 
-# 1  Introduction 
+# 1 Introduction
 
 ### 1.1 Présentation de ce document
 
@@ -211,16 +211,11 @@ Donner forme et expérimenter notre rêve d'un monde de coopération efficace et
 
 Nous n'avons pas d'investisseur financier en attente de contrepartie.
 
-# 2  Les principes fondamentaux
- 
+# 2 Les principes fondamentaux
+
 ### 2.1 L’efficacité-humaniste* & son autodiagnostic
 
 *Des conditions pour que les décisions prises soient suivies d’effets.*
-
-<!-- Visuel de la diapositive 12 non reproduit : schéma de l’efficacité-humaniste et de son autodiagnostic.
-Dans le Markdown 3.4, une image existait à cet emplacement :
-![image](https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire/assets/38285180/ee959be6-a164-4942-b62e-de34823b2b78)
-Légende 3.4 : Figure 2.1 L’efficacité-humaniste & son autodiagnostic. -->
 
 #### Intentions
 
@@ -252,8 +247,6 @@ Le collectif considérera que la personne n’avait pas la posture adéquate.
 (*) travail issu de l’œuvre de William Schutz sur l’Elément humain
 
 ### 2.2 Culture agir-apprendre
-
-<!-- Visuel de la diapositive 14 non reproduit : cycles Action, Perception, Apprentissages et Ré décision, avec « Retour d’expérience = TENSION » et « Ambition / Envie = TENSION ». -->
 
 #### Intention
 
@@ -438,8 +431,6 @@ Chacun est responsable de percevoir son estime de soi et de mettre en place les 
 
 ### 2.9 Distinction personne / rôle
 
-<!-- Visuel de la diapositive 22 non reproduit : « Les deux pieds », entre personne et rôle, pied humain et pied du cadre. -->
-
 #### Intention
 
 Cet élément distingue les relations visées entre humains et entre rôles.
@@ -479,11 +470,6 @@ L’équilibre visé cherche à prendre soin du confort, des possibles douleurs 
 Des équipes qui déplorent une habitude de trop privilégier l’un des deux pourront choisir de modifier cet équilibre, par exemple en provocant un temps de palabre.
 
 ### 2.10 L’assertivité radicale
-
-<!-- Visuel de la diapositive 24 non reproduit : violence vécue, contre-violence, passivité ou fuite, agressivité et agressivité saine.
-Dans le Markdown 3.4, une image existait dans l’ancienne section 2.6 :
-![image](https://github.com/user-attachments/assets/24a33219-e02f-425d-a1b2-13cc110bcc82)
-Légende 3.4 : Figure 2.6 : Non violence active. -->
 
 #### Besoin d’agressivité créatrice
 
@@ -644,7 +630,6 @@ La raison d’être d’un organisme apparaît à la fois par imagination (soit 
 
 ### 3.2 Actualisation de la raison d’être
 
-<!-- Visuel de la diapositive 32 non reproduit : actualisation de la raison d’être entre cercle amont et cercle spécifique, avec décisions, actions, perception et conscientisation. -->
 
 #### Intention
 
@@ -722,7 +707,6 @@ Chacun nomme en une fois comment il l’a vécu du point de vue efficacité, du 
 
 ### 3.4 Râlage et antidotes
 
-<!-- Visuel de la diapositive 35 non reproduit : plaintes, critiques et polémiques, antidote collectif, performance personnelle, faits et effets, ressentis et enjeux, coopération et demande. -->
 
 #### Intention
 
@@ -790,10 +774,6 @@ Chacun nomme en une fois comment il l’a vécu du point de vue efficacité, du 
 
 ### 3.6 Roue du changement de regard
 
-<!-- Visuel de la diapositive 38 non reproduit : relation fermée, changement de regard, quatre quadrants et action.
-Dans le Markdown actuel, l’ancienne section 4.3 contient une image :
-![image](https://github.com/user-attachments/assets/c35c41bd-d395-440b-a869-1211984037c7)
-Légende actuelle : Figure 4.3 : Roue du changement de regard. -->
 
 #### Intention
 
@@ -934,7 +914,6 @@ Au-delà de cette posture d’exigence de solidarité, un organisme doit être c
 
 ### 3.10 Création de rituels
 
-<!-- Visuel de la diapositive 43 non reproduit : les réunions et leurs rituels, avec raison d’être, attendus, domaines exclusifs et participants. -->
 
 #### Créer le rituel d’une réunion
 
@@ -986,7 +965,6 @@ En pratique, chacun nomme en une fois comment il a vécu ce temps du point de vu
 
 ### 3.11 Circuit des demandes & des services (ou Temps d’opérations) avec le processus de triage
 
-<!-- Visuel de la diapositive 46 non reproduit : plan d’action, demandes directes et autres demandes, avec description, explication, solutionnement et conclusion. -->
 
 #### Raison d’être
 
@@ -1060,7 +1038,6 @@ Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilit
 
 ### 3.12 Décision collective, processus par consentement
 
-<!-- Schémas des diapositives 49 et 50 non reproduits : écoute, analyse et questions, proposition V1, clarifications, réactions, proposition V2, blocages et intégration. -->
 
 #### Raison d’être
 
@@ -1179,7 +1156,6 @@ Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilit
 
 ### 3.15 Rôle et cercle
 
-<!-- Photographie et schémas des diapositives 55, 56 et 58 non reproduits. -->
 
 #### Un rôle, c’est
 
@@ -1356,18 +1332,6 @@ En mode projet : créer un cercle « Projet constitution » qui définira ce qu�
 #### Enregistrement
 
 Un document d’adoption de chaque version est signé, à minima par les membres du cercle ancrage. Il précise la date d'effectivité ainsi que le nom des signataires et la date. ( Exemple : le contrat de liberté d’agir remplit cette fonction).
-
-# 4 Eléments optionnels
-
-Pour enrichir votre constitution\*
-
-\*(il est également possible de modifier ou supprimer les éléments de la constitution repère)
-
-# 4 Eléments optionnels 
-
-Des éléments pour enrichir votre constitution. 
-
-(il vous est également possible de modifier ou supprimer les éléments de la constitution repère).
 
 ### 4.0 Eléments optionnels 
 
