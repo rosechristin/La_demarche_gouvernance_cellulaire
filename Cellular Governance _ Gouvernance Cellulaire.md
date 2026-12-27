@@ -609,233 +609,303 @@ Plus de réflexions [ici](https://youtu.be/ChkzJPO45qc?si=risyPFAKxP8KPz4m).
 
 # 3 Constitution repère
 
-### 3.0 Contenu de la constitution repère
+### 3.0 Vision globale
 
-![image](https://github.com/user-attachments/assets/3686c539-2563-46f0-b97f-612ab32de60c)
+La constitution repère réunit un ensemble cohérent qui n'est pas un exemple à suivre mais qui peut servir de démarrage.
 
-Figure 3.0 Fonctionnement de la constitution repère
 
-#### **Espace Sens** 
-  - Raison d’être : une raison d’être (pour l’organisme, chaque équipe et chaque rôle) qui réponde à un besoin et pour laquelle se mobilisent ses membres.
-  - Actualisation de la raison d’être : proposer une raison d’être plus en phase avec ce qui nous motive et se passe réellement.
-  - Temps de décision éthique : se connecter en profondeur pour prendre une décision à fort enjeu moral.
-  - Rétrospective et re-décision orientations prioritaires : Revisiter la dernière période (6 mois, un an…) pour en tirer des apprentissages et définir ensemble les priorités générales des prochains mois.
-#### **Espace Lien**
-  - Rétrospective relationnelle : Un temps pour prendre soin de la relation et renforcer la coopération
-  - Temps de régulation : exprimer une difficulté vécue de façon assertive et suffisamment saine pour restaurer la relation avec le processus marcher/parler.
-#### **Espace Organisation** 
-  - Exigence de solidarité : résoudre une situation de blocage lorsqu’une tâche programmée n’est pas effectuée.
-  - Création de rituels : créer les réunions dont l’équipe a besoin régulièrement ou exceptionnellement.
-  - Temps d’opération : permettre à chacun d’engager les autres dans ce qui doit être fait pour réduire les tensions.
-  - Décision collective : (par consentement) : prendre une décision collective en gestion par consentement (GPC).
-   - Temps de réorganisation : améliorer l’organisation de l’équipe (organigramme, contenu des rôles, règles et politiques).
-   - Election sans candidat : affecter collectivement une personne dans un rôle sur la base des compétences perçues par les membres.
-  - Rôles et cercles : description de ce sur quoi les autres membres et collègues peuvent compter, de la part d’un solo ou d’une équipe.
-  - 4 rôles structurels : des rôles nécessaires pour fonctionner dans la constitution repère.
-   - Rôle lead
-   - Rôle facilitation
-   - Rôle mémoire
-   - Rôle représentation
-  - Séparation : les rencontres humaines peuvent arriver à des incompatibilités. Il est bénéfique de prévoir comment traverser ce moment le mieux possible.
-  - Création de sa constitution : se mettre d’accord pour passer de « selon moi » à « selon ce sur quoi nous nous étions mis d’accord.
- 
-### 3.1 Raison d’être  
+### 3.1 Raison d’être
 
 #### Intention
 
-Chaque organisme formalise et actualise sa raison d’être qui servira de cap lointain à tous ses membres dans toute réunion, pour toute action et toute décision.
+Chaque organisme formalise et actualise sa raison d’être qui servira de cap lointain à tous ses membres, dans toute réunion, pour toute action et toute décision.
 
 Chaque rôle et chaque cercle reçoit une raison d'être pour les mêmes raisons.
 
-Ces raisons d’être peuvent toutes être complétées par des redevabilités (y compris celle de l'organisme).
+Ces raisons d’être peuvent toutes être complétées par des redevabilités (y compris celle de l’organisme).
 
-#### Ce que c'est
+#### Ce que c’est
 
-La raison d’être (ou vocation) d’une structure est le potentiel le plus inspirant qu’elle peut manifester.
+La raison d’être (ou vocation) d’un organisme est le potentiel le plus inspirant qu’il peut manifester.
 
-#### Fonctionnement 
+#### Fonctionnement
 
 Elle priorise des contributions pour trois catégories de parties-prenantes :
-  - contribution au monde,
-  - contribution à ses membres,
-  - contribution à ses investisseurs.
+
+- contribution au monde,
+- contribution à ses membres,
+- contribution à ses investisseurs.
 
 Il est possible de préciser l’impact (le quoi), le moyen (le comment) et l’intention (le parce que).
 
 #### Rôle source
-La raison d’être d’un organisme apparaît à la fois par imagination (soit en mode vision et projet) et par révélation (par l’observation du quotidien). Elle est évolutive. Elle est du domaine d’autorité du rôle source. Ce rôle peut être affecté à un, plusieurs ou tous les membres. Cf rôle source. 
 
-### 3.2  Actualisation de la raison d’être 
+La raison d’être d’un organisme apparaît à la fois par imagination (soit en mode vision et projet) et par révélation (par l’observation du quotidien). Elle est évolutive. Elle est du domaine d’autorité du rôle source. Ce rôle peut être affecté à un, plusieurs ou tous les membres. Cf rôle source.
 
-##### Intention
+### 3.2 Actualisation de la raison d’être
+
+<!-- Visuel de la diapositive 32 non reproduit : actualisation de la raison d’être entre cercle amont et cercle spécifique, avec décisions, actions, perception et conscientisation. -->
+
+#### Intention
 
 L’intention est pour chacun :
 
-- de permettre un consentement éclairé et actif à la raison d’être de la structure,
+- de permettre un consentement éclairé et actif à la raison d’être,
 - de prendre conscience qu’une partie de son chemin personnel devra être nourri ailleurs.
 
 #### Pouvoir de proposition
 
-Chaque membre ou collègue  peut déclencher une réunion pour créer une proposition d’évolution de la raison d’être de son organisme ou de son cercle. 
+Chaque membre ou collègue peut déclencher une réunion pour créer une proposition d’évolution de la raison d’être de son organisme ou de son cercle.
+
 Par défaut, la réunion est sous forme de décision par consentement consolidée par concordance.
 
 Le livrable est une proposition pour le rôle ou le collectif en charge de cette actualisation :
-- le cercle amont pour une évolution de la raison d’être de son cercle,
-- le cercle amont pour une évolution de la raison d’être de son organisme.
+
+- Le cercle amont pour une évolution de la raison d’être de son cercle,
+- Le cercle ancrage pour une évolution de la raison d’être de son organisme.
 
 Le cercle amont vérifiera que la nouvelle raison d’être du cercle spécifique répond toujours à son besoin.
 
 *L’évolution peut concerner le titre, la raison d’être proprement dite ou les redevabilités.*
- 
 
 #### Devoir de réponse
 
-Une réponse doit être fournie par le rôle ou le collectif en charge de cette actualisation (cf ci-dessus). Elle peut prendre deux formes : 
+Une réponse doit être fournie par le rôle ou le collectif en charge de cette actualisation (cf ci-dessus). Elle peut prendre deux formes :
 
-- « La raison d’être est modifiée ainsi … » (soit directement le résultat, soit un processus de modification),
-- « La raison d’être n’est pas modifiée, cette proposition constitue un autre projet ».
+- « La raison d’être est modifiée ainsi … » (soit directement le résultat, soit un processus de modification),
+- « La raison d’être n’est pas modifiée, cette proposition constitue un autre projet ».
 
-plus de réflexions en cliquant [ici](https://vimeo.com/219241275/eeecc3413a).
+Plus de réflexions [ici](https://vimeo.com/219241275/eeecc3413a)
 
-### 3.3  Temps de décision éthique 
+### 3.3 Temps de décision éthique
 
-#### Raison d’être 
+#### Intention
 
-Utiliser le soutien de tous pour préciser le choix du collectif vis-à-vis d’un sujet éthique quand un membre éprouve un conflit entre sa vision du monde (comprenant ses valeurs profondes) et ce qu’il vit. Le rendu sera une décision si les participants ont le pouvoir de décider, une proposition s’ils ne l’ont pas ou une simple réflexion nourrissant le système.
- 
-#### Méthode 
+Utiliser le soutien de tous pour préciser le choix du collectif vis-à-vis d’un sujet éthique quand un membre gouvernant éprouve un conflit entre sa vision du monde (comprenant ses valeurs profondes) et ce qu’il vit.
 
-*Le processus peut être différent, mais un organisme en démarche gouvernance cellulaire doit afficher un processus écrit activable par tout membre quand il en a besoin. Attention : ce temps nécessite une durée conséquente (nous observons facilement 2h)
-*.
+Le rendu sera une décision si les participants ont le pouvoir de décider, une proposition s’ils ne l’ont pas ou une simple réflexion nourrissant le système.
 
-Attention : ce temps nécessite une durée conséquente (nous observons facilement 2h)
+#### Méthode
 
-#### Thèmes    
+*Le processus peut être différent, mais un organisme en démarche gouvernance cellulaire doit afficher un processus écrit activable par tout membre quand il en a besoin. Attention : ce temps nécessite une durée conséquente (nous observons facilement 2h).*
 
-Tout sujet proposé par l’organisateur, dont ambition ; objectifs ; priorités stratégiques ; sujet métier ; lignes directrices (ou valeurs) etc.
+#### Thèmes
 
-#### Inclusion  
+Tout sujet proposé par l’organisateur : ambition, objectifs, priorités stratégiques, sujet métier, lignes directrices (ou valeurs) etc.
+
+#### Inclusion
 
 Le membre qui ressent un besoin de positionnement éthique invite les personnes (ou leurs représentants) qui lui paraissent concernées et celles qui lui semblent compétentes pour le sujet. Il prépare soigneusement par écrit le thème qu’il a besoin de clarifier.
 
 Tour d’inclusion : comment je me sens en arrivant ?
 
-#### Processus 
+#### Processus
 
 Beaucoup d’alternatives et de variantes existent ici : brainstorming, 6 chapeaux de De Bono, etc. Toutes à expérimenter.
 
 Nous préférons les méthodes avec des alternances sous-groupes, solo et plénière ; nous avons observé qu’elles produisent des rendus solides.
 
-Le rôle facilitation distribue la parole selon les étapes suivantes : 
+Le rôle facilitation distribue la parole selon les étapes suivantes :
 
-1. Présentation du thème et de la question préparée par l’organisateur.
-2. Tous : ce qu’il faut se remémorer du thème ; nos et mes enjeux, peurs, espoirs, rêves, contraintes. 
-3. Sous-groupe 15’ : où en sommes-nous sur ce thème ? En quoi est-ce important de le travailler ?
+1. Présentation du thème et de la question préparés par l’organisateur.
+2. Tous : ce qu’il faut se remémorer du thème ; nos et mes enjeux, peurs, espoirs, rêves, contraintes.
+3. Sous-groupe 15’ : où en sommes-nous sur ce thème ? En quoi est ce important de le travailler ?
 4. Restitution rapide des sous-groupes en plénière.
 5. Solo : chacun prépare une proposition par écrit (éventuellement en sous-groupe par affinités selon la taille du groupe).
 6. Restitution : description des réponses écrites en sobriété de parole, regroupements possibles.
 7. Le groupe décide de la solution qu’il retient (décision spontanée, consentement ou choix d’en rester là).
 8. Solidification de la décision par concordance.
 
-#### Clôture   
+#### Clôture
 
 Chacun nomme en une fois comment il l’a vécu du point de vue efficacité, du lien humain et de ses valeurs.
 
-### 3.4 Rétrospective et orientations prioritaires
+### 3.4 Râlage et antidotes
 
-#### Raison d’être 
-Revisiter la dernière période (6 mois, un an…) pour en tirer des apprentissages et définir ensemble les priorités générales des prochains mois.
+<!-- Visuel de la diapositive 35 non reproduit : plaintes, critiques et polémiques, antidote collectif, performance personnelle, faits et effets, ressentis et enjeux, coopération et demande. -->
 
-Les durées sont indicatives, elles totalisent ici un temps de 2h, ce qui est rapide. 
+#### Intention
 
-*Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit avant la réunion.*
+Le but n’est pas d’interdire le râlage qui est une caractéristique humaine, mais de savoir le stopper quand il entraine des conséquences non souhaitables.
 
-#### Inclusion 
-Chacun nomme comment il arrive. Reconnecter le collectif à sa raison d’être.
- 
-#### Processus
-**Célébration personnelle** (15’). Revisiter le passé en solo pour repérer ce que j’ai appris sur moi, sur notre collectif et sur notre projet : 
- - raconter les **faits** sur la période (le réalisé et le non-réalisé, les chiffres clefs).
- - Dépeindre les sources de **satisfaction** (ce que j’ai apprécié, qui me motive, les forces du collectif et les opportunités).
- - Retracer les **inconforts** (ce que je n’ai pas apprécié, les freins ou blocages, les faiblesses du collectif, les menaces).
- - Exprimer des **gratitudes**, à des membres, à soi ou à des collectifs pour ce qui a été fait.
+#### Râlage
 
-**Célébration collective** (30’). En sous-groupes, échanger et produire quelques post-its dans chaque groupe (20’) puis aller poser ces post-its sur 4 tableaux nommés respectivement « faits », « satisfactions », « inconforts » et « gratitudes ». Les personnes qui souhaitent ajouter des post its le font.
+Le râlage est un comportement humain. Il se manifeste par des comportements comme la plainte, les critiques, le retrait excessif, une tentative de forçage… Il crée une forte intensité émotionnelle ou une polémique au profit de ses préférences. Les membres du collectif deviennent vigilants à se protéger de ‘l’émotion ou à diminuer celle des autres plutôt qu’à faire face à la situation.
 
-Déambulation silencieuse devant les tableaux. (10’)
+Le râlage peut-être involontaire ou conscient, sans conséquence ou dangereux, ponctuel ou habituel.
 
-Décisions des **priorités générales** pour la période à venir (60’) en plénière : 
+Par exemple, une plainte, une critique, ou une évaluation exprimée en tour de clôture sont du râlage tant que cela n’est pas transformé en coopération grâce au circuit des demandes.
 
-1) **Collecte d’idées** (30'). Ce qu’il faut cesser, continuer ou créer. Trois chaises au centre, deux personnes échangent des idées. Les autres sont disposées en cercle autour et les écoutent. Quand une autre personne souhaite exprimer une idée, elle prend la chaise vide. Une des deux personnes présentes libère alors sa chaise et rejoint le cercle d’écoute. (processus « aquarium »).
-2) **Proposition** (10’) : un groupe (le rôle lead avec un ou deux soutiens) synthétise 3 à 6 objectifs prioritaires hiérarchisés ainsi qu’une ligne comportementale privilégiant une ou deux attitudes.
-3)  **Décision collective** (20’) sur la base de la proposition portée par le rôle leadet consolidation en concordance.
+Quand il a des conséquences sur le projet du collectif ou sur les membres, il est nécessaire de limiter son impact.
 
-#### Clôture
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+#### Antidote collectif
 
-### 3.5 Rétrospective relationnelle
+L’antidote le plus efficace est un collectif compréhensif et aidant, capable de reconnaitre une forte émotion ou un comportement déstabilisant et de proposer son aide sans se coller à l’émotion, c’est-à-dire sans considérer les affirmations proférées comme des vérités. Concrètement, l’aide proposée peut prendre une forme du style de : « Je vois que tu es touché·e, nous pouvons en parler. Puis : va au bout, tu as une tension, parles en, fait une demande, vois la réponse. Je peux t’aider pour construire une demande si tu veux ».
 
-#### Raison d’être 
-Un temps pour prendre soin de la relation et renforcer la coopération. Concrètement, parler d’une relation sur une période donnée, en tirer les apprentissages et se mettre d’accord sur comment fonctionner ensemble. 
+#### Antidote personnel
 
-Le fonctionnement visé utilisera les forces du collectif pour mieux composer avec les caractéristiques de chacun. 
+L’antidote personnel nécessite une prise de recul, de l’alignement, une solide intention de restaurer la coopération, une posture « juste ». C’est une performance personnelle dont on n’est pas capable à tout moment.
 
-*Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit avant la réunion.*
+- prendre du recul sur ses certitudes de l’instant en nettoyant ses prêts d’intention, en relativisant ses interprétations et jugements et en en cessant ses tentatives de contrainte puis
+- exprimer son point de vue en séparant son vécu intérieur et ses enjeux personnels des faits observables et des conséquences sur la relation ou sur l’activité pour aboutir à une demande concrète faite à une personne ou à un rôle.
 
-#### Inclusion 
-Chacun nomme comment il arrive.
+#### Vocabulaire
 
-#### Processus
-**Célébration personnelle** (15-30’) : temps solo pour me souvenir de ce que j’ai vécu dans la dernière période et pour repérer ce que j’ai appris sur l’aspect relationnel vis-à-vis de moi, des autres et de nos relations de travail. Partage en collectif des éléments essentiels. 
+*Un prêt d’intention est quand on croit deviner la motivation de l’autre, par exemple en l’accusant de chercher à nuire*
 
-**Célébration relationnelle** (30’) En duo : 
- 1) écrire pour au moins deux collègues un feedback avec : 
- - une ou plusieurs choses que j’ai appréciées dans leur façon de coopérer
- - une ou deux  qui m’ont été difficiles ainsi que
- - ce qui me rendrait la coopération plus facile.
+*Une interprétation ou un jugement apparait quand on confond la réalité avec notre impression, par exemple quand on généralise avec un jugement de valeur sur des personnes.*
 
-2) Exprimer le feedback à la personne. Celle-ci réceptionne est en mode écoute silencieuse.
-3) La personne qui a écouté remercie, exprime ce que cela lui a fait et, si elle le souhaite, comment elle pense tenir compte de ce qu’elle a entendu pour renforcer ou modifier sa façon de coopérer. Elle peut demander de l’aide pour cela en précisant la forme concrète que prendrait cette aide.
-4) Proposer d’autre façons d’aider, sans insistance.
-5) La conversation se termine par un accord oral ou écrit sur la relation dans le cadre du travail et sur un remerciement mutuel. (il est souvent malaisant et inhabituel d’aborder ces sujets, le remerciement vient reconnaître l’effort d’authenticité de chacun). 
+*Une tentative de contrainte est quand on cherche à imposer aux autres notre préférence, à les forcer ou à les empêcher de faire quelque chose, par exemple avec du chantage affectif.*
 
-Variante : le processus peut être animé en collectif. Dans ce cas, une personne écoute les retours des autres membres de l’équipe, puis déroule le processus à partir de l’étape 3. 
+Approfondir la démarche Z [ici](https://cloud.instantz.org/index.php/s/ZDEpXBwCGMjFi6E)
 
-#### Clôture
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+Approfondir le râlage [ici](https://www.manufacture.coop/fr/ressources/blanche-scop-et-les-sept-trolls)
 
-### 3.6 Régulation marcher-parler
+### 3.5 Régulation marcher-parler
 
-#### Raison d’être 
+#### Raison d’être
 
-Disposer d’un temps de régulation entre deux personnes. 
+Disposer d’un temps de régulation entre deux personnes.
 
 Ce processus simple peut être soutenu par un rôle facilitation.
 
-#### Inclusion  
+#### Inclusion
 
 Chacun nomme comment il arrive, ce qu’il espère de ce temps, ce qu’il n’a pas envie de vivre (ce qu’il peut craindre) et toute autre chose qu’il a envie de dire avant de commencer. Les autres écoutent en silence.
 
-#### Ordre du jour  
+#### Ordre du jour
+
 Le rôle facilitation rappelle la raison qui a déclenché ce temps de régulation et l’intention de restaurer une relation de travail sereine.
 
 #### Processus marcher-parler
 
- 1. Les deux personnes partent marcher sans accompagnement. Le rôle facilitation est à distance mais peut être appelé en cas de besoin. La première a 20 minutes de temps de parole sans interruption. Ce temps est à sa disposition. Si elle n’a plus rien à dire, les deux restent en silence.
- 2. La seconde personne fait de même. 
- 3. Les deux personnes se réunissent avec le rôle facilitation. Elles peuvent exprimer ce qu’elles ressentent en ayant entendu l’autre et en ayant parlé.
- 4. Elles peuvent exprimer ce dont chacune aurait besoin pour rendre leur collaboration plus facile et agréable. Le rôle facilitation distribue la parole. Il peut suivre le processus de triage, ou les étapes du temps de régulation.
+1. Les deux personnes partent marcher sans accompagnement. Le rôle facilitation est à distance mais peut être appelé en cas de besoin. La première a 20 minutes de temps de parole sans interruption. Ce temps est à sa disposition. Si elle n’a plus rien à dire, les deux restent en silence.
+2. La seconde personne fait de même.
+3. Les deux personnes se réunissent avec le rôle facilitation. Elles peuvent exprimer ce qu’elles ressentent en ayant entendu l’autre et en ayant parlé.
+4. Elles peuvent exprimer ce dont chacune aurait besoin pour rendre leur collaboration plus facile et agréable. Le rôle facilitation distribue la parole. Il peut suivre le processus de triage, ou les étapes du temps de régulation CNV.
 
-#### Clôture   
+#### Clôture
+
 Chacun nomme en une fois comment il l’a vécu du point de vue efficacité, du lien humain et de ses valeurs.
 
-### 3.7 Exigence de solidarité
+### 3.6 Roue du changement de regard
+
+<!-- Visuel de la diapositive 38 non reproduit : relation fermée, changement de regard, quatre quadrants et action.
+Dans le Markdown actuel, l’ancienne section 4.3 contient une image :
+![image](https://github.com/user-attachments/assets/c35c41bd-d395-440b-a869-1211984037c7)
+Légende actuelle : Figure 4.3 : Roue du changement de regard. -->
 
 #### Intention
 
-Résoudre une situation de blocage lorsqu’une action prévue n’est pas mise en œuvre et que cela crée une tension opérationnelle.
+Proposer un cheminement clés en main pour rétablir une relation quand les tensions interpersonnelles la rendent difficile, momentanément ou durablement.
 
-Le but est de débloquer un rôle qui a besoin qu’une action soit réalisée sans contraindre qui que ce soit. 
+Rétablir la relation est parfois nécessaire avant de pouvoir décider des actions nécessaires avec pertinence et acceptation.
+
+#### Relation fermée
+
+Si je considère que j’ai raison, que l’autre se trompe et agit toujours mal, cela crée un mur entre lui et moi. Nous n’allons pas réussir à nous entendre. L’un ou l’une de nous deux va imposer une solution ou lâcher sans réelle acceptation, ou nous resterons sans solution.
+
+A noter que si je considère que c’est moi qui suis un problème et agis toujours mal, l’effet est le même, il y a un mur entre nous.
+
+#### Changement de regard
+
+Si je considère que nous avons tous les deux fait des choses qui ont déclenché des conséquences, et que nos deux points de vue existent et sont différents, cela crée un pont entre nous.
+
+#### Les 4 quadrants
+
+Pour utiliser ce nouveau regard, il est proposé de balayer les 4 quadrants créés par le nouveau regard, sans en passer un sous silence, en deux temps :
+
+##### La diagonale de l’écoute pour entrer dans le point de vue de l’autre. Il est l’expert de son point de vue.
+
+- **Reconnaitre l’autre** : ce qu’il dit de lui, de son vécu, de ses actions.
+- **Accueillir les jugements** : ce qu’il dit de moi, de mes actions, ses reproches ou gratitudes.
+
+##### La diagonale de l’expression pour exprimer mon point de vue. Je suis l’expert de mon point de vue.
+
+- **S’affirmer** : ce que je dis de moi, de mon vécu, de mes actions.
+- **Interpeller l’autre** : ce que je dis de lui, de ses actions, mes reproches ou gratitudes.
+
+##### Action
+
+Il sera plus facile de coopérer en décidant de la suite une fois que la relation sera suffisamment rétablie.
+
+La roue du changement de regard a été inventée par Isabelle Eliat.
+
+### 3.7 Rétrospective relationnelle
+
+#### Raison d’être
+
+Un temps pour prendre soin de la relation et renforcer la coopération. Concrètement, parler d’une relation sur une période donnée, en tirer les apprentissages et se mettre d’accord sur comment fonctionner ensemble.
+
+Le fonctionnement visé utilisera les forces du collectif pour mieux composer avec les caractéristiques de chacun.
+
+*Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit avant la réunion.*
+
+#### Inclusion
+
+Chacun nomme comment il arrive.
+
+#### Processus
+
+**Célébration personnelle (15-30’)** : temps solo pour me souvenir de ce que j’ai vécu dans la dernière période et pour repérer ce que j’ai appris sur l’aspect relationnel vis-à-vis de moi, des autres et de nos relations de travail. Partage en collectif des éléments essentiels.
+
+**Célébration relationnelle (30’) En duo :**
+
+1. écrire pour au moins deux collègues un feedback avec :
+   - une ou plusieurs choses que j’ai appréciées dans leur façon de coopérer
+   - une ou deux qui m’ont été difficiles ainsi que
+   - ce qui me rendrait la coopération plus facile.
+2. Exprimer le feedback à la personne. Celle-ci réceptionne est en mode écoute silencieuse.
+3. La personne qui a écouté remercie, exprime ce que cela lui a fait et, si elle le souhaite, comment elle pense tenir compte de ce qu’elle a entendu pour renforcer ou modifier sa façon de coopérer. Elle peut demander de l’aide pour cela en précisant la forme concrète que prendrait cette aide.
+4. Proposer d’autre façons d’aider, sans insistance.
+5. La conversation se termine par un accord oral ou écrit sur la relation dans le cadre du travail et sur un remerciement mutuel. (il est souvent malaisant et inhabituel d’aborder ces sujets, le remerciement vient reconnaître l’effort d’authenticité de chacun).
+
+Variante : le processus peut être animé en collectif. Dans ce cas, une personne écoute les retours des autres membres de l’équipe, puis déroule le processus à partir de l’étape 3.
+
+#### Clôture
+
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
+
+### 3.8 Rétrospective et re-décision, priorités
+
+#### Raison d’être
+
+Revisiter la dernière période (6 mois, un an…) pour en tirer des apprentissages et définir ensemble les priorités générales des prochains mois. Les durées sont indicatives, elles totalisent ici un temps de 2h, ce qui est rapide.
+
+*Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit avant la réunion.*
+
+#### Inclusion
+
+Chacun nomme comment il arrive. Reconnecter le collectif à sa raison d’être.
+
+#### Processus
+
+**Célébration personnelle (15’).** Revisiter le passé en solo pour repérer ce que j’ai appris sur moi, sur notre collectif et sur notre projet :
+
+- raconter les **faits** sur la période (le réalisé et le non-réalisé, les chiffres clefs).
+- Dépeindre les sources de **satisfaction** (ce que j’ai apprécié, qui me motive, les forces du collectif et les opportunités).
+- Retracer les **inconforts**(ce que je n’ai pas apprécié, les freins ou blocages, les faiblesses du collectif, les menaces).
+- Exprimer des **gratitudes**, à des membres, à soi ou à des collectifs pour ce qui a été fait.
+
+**µCélébration collective (30’).** En sous-groupes, échanger et produire quelques post-its dans chaque groupe (20’) puis aller poser ces post-its sur 4 tableaux nommés respectivement « faits », « satisfactions », « inconforts » et « gratitudes ». Les personnes qui souhaitent ajouter des post its le font. Déambulation silencieuse devant les tableaux. (10’)
+
+Décisions des **priorités générales** pour la période à venir (60’) en plénière :
+
+1. **Collecte d’idées (30’).** Ce qu’il faut cesser, continuer ou créer. Trois chaises au centre, deux personnes échangent des idées. Les autres sont disposées en cercle autour et les écoutent. Quand une autre personne souhaite exprimer une idée, elle prend la chaise vide. Une des deux personnes présentes libère alors sa chaise et rejoint le cercle d’écoute. (processus « aquarium »).
+2. **Proposition (10’).** Un groupe (le rôle lead avec un ou deux soutiens par exemple) synthétise 3 à 6 objectifs prioritaires hiérarchisés ainsi qu’une ligne comportementale privilégiant une ou deux attitudes.
+3. **Décision collective (20’)** sur la base de la proposition portée par le rôle lead et consolidation en concordance.
+
+#### Clôture
+
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
+
+### 3.9 Exigence de solidarité
+
+#### Intention
+
+Résoudre une situation de blocage lorsqu’une action prévue n’est pas mise en œuvre et que cela crée une tension opérationnelle.
+
+Le but est de débloquer un rôle qui a besoin qu’une action soit réalisée sans contraindre qui que ce soit.
 
 #### Quand l’actionner ?
 
@@ -847,117 +917,128 @@ Le membre gouvernant qui ressent la tension.
 
 #### Comment fait-il ?
 
-Il l’exprime en réunion d’opération. 
+Il l’exprime en temps d’opération, il est encouragé par le rôle facilitation à ne pas abandonner sa tension tant qu’une solution nouvelle pour s’extraire de cette situation de blocage n’apparaît pas. Il peut demander un tour de sollicitation d’avis aux membres du cercle.
 
-Il est encouragé par le rôle facilitation à ne pas abandonner sa tension tant qu’une solution nouvelle pour s’extraire de cette situation de blocage n’apparaît pas.
-
-Il peut demander un tour de sollicitation d’avis aux membres du cercle.
- 
 #### Solution alternative
 
-Les alternatives peuvent être : 
+Les alternatives peuvent être :
 
- - soutien au rôle « défaillant »,
- - affectation du rôle à une autre personne en complément ou en remplacement, avec un éventuel focus sur l’action concernée, 
- - focalisation de tout le cercle sur l’action,
- - une meilleure solution. 
- 
+- soutien au rôle « défaillant »,
+- affectation du rôle à une autre personne en complément ou en remplacement, avec un éventuel focus sur l’action concernée,
+- focalisation de tout le cercle sur l’action,
+- une meilleure solution.
+
 #### Fonction défense immunitaire
-Au-delà de cette posture d’exigence de solidarité, un organisme doit être capable de se protéger des membres qui n’arrivent pas à se recadrer pour respecter les processus et les règles communes. A minima, ceux-ci doivent finir par être écartés de la gouvernance. Pour les collectifs qui auraient du mal à assurer cette protection, il peut être utile de la confier à un rôle. Le rôle protection peut être mis en place pour cela.
 
-Plus de réflexions [ici](https://youtu.be/d1eJJhOkx94).
+Au-delà de cette posture d’exigence de solidarité, un organisme doit être capable de se protéger des membres qui n’arrivent pas à se recadrer pour respecter les processus et les règles communes. A minima, ceux-ci doivent finir par être écartés de la gouvernance. Le rôle protection peut être mis en place pour cela. Plus de réflexions [ici](https://youtu.be/8T7aMMD4mu8).
 
-### 3.8 Création de rituels 
+### 3.10 Création de rituels
 
-### Raison d’être 
-Permettre à chaque cercle de créer les rituels qui lui seront utiles et de les faire évoluer. 
+<!-- Visuel de la diapositive 43 non reproduit : les réunions et leurs rituels, avec raison d’être, attendus, domaines exclusifs et participants. -->
 
-### Fréquence 
-De hebdomadaire à annuelle. Chaque rituel a sa périodicité. Celle-ci peut être définie ou non. Un rituel est parfois organisé pour une seule fois. Chaque cercle peut disposer de plusieurs rituels. Chaque rituel a un nom.
+#### Créer le rituel d’une réunion
 
-### Durée
-La durée est variable de quelques minutes à quelques jours. Des durées indicatives sont précisées ci-dessous pour servir de repère. 
+Permettre à chaque cercle de créer les rituels qui lui seront utiles pour produire ses attendus.
 
-### Séquences
-En fonction du besoin, le rôle facilitation prépare un déroulé en s’inspirant des séquences suivantes. Il propose leur ordre et leur durée approximative (les temps donnés ici sont des exemples). En cas de désaccord, la décision du rituel est prise par le cercle. 
+#### Fréquence
 
-Inclusion (10’). Check list & Indicateur (5 à 10’). Information sur la santé des collectifs et sur les actions en cours (5 à 15’). 
+De hebdomadaire à annuelle. Chaque rituel a sa périodicité, définie ou non. Chaque cercle peut disposer de plusieurs rituels. Chaque rituel a un nom.
 
-Inventaire des tensions (5’). Opération /triage / demandes (30 à 60’). Décisions collectives  (GPC, reorg, esc, concord…) (20 à 90’). Palabre / position éthique (30 à 90’). Rétrospective et redécisions, orientations prioritaires (120 à 240) . Rétrospective relationnelle (120 à 240). Régulation (10 à 30’). Convivialité (10 à 30’). Clôture (10’). 
+#### Durée
 
-Seules l’inclusion et la clôture sont systématiques. 1 à 3h
+La durée est variable de quelques minutes à quelques jours. Des durées indicatives sont précisées ci-dessous pour servir de repère.
 
-### Inclusion  
+#### Séquences retenues
+
+| Nom de la réunion | Ordre choisi | Durée indicative | Durée choisie | Temps | Commentaire |
+| --- | --- | --- | --- | --- | --- |
+|  |  | 1 à 3h |  | Toutes les semaines/2 semaines/mois/6mois/ans |  |
+|  |  |  |  | Invitations : qui invite, réserve la salle, quels participants, rôle facilitation et rôle mémoire affectés |  |
+|  |  | 10’ |  | Inclusion |  |
+|  |  | 5 à 10’ |  | Check list & Indicateurs (s’il y en a) | option |
+|  |  | 5 à 15’ |  | Information sur la santé des collectifs et sur les actions en cours | option |
+|  |  | 5’ |  | Inventaire des tensions | option |
+|  |  | 30’ à 60’ |  | Opération / triage / demandes | option |
+|  |  | 20’ à 90’ |  | Décisions collectives (GPC, reorg, esc, concordance…) | option |
+|  |  | 30 à 90’ |  | Palabre / position éthique | option |
+|  |  | 120 à 240’ |  | Rétrospective opérationnelle ou relationnelle | Réu spécifique |
+|  |  | 10 à 30’ |  | Régulation | Réu spécifique |
+|  |  | 10 à 30’ |  | Convivialité | option |
+|  |  | 10’ |  | Clôture |  |
+
+#### Séquences
+
+En fonction du besoin, le rôle facilitation prépare un déroulé en s’inspirant des séquences suivantes. Il propose leur ordre et leur durée approximative (les temps donnés ici sont des exemples). En cas de désaccord, la décision du rituel est prise par la cercle.
+
+Inclusion (10’). Check list & Indicateur (5 à 10’). Information sur la santé des collectifs et sur les actions en cours (5 à 15’). Inventaire des tensions (5’). Opération /triage / demandes (30 à 60’). Décisions collectives (GPC, reorg, esc, concord…) (20 à 90’). Palabre / position éthique (30 à 90’). Rétrospective et redécisions, priorités (120 à 240). Rétrospective relationnelle (120 à 240). Régulation (10 à 30’). Convivialité (10 à 30’). Clôture (10’).
+
+Seules l’inclusion et la clôture sont systématiques. **1 à 3h**
+
+#### Inclusion
+
 Chacun nomme comment il arrive, ce qu’il espère de ce temps, ce qu’il n’a pas envie de vivre, ce qu’il est important pour lui que les autres sachent de lui aujourd’hui, ou toute autre chose qu’il a envie de dire avant de commencer. Les autres écoutent. Ce temps peut être corporel.
 
-### Clôture
-La clôture est d’une part un temps de connexion où chacun exprime son vécu et entend celui des autres, d’autre part une information donnée au rôle facilitation. Cette information permet d’ajuster sa verticalité d’une fois sur l’autre. 
+#### Clôture
 
-En pratique, chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+La clôture est d’une part un temps de connexion où chacun exprime son vécu et entend celui des autres, d’autre part une information donnée au rôle facilitation. Cette information permet d’ajuster sa verticalité d’une fois sur l’autre.
 
-### 3.9  Temps d’opération (ou Circuit des demandes et services)
+En pratique, chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-#### Raison d’être 
+### 3.11 Circuit des demandes & des services (ou Temps d’opérations) avec le processus de triage
 
-Offrir un espace de contractualisation.
+<!-- Visuel de la diapositive 46 non reproduit : plan d’action, demandes directes et autres demandes, avec description, explication, solutionnement et conclusion. -->
 
-L’objectif est d’aider chacun à réduire des tensions avec l’aide de son cercle en engageant les autres dans un plan d'actions.
+#### Raison d’être
 
-Les engagements peuvent être pris en dehors de ce temps.
+Disposer d’un temps de contractualisation. L’objectif est d’aider chacun à réduire des tensions avec l’aide de son cercle en engageant les autres dans un plan d’action. Le circuit des demandes peut être réalisé en dehors de ce temps. (c’est même l’idéal). Une tension est un ressenti. Elle est déclenchée par le décalage entre la façon dont les choses se passent et la façon dont une personne voudrait qu’elles se passent pour bien tenir son rôle.
 
-#### Logistique   
+#### Durée
 
-Périodicité : sur demande ou régulière. Nous conseillons de fixer une durée maximum à l’avance. Nous constatons un temps court de l’ordre de 30 à 60 minutes après apprentissage du processus. Le maximum de points possible est traité dans le temps investi, les autres sont reportés.
-Tous les sujets peuvent aussi être traités de cette manière en dehors du temps de réunion. 
+Nous conseillons de fixer une durée maximum à l’avance. Nous constatons qu’un temps court de l’ordre de 20 à 40 minutes est suffisant après apprentissage du processus. Le maximum de points est traité dans le temps investi, les autres sont reportés.
 
 *Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit activable par tout membre quand il a besoin de réduire des tensions avec l’aide de son cercle.*
- 
-#### Inclusion  
 
-Chacun nomme comment il arrive.
+#### Liste des points (ou tensions)
 
-#### Préambule  
+Inscrire un ou deux mots pour réserver un créneau. (ou demander au rôle mémoire de les inscrire).
 
-Le cercle revoit la check list et les indicateurs avant de commencer.
+Chacun peut ajouter une tension quand il le souhaite à la liste des points (avant ou pendant ce temps).
 
-Un temps d’informations sobres sur les actions en cours est ouvert : il permet de communiquer les nouveautés qu’il est nécessaire de connaître pour démarrer.
+#### Processus de triage
 
-Chacun peut ajouter une tension quand il le souhaite à la liste des tensions à traiter (avant ou pendant la réunion).
+Chaque créneau est au service de la personne qui a inscrit le point. Le rôle facilitation mène le processus jusqu’à la contractualisation d’une action en s’aidant des questions ci-dessous. Quand un sujet consomme trop de temps, il invite à une clôture rapide ou un traitement ultérieur et passe au point suivant. Il n’est pas impératif de poser toutes les questions ni de suivre l’ordre, il est conseillé de ne pas rajouter de question au processus prévu.
 
-#### Ordre du jour  
+##### DESCRIPTION :
 
-Chacun peut donner un ou deux mots pour réserver un créneau.
+Quelle est ta tension ? De quoi as-tu besoin ? (une action ? Partager une information ? un avis ? Un autre temps (régulation, décision collective, etc ?)
 
-Chaque créneau est dévolu à une des tensions qu’il éprouve entre la façon dont les choses se passent et la façon dont il voudrait qu’elles se passent.
+##### EXPLICATIONS :
 
-Chacun peut ajouter une tension quand il le souhaite à la liste des tensions à traiter (avant ou pendant ce temps).
+Lequel de tes rôles est impacté ? Quel attendu ? A quel rôle t’adresses-tu ? (la personne peut s’adresser à un rôle, à une personne ou au cercle)
 
-#### Processus de triage  
+##### SOLUTIONNEMENT :
 
-Le rôle facilitation mène le processus jusqu’à la contractualisation d’une action en s’aidant des questions ci-dessous.
+Le rôle facilitation s’adresse aux rôles ou aux personnes concernées et vérifie si ils considèrent que cela concerne leur rôle.
 
-Quand un sujet consomme trop de temps, il invite à une clôture rapide ou un traitement ultérieur et passe au point suivant.
+Si ce n’est pas le cas, il demande si d’autres rôles sont d’accord pour répondre. Si aucun rôle n’est en charge de répondre à la tension, le point sera porté en temps de réorganisation par la personne demandeuse.
 
- - Quelle est la tension ? De quoi as-tu besoin ? (demander une action ? Partager une information ? Solliciter un avis ? Une réunion ? Autre ?)
- 
- – Lequel de tes rôles est impacté ? Quelle redevabilité ? A quel rôle t’adresses-tu ? (la réponse peut être je m’adresse à un rôle, à une personne ou au cercle) Que demandes-tu concrètement ? 
+Au rôle ou à la personne demandeuse : que demandes-tu concrètement ? (Le rôle receveur peut suggérer des actions).
 
- - Si c’est adressé à un rôle : est-ce dans ton rôle ? Si oui : que vas-tu faire ? (un rôle doit prendre en compte la tension)
+##### CONCLUSION :
 
- - Si c’est adressé à une personne : quelle est ta réponse ? (une personne n’est pas obligée de prendre en compte la tension) 
+Au rôle receveur : que vas-tu faire ? (un rôle doit toujours prendre en compte la tension). Le rôle mémoire inscrit l’action dans le compte rendu.
 
- - Lecture par le rôle mémoire de la réponse telle qu’il l’a saisie
+Au rôle demandeur, après lecture par le rôle mémoire de l’action : avec cette réponse, as-tu ce dont tu avaiss besoin pour aujourd’hui ?
 
- - Enfin, au rôle demandeur, après lecture par le rôle mémoire de l’action telle qu’elle a été notée :* avec cette réponse, as-tu ce dont tu as besoin ici ? 
- 
+Si ce n’est pas le cas, recommencer le processus pour la tension qui reste.
+
 #### Demandes possibles
 
 Des besoins ou demandes sont traités directement : le lancement d’une action concrète, une sollicitation d’avis ou donner une information.
 
-D’autres déclenchent un nouveau temps de travail : prendre une décision collective, réfléchir à un sujet de fond, restaurer une relation qui a été malmenée, passer un moment de convivialité ou avancer en réunion métier à plusieurs sur un sujet. 
+D’autres déclenchent un nouveau temps de travail : prendre une décision collective, réfléchir à un sujet de fond, restaurer une relation qui a été malmenée, passer un moment de convivialité ou avancer en réunion métier à plusieurs sur un sujet.
 
-
-#### Processus de sollicitation d’avis   
+#### Processus de sollicitation d’avis
 
 En temps d’opération, un membre gouvernant peut solliciter un avis dont il ressent le besoin pour prendre une décision.
 
@@ -971,169 +1052,177 @@ Les personnes qui aimeraient plus de temps peuvent proposer au demandeur un éch
 
 #### Processus d’information
 
-En temps d’opération, un membre peut simplement donner une information et considérer sa tension levée dès que l’information a été transmise.
+Un membre peut simplement donner une information et considérer sa tension levée dès que l’information a été transmise.
 
-#### Clôture   
+#### Clôture
 
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-### 3.10 Décision collective
+### 3.12 Décision collective, processus par consentement
 
-#### Raison d'être  
+<!-- Schémas des diapositives 49 et 50 non reproduits : écoute, analyse et questions, proposition V1, clarifications, réactions, proposition V2, blocages et intégration. -->
+
+#### Raison d’être
 
 Ce processus est utile dans toute réunion nécessitant une prise de décision. Il peut être activé pour terminer une décision.
 
 Il aide les participants à s’imposer de prendre une décision. Il inclut chacun et favorise la créativité.
 
-*Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit de prise de décision collective*.
+*Le processus peut être différent, mais un organisme en démarche gouvernance Cellulaire doit afficher un processus écrit de prise de décision collective.*
 
 #### Process : Gestion Par Consentement (GPC)
 
-Le rôle facilitation distribue la parole selon les étapes suivantes : 
+Le rôle facilitation distribue la parole selon les étapes suivantes :
 
-1 - **Ecoute** du réel. précise le contexte, ses perceptions, envies, essentiels. Pour éviter les redites : les gens lèvent la main pour signaler qu’ils perçoivent la même chose. Aucun débat. Temps d’imprégnation et de présence (phase optionnelle). 
+0. **Ecoute du réel.** Chacun précise le contexte, les faits, ses perceptions et les enjeux ; questionne les objectifs : quel monde sommes-nous en train de construire ? Aucun débat à ce stade. Temps d’imprégnation et de présence. Chacun peut préparer sa proposition.
+1. **Appel à proposition.** Un membre gouvernant se signale et prend le rôle proposition. Le collectif devient co-constructeur.
+2. Rôle proposition, quelle est ta proposition V1 (version 1) ?
+3. Tous, avez-vous des besoins de clarification ?
+4. Chacun peut dire en une fois ses réactions, ressentis, avis, meilleures idées, suggestions et peut formuler une alternative.
+5. Rôle proposition, quelle est ta proposition V2 (version 2) ? (la même que la V1, ou modifiée ou retrait). Explications.
+6. Chacun se questionne : Dois-je bloquer cette proposition ? (Puis-je composer avec ? Y a-t-il une raison concrète, objective ou personnelle qui réduirait trop notre capacité d’agir ou celle de mes rôles ?). Ceux qui ne peuvent pas composer avec la proposition ont un blocage (on appelle cela une objection). Ils l'exposent en expliquant le risque. Le rôle facilitation compte les objections puis les fait exprimer.
+7. Si quelqu’un le demande ou s’il l’estime pertinent, le rôle facilitation doit aider l’objecteur·ice à tester le coté impératif de son objection (l’objection n’est pas impérative si elle concerne une meilleure idée, un risque réversible ou une préoccupation qui existait avant la proposition ni si l’objecteur n’est pas directement concerné par les conséquences envisagées. Les objections non argumentées ne peuvent être retenues mais peuvent devenir d’autres tensions.
+8. **Intégration :** l’objecteur·ice propose une nouvelle version qui résoudrait son objection. Si le rôle proposition ne l’accepte pas, la parole devient libre. Toutes les idées sont bienvenues. Dès que l’objecteur annonce qu’une idée résout son objection, le rôle proposition choisit s’il l’intègre dans la proposition. Dès qu’il intègre l’idée, l’objection est levée. Un nouveau tour d'objection a lieu sur les modifications qui ont été décidées.
+9. **Célébration** et prise de notes quand toutes les objections sont levées. (voir paragraphes suivants pour le test et la résolution des objections).
 
-2 - Chacun rédige sa **proposition en silence**.
+#### Facilitation de l’étape « objections » des décisions collectives
 
-3 - **Appel à proposition**. Un membre gouvernant se signale et prend le rôle proposition. Le collectif devient co-constructeur.
- 
-4 - Rôle proposition, quelle est ta **proposition V1** ?
+Pendant les phases de test et de résolution des objections, le rôle facilitation choisit de tester ou non le caractère impératif d’une objection selon qu’il priorise :
 
-5 - Tous, avez-vous des besoins de **clarification** ?
+##### Test du coté impératif des objections
 
-6 - Chacun en une fois : quelles sont vos **réactions, utiles selon vous**, ressentis, avis, pensées, meilleures idées, suggestions, influences ? 
+Le rôle facilitation aide l’objecteur·ice à évaluer si son objection est impérative. Une objection est impérative et retenue si l’objecteur·ice estime, sur la base d’arguments explicites et rationnels, qu’elle remplit les 4 conditions suivantes :
 
-7 - Rôle proposition, quelle est ta proposition V2 (version 2) ? (la même que la V1, ou modifiée ou retrait).
+- la Proposition réduirait la capacité du cercle à exprimer sa Raison d’Être ou l’une de ses Redevabilités.
+- La Proposition limiterait la capacité de l'Objecteur à exprimer la Raison d'Être ou l’une des Redevabilités d'un de ses rôles dans le cercle.
+- Une nouvelle Tension serait créée par l'adoption de cette Proposition (la préoccupation n'existe pas avant, même sans la Proposition).
+- Le risque détecté par l’objecteur·ice est inévitable. Si le risque est seulement possible, le cercle n'aurait pas la possibilité de s'adapter avant qu'un tort significatif n'en résulte.
 
-8 - Chacun se questionne : **puis-je composer avec** cette proposition ? Y a-t-il une raison concrète, objective ou personnelle qui réduirait trop notre (ou ma) capacité d’agir dans cette proposition ? Ceux qui ne peuvent pas composer avec la proposition ont une objection. Ils l'exposent en expliquant le risque. Le rôle facilitation compte les objections puis les fait exprimer.
+Si l’objection n’est pas retenue, le rôle facilitation peut suggérer à l’objecteur·ice ce qu’il pourra en faire : une proposition à un autre moment, une demande à un rôle, etc.
 
-9 - Si quelqu’un le demande ou s’il l’estime pertinent, le rôle facilitation doit aider l’objecteur·ice à **tester** le coté impératif de son objection : l’objection n’est pas impérative si elle concerne une meilleure idée, un risque réversible ou un sujet qui existait avant la proposition (autre sujet) ni si l’objecteur n’est pas directement concerné par les conséquences envisagées. 
+##### Intégration
 
-Les objections non argumentées ne peuvent être retenues mais peuvent devenir d’autres tensions.
+Le rôle facilitation aide les participants à tenir une posture de coopération et à se méfier de la crispation dans une opinion. Par exemple, il demande à l’objecteur de chercher une formulation qui lèverait son objection et au rôle proposition d’envisager de modifier la proposition sans perdre son sens initial ni renier ses valeurs.
 
-10 - **Résolution** : l’objecteur·ice propose une nouvelle version qui résoudrait son objection. Si le rôle proposition ne l’accepte pas, la parole devient libre. Toutes les idées sont bienvenues. Dès que l’objecteur annonce qu’une idée résout son objection, le rôle proposition choisit s’il l’intègre dans la proposition. Dès qu’il intègre l’idée, l’objection est levée. Un nouveau tour d'objection a lieu sur les modifications qui ont été décidées. 
+Si le rôle facilitation n’a pas l’intime conviction qu’une solution est cherchée par l’objecteur et va être trouvée pour répondre à son objection tout en répondant à la tension de départ, il doit retirer l’objection.
 
-11 - **Célébration** et prise de notes quand toutes les objections sont levées.
+De même, s’il estime que la posture du rôle proposition pour intégrer l’objection n’est pas constructive : le rôle facilitation doit retirer la proposition et revenir à l’appel à proposition.
 
-(voir paragraphes suivants pour le **test** et la **résolution** des objections).
+Il annonce que son rôle va exiger de lui qu’il suspende l’objection. L’objecteur reviendra avec une proposition quand il aura expérimenté la proposition et qu’il aura précisé son besoin pour réduire sa tension.
 
-#### Facilitation des décisions collectives 
-Pendant les phases de test des objections et de résolution d’une décision collective par consentement, le rôle facilitation suit ces étapes : 
+#### Clôture
 
-##### Test du coté impératif des objections :
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-   Le rôle facilitation aide l’objecteur·ice à évaluer si son objection est impérative. Une objection est impérative et retenue si l’objecteur·ice estime, sur la base d’arguments explicites et rationnels, qu’elle remplit les 4 conditions suivantes :
- 
-  - la Proposition réduirait la capacité du cercle à exprimer sa Raison d’Être ou l’une de ses Redevabilités.
-  - La Proposition limiterait la capacité de l'Objecteur à exprimer la Raison d'Être ou l’une des Redevabilités d'un de ses rôles dans le  cercle.
-  - Une nouvelle Tension serait créée par l'adoption de cette Proposition (la préoccupation n'existe pas avant, même sans la Proposition).
-  - Le risque détecté par l’objecteur·ice est inévitable. Si le risque est seulement possible, le cercle n'aurait pas la possibilité de s'adapter avant qu'un tort significatif n'en résulte.
+### 3.13 Temps de réorganisation
 
-Si l’objection n’est pas retenue, le rôle facilitation peut suggérer à l’objecteur·ice ce qu’il pourra en faire : une proposition à un autre moment, une demande à un rôle, etc. 
-
-##### Résolution : 
-
-  - Le rôle facilitation aide les participants à tenir une posture de coopération et à se méfier de la crispation dans une opinion. Par exemple, il demande à l’objecteur de chercher une formulation qui lèverait son objection et au rôle proposition d’envisager de modifier la proposition sans perdre son sens initial ni renier ses valeurs.
-  - Si le rôle facilitation n’a pas l’intime conviction qu’une solution est cherchée par l’objecteur et va être trouvée pour répondre à son objection tout en répondant à la tension de départ, il doit retirer l’objection.
-  - De même, s’il estime que la posture du rôle proposition pour intégrer l’objection n’est pas constructive : le rôle facilitation doit retirer la proposition et revenir à l’appel à proposition.
-  - Il annonce que son rôle va exiger de lui qu’il suspende l’objection. L’objecteur reviendra avec une proposition quand il aura expérimenté la proposition et qu’il aura précisé son besoin pour réduire sa tension. 
-
-#### Clôture   
-
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
-
-### 3.11  Temps de réorganisation
-
-#### Raison d’être 
+#### Raison d’être
 
 Création, suppression, évolution, clarification des rôles et des politiques.
 
-#### Logistique   
+#### Logistique
 
 Périodicité : sur demande ou régulière. Si une liste de sujets en attente existe, une réunion spécifique peut être demandée.
 
-#### Inclusion  
+#### Inclusion
 
 Chacun nomme comment il arrive.
 
-#### Ordre du jour  
+#### Ordre du jour
 
 Chacun peut donner un mot dévolu à une tension pour réserver un créneau. Le rôle facilitation choisit le point à traiter.
 
-#### Process par consentement 
+#### Process par consentement
 
-Le rôle facilitation distribue la parole selon les étapes suivantes : 
+Le rôle facilitation distribue la parole selon les étapes suivantes :
 
-1- Proposeur, quelle est la proposition V1 et la tension qu’elle réduit ?
+1. Proposeur, quelle est la proposition V1 et la tension qu’elle réduit ?
+2. Le rôle facilitation enchaîne sur le process Gestion Par Consentement à partir de la « proposition V1 ».
 
-2- Le rôle facilitation enchaîne sur le process Gestion Par Consentement à partir de la « proposition V1 ».
+#### Clôture
 
-#### Clôture   
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+### 3.14 Election sans candidat
 
-### 3.12 Election sans candidat
-
-#### Raison d’être 
+#### Raison d’être
 
 Affecter un rôle élu : soit un rôle de la constitution, soit les rôles que le rôle lead choisit d’affecter en mode élection sans candidat.
 
-#### Logistique   
+#### Logistique
 
-Périodicité : sur demande ou à échéance des rôles élus. Durée max fixée à l’avance. Nous conseillons un temps court de l’ordre de 15 minutes pour une élection. 
+Périodicité : sur demande ou à échéance des rôles élus. Durée max fixée à l’avance. Nous conseillons un temps court de l’ordre de 15 minutes pour une élection.
 
-#### Inclusion  
+#### Inclusion
 
 Chacun nomme comment il arrive.
 
-### Ordre du jour  
+#### Ordre du jour
 
 Le rôle facilitation rappelle le/les rôles à élire et la durée de mandat.
 
 #### Process d’élection
 
-Le rôle facilitation distribue la parole selon les étapes suivantes : 
+Le rôle facilitation distribue la parole selon les étapes suivantes :
 
-1. Rôle mémoire, peux-tu afficher le rôle, sa raison d’être et ses redevabilités ? 
+1. Rôle mémoire, peux-tu afficher le rôle, sa raison d’être et ses redevabilités et rappeler la durée du mandat ?
 2. Tous : quelles sont les caractéristiques nécessaires pour tenir ce rôle ? (Concept « nuage de mots » : pas de recherche d’accord, chacun décidera de ses critères de sélection informellement).
 3. Chacun remplit son bulletin de vote (vote pour soi bienvenu, un seul nom par bulletin, noter « untel vote pour ... »).
-4. Je récupère et affiche les bulletins un par un, merci d’expliquer votre choix à tous. 
+4. Je récupère et affiche les bulletins un par un, merci d’expliquer votre choix à tous.
 5. Après avoir écouté les arguments des autres, certains souhaitent-ils reporter leur voix ?
-6. Option consensuelle : le rôle facilitation propose l’un des candidats avec le plus de voix. Option créative : le rôle facilitation demande une proposition parmi les candidats à qui il reste au moins une voix. 
+6. Option consensuelle : le rôle facilitation propose l’un des candidats avec le plus de voix. Option créative : le rôle facilitation demande une proposition parmi les candidats à qui il reste au moins une voix.
 7. Le process redevient celui de gestion par consentement à partir des objections : chacun se questionne : puis-je composer avec cette proposition ou ne puis-je pas ? Ceux qui ne peuvent pas ont une objection.
 
-#### Clôture   
+#### Clôture
 
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-### 3.13  Rôle et cercle
+### 3.15 Rôle et cercle
 
-*Un rôle n'est formalisé par écrit que si cela répond au besoin d’un des membres*.
+<!-- Photographie et schémas des diapositives 55, 56 et 58 non reproduits. -->
 
-#### Définition d'un rôle 
+#### Un rôle, c’est
 
-Un rôle comprend un titre et au moins un élément parmi : 
-  - une raison d’être : ce qui manquerait au cercle s’il n’était pas là,
-  - des redevabilités ou attendus : ce que les autres peuvent lui demander et qu’il doit fournir,
-  - éventuellement un domaine : une chasse gardée.
+- **Un titre**
+- **Une raison d’être :** ce à quoi il sert, qu’il doit réaliser, ce qu’il manquerait s’il n’était pas là
+- **Des attendus :** ce que les autres peuvent lui demander, qu’il doit fournir
 
-#### Définition d’un cercle 
+#### Distinction entre personne et rôle
 
-Un cercle est un rôle : quand plusieurs personnes énergisent le même rôle, elles peuvent s’organiser en cercle si elles le souhaitent. 
+- Il y a une claire distinction entre personne et rôle.
+- Une personne peut être affectée à plusieurs rôles.
+- Plusieurs personnes peuvent être affectées à un même rôle.
+- Un rôle peut aussi être celui d’une équipe, d’une instance, d’une réunion, etc.
 
-Elles peuvent créer des cercles spécifiques pour répondre à leurs besoins spécifiques. 
+*Un rôle n’est formalisé par écrit que si cela répond au besoin d’un des membres.*
 
-#### Fonctionnement d’un rôle et d’un cercle 
+#### Définition d’un rôle
 
-Un rôle ou un cercle est créé par une équipe pour répondre à un de ses besoins. 
+Un rôle comprend un titre et au moins un élément parmi :
+
+- une raison d’être : ce qui manquerait au cercle s’il n’était pas là,
+- des redevabilités ou attendus : ce que les autres peuvent lui demander et qu’il doit fournir,
+- éventuellement un domaine : une chasse gardée.
+
+#### Définition d’un cercle
+
+Un cercle, c’est un rôle tenu par plusieurs personnes et organisé avec des rôles internes.
+
+Un cercle est un rôle : quand plusieurs personnes énergisent le même rôle, elles peuvent s’organiser en cercle si elles le souhaitent.
+
+Elles peuvent créer des cercles spécifiques pour répondre à leurs besoins spécifiques.
+
+#### Fonctionnement d’un rôle et d’un cercle
+
+Un rôle ou un ceercle est créé par une équipe pour répondre à un de ses besoins.
 
 Le rôle n’a pas à faire les choses lui-même, il a à s’assurer qu’elles se font, en particulier quand il est sollicité.
 
-Chacun est leader de son rôle : chacun décide  au mieux en fonction de la situation.
+Chacun est leader de son rôle : chacun décide au mieux en fonction de la situation.
 
 Plusieurs personnes peuvent être affectées à un même rôle (un focus peut être précisé pour des périmètres différents).
 
-Lorsque plusieurs personnes sont affectées à un même rôle, il est possible qu’une seule ne participe à la gouvernance du cercle. Elle est alors « référent » des autres.
+Lorsque plusieurs personnes sont affectées à un même rôle, il est possible qu’une seule ne participe à la gouvernance du cercle. Elle est alors « membre gouvernant » et représente les autres dans les réunions du cercle.
 
 #### Définition du cercle ancrage
 
@@ -1141,17 +1230,22 @@ Le cercle le plus en amont de l’organisme est le cercle ancrage. Il est en par
 
 #### Rôles structurels
 
-Une équipe correspondant au calage de la démarche gouvernance cellulaire comportent au minimum les quatre rôles structurels décrits dans cette constitution repère. 
+Une équipe correspondant au calage de la démarche cellulaire comportent au minimum les quatre rôles structurels décrits dans cette constitution repère.
 
-### 3.14  Rôle lead 
+- Rôle lead
+- Rôle mémoire
+- Rôle facilitation
+- Rôle représentation
 
-#### Raison d’être 
+### 3.16 Rôle lead
 
-Le rôle lead est le gardien du sens de l’ensemble du cercle.
+#### Raison d’être
 
-#### Domaine  
+Le rôle lead est attentif à ce que lea cercle réalise sa raison d’être.
 
-Affectation des rôles du cercle.
+#### Domaine
+
+Affectation des rôles du cercle. (pas les autres rôles structurels qui sont affectés par élections sans candidat).
 
 #### Redevabilités
 
@@ -1165,53 +1259,55 @@ Affectation des rôles du cercle.
 
 Il est possible d’enlever des redevabilités à ce rôle, il est interdit d’en ajouter.
 
-Pour rappel, en ajoutant certaines redevabilités du rôle leader pyramidal à ce rôle, on construit le rôle pilotage de l’équipe. 
+Pour rappel, en ajoutant certaines redevabilités du rôle leader pyramidal à ce rôle, on construit le rôle pilotage de l’équipe.
 
 Le rôle lead est en charge de tous les rôles qui ne sont pas affectés.
 
 Quand une redevabilité du cercle n'a pas été déléguée à un rôle, elle est une autorité collective du cercle et passe par des décisions collectives.
 
- - *Chacune de ces redevabilités pourra être déléguée au sein du cercle lors des temps de réorganisation : soit attribuée à un autre rôle, soit transférée au cercle par politique (le cercle les remplit alors via ses processus).*
- - *Exemple de variation : un organisme expérimenté peut créer une politique permettant aux cercles constitués de déclencher une élection sans candidat pour désigner leur rôle lead, en invitant un représentant du cercle amont à participer à l’élection.*
+*Chacune de ces redevabilités pourra être déléguée au sein du cercle lors des temps de réorganisation : soit attribuée à un autre rôle, soit transférée au cercle par politique (le cercle les remplit alors via ses processus).*
 
-### 3.15  Rôle facilitation
+*Exemple de variation : un organisme expérimenté peut créer une politique permettant aux cercles constitués de déclencher une élection sans candidat pour désigner leur rôle lead, en invitant un représentant du cercle amont à participer à l’élection.*
 
-#### Raison d’être 
+### 3.17 Rôle mémoire
 
-Les temps de réunion sont animés en visant efficacité (permettre au collectif d’obtenir des résultats qui répondent aux problématiques amenées par les membres du cercle) et humanité (favoriser une atmosphère agréable où les gens se sentent en territoire connu et en capacité d’agir).
-
-#### Redevabilités 
-
-  - Les différents temps de réunion (hors réunions métiers) se déroulent conformément aux processus prévus par le cercle ou par l’organisme, avec souplesse.
-  - L'aisance des participants dans les processus progresse.
-  - Tout membre qui déborderait trop largement des processus établis est recadré, si possible avec douceur ou pédagogie.
-  - Sur demande de n’importe quel membre présent, revenir au processus de réunion lorsque les  intervenants ont débordé.
-  - Proposer un moment de pause silencieuse pour ramener de la présence quand cela lui paraît pertinent puis reprendre en expliquant : « Nous en étions à cette étape du processus, nous pouvons reprendre »
-  - Faire de son mieux pour traiter tous les points amenés à l’ordre du jour dans le temps imparti, sinon, négocier avec les membres présents le report de points à d’autres réunions ou la  prolongation de la réunion.
-  - Faire appel au rôle mémoire pour afficher des écrits : rôles, politiques, constitution, etc
-  - Co-créer et faire évoluer les formats des réunions ou les processus avec le cercle.
-
-### 3.16  Rôle mémoire 
-
-#### Raison d’être 
+#### Raison d’être
 
 Enregistrer les décisions dans les comptes rendus et fichiers du cercle.
 
-#### Domaine  
+#### Domaine
 
 Tous les documents officiels du cercle définis par la constitution.
+
+Trancher l’interprétation de la gouvernance ou de la constitution sur demande.
 
 #### Redevabilités
 
 - Organiser les réunions du cercle et informer tous les invités des dates et lieux (hors réunions métiers).
-- Enregistrer et transmettre les résultats des réunions du cercle (hors réunions métiers), et maintenir une vue de la gouvernance en cours, des points de check-list et des indicateurs indicateurs.
-- Interpréter la gouvernance et la constitution sur demande.
+- Enregistrer et transmettre les résultats des réunions du cercle (hors réunions métiers), et maintenir une vue de la gouvernance en cours, des points de check-list et des indicateurs.
 - Aider les membres et collègues en affichant les enregistrements utiles.
 - Soutenir le rôle facilitation en l’aidant s’il le demande, en particulier en l’aidant à repérer où en est le processus.
 
-### 3.17  Rôle représentation
+### 3.18 Rôle facilitation
 
-#### Raison d’être 
+#### Raison d’être
+
+Les temps de réunion sont animés en visant efficacité (permettre au collectif d’obtenir des résultats qui répondent aux problématiques amenées par les membres du cercle) et humanité (favoriser une atmosphère agréable où les gens se sentent en territoire connu et en capacité d’agir).
+
+#### Redevabilités
+
+- Les différents temps de réunion (hors réunions métiers) se déroulent conformément aux processus prévus par le cercle ou par l’organisme, avec souplesse.
+- L'aisance des participants dans les processus progresse.
+- Tout membre qui déborderait trop largement des processus établis est recadré, si possible avec douceur ou pédagogie.
+- Sur demande de n’importe quel membre présent, revenir au processus de réunion lorsque les intervenants ont débordé.
+- Proposer un moment de pause silencieuse pour ramener de la présence quand cela lui paraît pertinent puis reprendre en expliquant : « Nous en étions à cette étape du processus, nous pouvons reprendre »
+- Faire de son mieux pour traiter tous les points amenés à l’ordre du jour dans le temps imparti, sinon, négocier avec les membres présents le report de points à d’autres réunions ou la prolongation de la réunion.
+- Faire appel au rôle mémoire pour afficher des écrits : rôles, politiques, constitution, etc
+- Co-créer et faire évoluer les formats des réunions ou les processus avec le cercle.
+
+### 3.19 Rôle représentation
+
+#### Raison d’être
 
 Les tensions pertinentes à processer dans le cercle amont y sont apportées et traitées.
 
@@ -1219,15 +1315,15 @@ Les tensions pertinentes à processer dans le cercle amont y sont apportées et 
 
 - Chercher à comprendre les tensions des membres du cercle et discerner celles qu’il est pertinent de processer dans le cercle amont.
 - Éliminer au sein du cercle amont les contraintes qui limitent le cercle.
-- Donner de la visibilité au cercle amont sur la santé du cercle (niveau de sérénité) et sur la performance du cercle (niveau de déliverabilité).
+- Donner de la visibilité au cercle amont sur la santé du cercle (niveau de sérénité) et sur la performance du cercle(niveau de déliverabilité).
 
 Le rôle représentation n’est pas nécessaire si une politique du cercle amont a défini un autre mode de représentation.
 
-### 3.18 Séparation 
+### 3.20 Séparation
 
 #### Processus de séparation
 
-L'organisme doit posséder un processus de fin de coopération visant une décision co-construite tout en assumant, quand ce n’est pas possible, d’imposer cette décision à la personne concernée.
+L’organisme doit posséder un processus de fin de coopération visant une décision co-construite tout en assumant, quand ce n’est pas possible, d’imposer cette décision à la personne concernée.
 
 Par défaut, cette décision est prise en concordance.
 
@@ -1235,37 +1331,37 @@ Par défaut, cette décision est prise en concordance.
 
 Eviter les situations de blocages délétères tout en prenant soin autant que possible des humains.
 
-### 3.19 Création de sa constitution
+### 3.21 Créer sa constitution
 
 #### Intention
 
-Créer sa constitution permet à un organisme de se mettre d’accord sur le fonctionnement interne et de passer de « selon moi, il faut fonctionner comme ceci » à « selon ce sur quoi nous nous étions mis d’accord, on fonctionne ainsi. Soit on le fait, soit on le change », ce qui apporte un gain de productivité et de sérénité. 
+Créer sa constitution permet à un organisme de se mettre d’accord sur le fonctionnement interne et de passer de « selon moi, il faut fonctionner comme ceci » à « Selon ce sur quoi nous nous étions mis d’accord, on fonctionne ainsi. », ce qui apporte un gain de productivité et de sérénité.
 
-#### Processus de création et de mise à jour 
+Quand la façon de faire ne convient plus, il est temps de la redécider.
 
-L’instance en charge de choisir la constitution de l’organisme est le cercle ancrage. 
+#### Processus de création et de mise à jour
 
-La création d’une constitution interne peut balayer les questionnements suivants : 
+La constitution peut s’inspirer des diapos de ce document, et même simplement agglomérer les pages retenues. L’instance en charge d’entériner la constitution de l’organisme est le cercle ancrage.
 
-  - Qu'est-ce qu'une constitution ? (cf glossaire pour inspiration).
-  - Comment puis-je modifier la constitution ? (par exemple, chaque membre peut faire une proposition au cercle ancrage).
-  - A quoi nous sert la raison d’être ? (cf glossaire et raison d’être pour inspiration).
-  - Comment prenons-nous soin de l’humain et des relations ? (cf rôle prendre soin pour inspiration).
-  - En tant que membre, quels sont mes droits et devoirs ? (cf responsabilité de tension et de membre, rôles et cercles et contrat de liberté d’agir pour inspiration).
-  - Comment l’organisme se structure-t-il ? (cf rôles et cercles pour inspirations).
-  - Que sont les rôles structurels et qu’attendons-nous d’eux ? (cf rôles structurels).
-  - Comment affecter ou désaffecter un rôle ? (cf élection sans candidats et rôle lead pour inspiration).
-  - Qui décide de quoi ? Comment ? (cf rôle et cercles, décisions collectives et niveaux d’autonomie pour inspiration).
-  - Comment coopérons-nous ? (cf diapo constitution repère pour la gestion par tension et responsabilité de tension pour inspiration).
-  - Quels sont les documents et outils de référence qui permettent le bon fonctionnement de l’organisme (par exemple statuts, raison d’être, constitution interne, enregistrement des CR et plans d’action, outils numériques).
-  - Principes de primauté de nos documents (dans l’ordre la loi, les statuts, la constitution interne, les enregistrements…).
-  - Nos processus clé (lister les processus retenus par l’organisme, par exemple création de rituel, temps d’opération, décision collective, temps de réorganisation, élection sans candidat, marcher parler, concordance…).
+Au fil de l’eau : à partir du circuit des demandes, quand on souhaite définir « comment agir », chercher dans la constitution des outils pour répondre à nos points et les tester.
 
-La constitution peut s’inspirer des diapos de ce document, et même simplement agglomérer les pages retenues. 
+Garder ceux qui nous plaisent, les adapter selon nos préférences et rejeter ceux qui ne nous ont pas convaincu.
 
-#### Enregistrement 
+Réunir les outils retenus pour en faire notre constitution.
 
-Un document d’adoption de chaque version est signé, à minima par les membres du cercle ancrage. Il précise la date d’effectivité ainsi que le nom des signataires et la date. (par exemple, le contrat de liberté d’agir remplit cette fonction).
+La constitution repère réunit un ensemble cohérent qui n'est pas un exemple à suivre mais qui peut servir de démarrage.
+
+En mode projet : créer un cercle « Projet constitution » qui définira ce qu’est une constitution, l’écrira, précisera comment la modifier, comment décrire qui fait quoi, qui décide quoi, les libertés et responsabilités des membres, le fonctionnement collectif, les documents de références, (statuts, raison d’être, processus clés…).
+
+#### Enregistrement
+
+Un document d’adoption de chaque version est signé, à minima par les membres du cercle ancrage. Il précise la date d'effectivité ainsi que le nom des signataires et la date. ( Exemple : le contrat de liberté d’agir remplit cette fonction).
+
+# 4 Eléments optionnels
+
+Pour enrichir votre constitution\*
+
+\*(il est également possible de modifier ou supprimer les éléments de la constitution repère)
 
 # 4 Eléments optionnels 
 
