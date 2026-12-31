@@ -2458,102 +2458,116 @@ Des outils payants existent également, les plus connus sont Glassfrog (USA) et 
 Répondre au besoin de votre cercle
 
 A vous de jouer !
-## 6  CONSTITUTION : Bibliographie et glossaire 
 
-#### 6.1  Bibliographie et références
+## 6  Bibliographie & glossaire
 
-##### Intro 
+### 6.1 Bibliographie et références
 
-Nous éprouvons une grande gratitude pour tous les progrès humains qui nous ont amené là où nous en sommes maintenant 
+#### Introduction
 
-Il ne nous est pas possible de citer l'intégralité des travaux qui ont rendu cela possible, nous citons ici ceux qui ont eu un impact direct dans ce travail
+Nous éprouvons une grande gratitude pour tous les progrès humains qui nous ont amené là où nous en sommes maintenant
 
-Plus d’info sur l’histoire qui a amené à la démarche gouvernance Cellulaire [ici ](https://blogs.mediapart.fr/vertsaxovertsaxo/blog/310317/gouvernance-sociocratique-democratie-prise-de-parole-et-decision)
+Il ne nous est pas possible de citer l'intégralité des travaux qui ont rendu cela possible, nous citons ici ceux qui ont eu un impact direct dans ce travail.
 
-##### Bibliographie indicative
+Plus d’infos sur l’histoire qui a amené à la démarche gouvernance Cellulaire [ici](https://blogs.mediapart.fr/vertsaxovertsaxo/blog/310317/gouvernance-sociocratique-democratie-prise-de-parole-et-decision).
 
-- Remerciement spécial à Brian Robertson dont la constitution holacracy® a entrainé beaucoup d’expérimentations, dont celles que nous avons vécues. <https://www.holacracy.org/>
-- Will Schutz (2006), *L’Elément Humain*, InterEdition : en particulier pour avoir favorisé l’autorisation d’exprimer les peurs, l'amour et la complétude en entreprise et pour les notions de concordance, d’ouverture, de choix.  plus d'info [ici](http://elementhumain-france.fr/lapproche/) et dans son ouvrage l'élément humain 
+#### Bibliographie indicative
+
+- Remerciement spécial à Brian Robertson dont la constitution holacracy® a entrainé beaucoup d’expérimentations, dont celles que nous avons vécues. [https://www.holacracy.org/](https://www.holacracy.org/)
+- Will Schutz (2006), *L’Elément Humain*, InterEdition : en particulier pour avoir favorisé l’autorisation d’exprimer les peurs, l'amour et la complétude en entreprise et pour les notions de concordance, d’ouverture, de choix. Plus d'info [ici](http://elementhumain-france.fr/lapproche/)
 - Bergson H. (1934), *La Pensée et le Mouvant*, Paris, Presses Universitaires de France (Ed. 1969)
 - Endenburg G. (1988), *Sociocracy: The Organization of Decision Making*, La Haye, Eburon Academic Publishers
 - Roland Yuno Rech (2013), *Bodaïshin L’esprit d’éveil*, Yuno Kusen
-- Simone Weil (1955), *Oppression et liberté*, Gallimard, Collection Espoir pour avoir révélé le versant spirituel du travail comme de l’expérience et par conséquent, la caractéristique sacrilège des actes de domination excessifs
-- Jos de Blok pour l’existence modélisante de Buurzorg https://www.buurtzorg.com/
-- Vincent Lenhardt (1995), *Responsable porteur de sens*, Inseep Editions 
-- Marshall Rosenberg (2017), *Dénouer les conflits par la communication non violente*, Jouvence 
-- Bateson, G. (1972), Steps to an Ecology of Mind. Chicago: The University of Chicago Press (New edition 2000) (Traduction française au Seuil, 1980)
-- Fréderic Laloux (2014) *Reinventing Organisations*, Nelson Parker
-- Jims Collins (2001) *Good to Great*, Random House et le concept du « hérisson » pour faire émerger la raison d’être à partir de trois cercles : ce qui me passionne ; ce que je sais bien faire ; ce dont le monde a besoin.
+- Simone Weil (1955), *Oppression et liberté*, Gallimard, Collection Espoir pour avoir révélé le versant spirituel du travail et de l’expérience et par conséquent, la caractéristique sacrilège des actes de domination excessifs
+- Jos de Blok pour l’existence modélisante de Buurtzorg [https://www.buurtzorg.com/](https://www.buurtzorg.com/)
+- Vincent Lenhardt (1995), *Responsable porteur de sens*, Inseep Editions
+- Marshall Rosenberg (2017), *Dénouer les conflits par la communication non violente*, Jouvence
+- Bateson, G. (1972), *Steps to an Ecology of Mind*. Chicago: The University of Chicago Press (New edition 2000) “(Traduction française au Seuil, 1980)”
+- Frédéric Laloux (2014) *Reinventing Organisations*, Nelson Parker
+- Jim Collins (2001) *Good to Great*, Random House et le concept du « hérisson » pour faire émerger la raison d’être à partir de trois cercles : ce qui me passionne ; ce que je sais bien faire ; ce dont le monde a besoin
 - Simon Sinek (2011) *Start with why*, portfolio qui présente ces trois dimensions en cercles concentriques du WHY au HOW puis au WHAT
-- Dan Buettner : pour la diffusion du concept japonais IKIGAI ajoutant la dimension Ce pour quoi je peux être payé
-- Nonaka I. (1994), *A dynamic theory of organizational knowledge creation*, Organization Science, Vol. 5, n° 1, p. 14–37
-- Mary Parker Follett, (1918) *The New State*, Longmans Green pour ses modélisations de la réciprocité et la distinction « Power over and power with » dès les années 1900 en réponse à à FW Taylor, (1911) *The Principles of Scientific Management*, Harper et Brothers publisher. Notre ambition ici est un mariage posthume entre les théories humanistes de Parket Follet et celles de Taylor
+- Dan Buettner : pour la diffusion du concept japonais IKIGAI ajoutant la dimension « Ce pour quoi je peux être payé »
+- Nonaka I. (1994), *A dynamic theory of organizational knowledge creation*, Organization Science, Vol. 5, n° 1, p. 14-37
+- Mary Parker Follett, (1918) *The New State* Longmans Green pour ses modélisations de la réciprocité et la distinction « Power over and power with » dès les années 1900 en réponse à FW Taylor, (1911) *The Principles of Scientific Management*, Harper et Brothers publisher
+
+Notre ambition ici est un mariage posthume entre les théories humanistes de Parker Follett et celles de Taylor
+
 - Mac Macartney et Antoine Cros pour leur transmission orale du feu des enfants lisible [ici](https://macmacartney.com/portfolio/thechildrensfire/)
-- Pablo Sevigne et Gauthier Chapelle (2017) *L’entraide, l’autre loi de la jungle*, Les liens qui libèrent éditions
+- Pablo Sevigne et Gauthier Chapelle (2017) L’entraide, l’autre loi de la jungle, Les liens qui libèrent éditions
+- Watzlawick, Weakland, Fisch (1974), Change: Principles of Problem Formation and Problem Resolution
+- Archer, L. A. (2009). Verbal Aikido®: The Art of Harmonious Communication Verbal Aikido Press.
 
-#### 6.2  Glossaire 
+### 6.2 Glossaire
 
- - Acteur : personne qui réalise quelque chose, les redevabilités d’un rôle par exemple.
- - Auto-diagnostic : outil permettant à une équipe de choisir avec quel prochain levier elle souhaite construire une coopération efficace et humaniste.
- - Cercle : une équipe de membres en charge d’un rôle qui est organisée selon la constitution. Cela correspond à une cellule ou une équipe dans d’autres approches.
- - Cercle amont : l’équipe plus grande qui comprend notre cercle.
- - Cercle ancrage : l’équipe la plus en amont de l'organisme, elle comprend toutes les cercles.
- - Cercle spécifique : un e équipe crée pour répondre à un besoin spécifique de son cercle amont. 
- - Collaborateur : dans le système hiérarchique, membre à qui le chef dit parfois comment réaliser son rôle.
- - Collègue : un collègue est une personne de l'organisme qui ne participe pas à la gouvernance.
- - Contrôle : action de tenir sa proposition, d’obtenir que quelque chose soit fait ou de se laisser guider (plus présente dans le monde pyramidal).
- - Constitution : l’ensemble des lois fondamentales de l’organisme. Elle règle l'organisation, le fonctionnement et les rapports de pouvoirs qui régissent les relations entre les membres au service de la raison d’être. Elle permet à chaque membre de l’organisme de trouver tous les éléments nécessaires pour interagir avec les autres membres et agir sur le fonctionnement de l’organisation.
- - Décision par concordance : processus avec un niveau de profondeur accru pour les décisions à fort enjeu.
- - Décision par consentement : aider le collectif à aboutir à une décision (stratégie ...) en gestion par consentement (GPC). 
- - Efficacité-humaniste : à la fois le système de valeurs qui sous-tend la démarche gouvernance cellulaire, un outil d'autodiagnostic et des actions pertinentes pour réussir une coopération productive et saine.
- - Egrégore : une énergie de groupe influencée par les désirs de plusieurs personnes unis dans un but commun.
- - Elément : module activable et désactivable par un cercle selon les besoins qu’elle rencontre.
- - Espace lien : tous les temps, postures, processus permettant de cultiver ou restaurer la relation.
- - Espace organisation : régit le « qui fait quoi », tous les temps, postures, processus permettant de s’accorder sur ce qui doit être fait.
- - Espace sens : tous les temps, postures, processus permettant d’approfondir seul ou en équipe une raison d’être, un questionnement éthique, une motivation interne, une stratégie, etc.
- - Gestion par tension : utiliser les tensions comme source des prochaines actions. 
- - Inclusion : action de faire de la place, donner du temps, considérer ou prendre de la place, du temps.
- - Membre ou membre gouvernant : un membre de l’organisme affecté à un rôle dans un cercle. Il participe ainsi à la gouvernance.
- - Ouverture : action de dévoiler en authenticité et profondeur sa représentation, sa vérité ou d’accueillir des « vérités » extérieures à soi.
- - Organisation : organigrammes en cercles et rôles, règles, politiques et processus.
- - Organisme : entreprise, association, mairie, fondation et toutes structures juridiques où des humains coopèrent.
- - Politique : accord ou règle décidée par un cercle qui s’applique soit au cercle seul, soit aussi aux cercles spécifiques.
- - Redevabilité : ce qui est attendu de mon rôle, ce que les autres peuvent me demander, ce sur quoi ils peuvent compter.
- - Référent : un membre qui représente une catégorie de collègues sans organisation particulière.
- - Régulation : un temps et des processus pour restaurer la relation avec une ou plusieurs autres personnes.
- - Rôle : une fonction utile aux membres du cercle constituée d’un nom, d’une raison d’être et/ou de redevabilités. Une personne affectée à un rôle est leader de ce rôle. Cette personne ne réalise pas forcément elle-même les attendus, cependant, si quelqu’un a un besoin et le demande, elle se charge de faire en sorte que les redevabilités soient réalisées. Les cercles et les projets sont des rôles particuliers.
- - Rôles lead, facilitation, mémoire, représentation, simplification, source : voir les diapos correspondantes.
- - Temps d’élection sans candidat : affecter un rôle. 
- - Temps d’opération (ou Circuit des demandes et services): affecter des actions nécessaires pour avancer dans le travail. 
- - Temps de palabre : temps d’échange autour d’un sujet qui vise la réflexion mais pas la décision. 
- - Temps de régulation : restaurer la relation avec une ou plusieurs autres personnes. 
- - Temps de réorganisation : créer un rôle ou le modifier pour répondre à un besoin. 
- - Temps de sens : réfléchir à plusieurs sur une raison d’être, une question éthique, etc.
- - Tension : ressentir une motivation (tension vers) ou une crispation (tension par).
+Principaux termes utilisés :
 
-## 7) Licence et contributeur.ices 
+- **Acteur** : personne qui réalise quelque chose, les redevabilités d’un rôle par exemple.
+- **Auto-diagnostic** : outil permettant à une équipe de choisir avec quel prochain levier elle souhaite construire une coopération efficace et humaniste.
+- **Cercle** : une équipe de membres en charge d’un rôle qui est organisée selon la constitution. Cela correspond à une cellule ou une équipe dans d’autres approches.
+- **Cercle amont** : l’équipe plus grande qui comprend notre cercle.
+- **Cercle ancrage** : l’équipe la plus en amont de l’organisme, elle comprend tous les cercles.
+- **Cercle spécifique** : une équipe créée pour répondre à un besoin spécifique de son cercle amont.
+- **Collaborateur** : dans le système hiérarchique, membre à qui le chef dit parfois comment réaliser son rôle.
+- **Collègue** : un collègue est une personne de l’organisme qui ne participe pas à la gouvernance.
+- **Contrôle** : action de tenir sa proposition, d’obtenir que quelque chose soit fait ou de se laisser guider (plus présente dans le monde pyramidal).
+- **Constitution** : l’ensemble des lois fondamentales de l’organisme. Elle règle l'organisation, le fonctionnement et les rapports de pouvoirs qui régissent les relations entre les membres au service de la raison d’être. Elle permet à chaque membre de l’organisme de trouver tous les éléments nécessaires pour interagir avec les autres membres et agir sur le fonctionnement de l’organisation.
+- **Décision par concordance** : processus avec un niveau de profondeur accru pour les décisions à fort enjeu.
+- **Décision par consentement** : aider le collectif à aboutir à une décision en gestion par consentement (GPC).
+- **Efficacité-humaniste** : à la fois le système de valeurs qui sous-tend la démarche gouvernance cellulaire, un outil d'autodiagnostic et des actions pertinentes pour réussir une coopération productive et saine.
+- **Egrégore** : une énergie de groupe influencée par les désirs de plusieurs personnes unis dans un but commun
+- **Elément** : module activable et désactivable par un cercle selon les besoins qu’il rencontre.
+- **Espace lien** : tous les temps, postures, processus permettant de cultiver ou restaurer la relation.
+- **Espace organisation** : régit le « qui fait quoi », tous les temps, postures, processus permettant de s’accorder sur ce qui doit être fait.
+- **Espace sens** : tous les temps, postures, processus permettant d’approfondir seul ou en équipe une raison d’être, un questionnement éthique, une motivation interne, etc.
+- **Gestion par tension** : utiliser les tensions comme source des prochaines actions.
+- **Inclusion** : action de faire de la place, donner du temps, considérer ou prendre de la place, du temps.
+- **Membre ou membre gouvernant** : un membre de l’organisme affecté à un rôle dans un cercle qui participe à la gouvernance.
+- **Ouverture** : action de dévoiler en authenticité et profondeur sa représentation, sa vérité ou d’accueillir des « vérités » extérieures à soi.
+- **Organisation** : organigrammes en cercles et rôles, règles, politiques et processus
+- **Organisme** : entreprise, association, mairie, fondation et toutes structures juridiques où des humains coopèrent.
+- **Politique** : accord ou règle décidée par un cercle qui s’applique soit au cercle seul, soit aussi aux cercles spécifiques.
+- **Redevabilité** : ce qui est attendu de mon rôle, ce que les autres peuvent me demander, ce sur quoi ils peuvent compter.
+- **Référent** : un membre qui représente une catégorie de collègues sans organisation particulière.
+- **Régulation** : un temps et des processus pour restaurer la relation avec une ou plusieurs autres personnes.
+- **Rôle** : une fonction utile aux membres du cercle constituée d’un nom, d’une raison d’être et/ou de redevabilités. Une personne affectée à un rôle est leader de ce rôle. Cette personne ne réalise pas forcément elle-même les redevabilités, cependant, si quelqu’un a un besoin et le demande, elle se charge de faire en sorte que les redevabilités soient réalisées. Les cercles et les projets sont des rôles particuliers.
+- **Rôles lead, facilitation, mémoire, représentation, simplification, source** : voir les diapos correspondantes.
+- **Temps d’élection sans candidat** : affecter un rôle.
+- **Temps d’opération (ou Circuit des demandes et services)** : affecter des actions nécessaires pour avancer dans le travail.
+- **Temps de palabre** : temps d’échange autour d’un sujet qui vise la réflexion mais pas la décision.
+- **Temps de réorganisation** : créer un rôle ou le modifier pour répondre à un besoin.
+- **Temps de sens** : réfléchir à plusieurs sur une raison d’être, une question éthique, etc.
+- **Tension** : ressentir une motivation (tension vers) ou une crispation (tension par).
 
-### 7.1  Licence 
+# 7 Licence et contributeurs
 
-Cette œuvre est mise à disposition selon les termes de la [Licence Creative Commons Attribution - Partage dans les Mêmes Conditions 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/). [Ici la version française](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) 
+La démarche gouvernance cellulaire
 
-Cellular Governance® est une marque déposée ainsi que Gouvernance Cellulaire® et les logos associés ([lien  logo](https://user-images.githubusercontent.com/38285180/110956828-cb248c80-8329-11eb-982b-9c91dfeba4be.png))
+### 7.1 Licence CCbySA
 
-La démarche gouvernance Cellulaire est définie dans le document enregistré sous github et nulle part ailleurs. (https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire/blob/master/Cellular%20Governance%20_%20Gouvernance%20Cellulaire.md)
+#### Licence
 
-**Vous devez simplement inclure un lien vers https://cellulargovernance.org quand vous l’utilisez**  
+Cette œuvre est mise à disposition selon les termes de la [Licence Creative Commons Attribution - Partage dans les mêmes Conditions 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/). [Ici la version française](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+
+Cellular Governance® est une marque déposée ainsi que démarche gouvernance Cellulaire® et les logos associés ([lien logo](https://user-images.githubusercontent.com/38285180/50234086-2ec2e800-03b5-11e9-9a84-4cb2a1377e7c.png)).
+
+La Gouvernance Cellulaire est définie dans le document enregistré sous github et nulle part ailleurs. ([https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire/blob/master/Cellular%20Governance%20_%20Gouvernance%20Cellulaire.md](https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire/blob/master/Cellular%20Governance%20_%20Gouvernance%20Cellulaire.md))
+
+Vous devez simplement inclure un lien vers [https://cellulargovernance.org](https://cellulargovernance.org) quand vous l’utilisez.
 
 Vous pouvez copier, distribuer, communiquer et transformer ces contenus pour toute utilisation y compris commerciale.
 
 #### Intention
 
-Nous voulons participer à construire le monde dans lequel nous souhaitons vivre. La licence ouverte permet à chacun de faire sa part en utilisant ce que nous avons créé, c’est ce que nous pouvons imaginer de mieux pour notre œuvre.
+Nous voulons participer à construire le monde dans lequel nous souhaitons vivre.
 
-Toute proposition d’évolution non intégrée dans les futures versions peut donner suite à un autre projet, c’est le côté viral de la licence ouverte, lâchez-vous ! 
+La licence ouverte permet à chacun de faire sa part en utilisant ce que nous avons créé, c’est ce que nous pouvons imaginer de mieux pour notre œuvre.
+
+Toute proposition d’évolution non intégrée dans les futures versions peut donner suite à un autre projet, c’est le côté viral de la licence ouverte, lâchez-vous !
 
 #### Devoir de partage
 
-Le « Share Alike » impose un partage sous les mêmes conditions pour éviter la captation des biens communs par des brevets.
+Le « Share Alike » impose un partage sous la même licence pour éviter la captation des biens communs par des brevets.
+
 Merci de prévenir la communauté sur le forum cellulargovernance.org si vous produisez une évolution ou si vous voyez une dérive.
 
 #### Notre choix
@@ -2562,26 +2576,39 @@ Notre méthodologie avec une personne source (Jeanluc Christin, auteur principal
 
 Le droit français impose de nommer un auteur avant de mettre le contenu en licence libre, ce à quoi nous consentons même si notre visée est que l’œuvre vive par elle-même.
 
-### 7.2  Contributeur.ices
+### 7.2 Contributeurs
 
-#### Equipe gouvernance cellulaire 
-Depuis septembre 2019, une équipe est active pour tester, améliorer, transmettre et faire connaître la méthode. L’équipe est aujourd’hui organisée en 5 cercles.
+#### Equipe gouvernance cellulaire
 
-#### Cercle laboratoire
-Apporter à une communauté de praticiens-chercheurs des ressources pour expérimenter en sécurité la démarche gouvernance cellulaire, dans son sens et ses processus.
+Depuis septembre 2019, une équipe est active pour tester, améliorer, transmettre et faire connaitre la méthode. L’équipe est aujourd’hui organisée en 5 cercles.
+
+#### cercle laboratoire
+
+*Apporter à une communauté de praticiens-chercheurs des ressources pour expérimenter en sécurité la gouvernance cellulaire, dans son sens et ses processus.*
+
 Olivier Daniel Thomas, Jean-Christophe Ciceron, Christophe Hérault, Anne Hervé-Minvielle, Stéphanie De Susanne, Georges Comby, David Drayer (rôle lead).
 
-#### Cercle rayonnement 
-Inspirer et enchanter le monde de l'organisme et ses acteurs par la plateforme d'expression et d'animation de la communauté gouvernance cellulaire.
+#### cercle rayonnement
+
+*Inspirer et enchanter le monde de l'organisme et ses acteurs par la plateforme d'expression et d'animation de la communauté gouvernance cellulaire.*
+
 Marion Rigaux, David Drayer, Georges Comby, Olivier Soudieux, Nicolas Begel (rôle lead).
 
-#### Cercle sève : le Cercle qui prend soin de la vie du collectif
-Avec l'énergie du vivant, soutenir le collectif dans son déploiement et prendre soin des individus dans leur capacité à œuvrer en son sein.
+#### cercle sève : le cercle qui prend soin de la vie du collectif
+
+*Avec l'énergie du vivant, soutenir le collectif dans son déploiement et prendre soin des individus dans leur capacité à œuvrer en son sein.*
+
 Juliette Le Roy, Laurent Favia, Nicolas Begel, Mathilda Gentil, Jean-Christophe Ciceron (rôle lead).
 
-#### Cercle ancrage 
-A travers la connaissance précise de la démarche gouvernance cellulaire et de ses évolutions, stimuler la vie organique du collectif. 
-Christophe Herault, David Drayer, Jean-Christophe Ciceron, Nicolas Begel (cercle sans rôle lead).
+#### cercle ancrage
+
+*A travers la connaissance précise de la démarche gouvernance cellulaire et de ses évolutions, stimuler la vie organique du collectif.*
+
+Christophe Hérault, David Drayer, Jean-Christophe Ciceron, Nicolas Begel (cercle sans rôle lead).
+
+#### Relecture
+
+Damien Richard
 
 #### Relecture
 Damien Richard
