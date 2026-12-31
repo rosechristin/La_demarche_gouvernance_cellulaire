@@ -1922,10 +1922,10 @@ Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilit
 2. Choix de la durée max.
 3. Fermer les yeux, se connecter à ses ressentis, ses pensées, sa respiration.
 4. Lecture de la décision.
-3. Suis-je 100% d’accord avec la décision :
+5. Suis-je 100% d’accord avec la décision :
    - même si ce n’est pas ma préférence
    - compte-tenu de là où en est notre collectif, de notre raison d’être et de ce que nous avons à faire ?
-4. Qu’est-ce que je ressens ?
+6. Qu’est-ce que je ressens ?
 7. Ouvrir les yeux.
 8. Répondre « oui ». Toute autre chose signifiera non (ouais, ok, hésitations, etc.)
 9. Intégration des « non » : que faudrait-il pour que tu sois 100% d’accord ?
