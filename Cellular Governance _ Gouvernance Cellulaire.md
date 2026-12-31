@@ -1963,144 +1963,122 @@ Si le collectif n’arrive pas à une décision dans les temps impartis, la déc
 
 les membres qui n’avaient pas prononcé exactement « oui » pourront revenir après avoir expérimenté la décision et clarifié leur besoin pour proposer une nouvelle proposition.
 
-# 5 Méthodes 
+# 5 Méthodes pour concevoir et utiliser votre gouvernance
 
-pour concevoir votre gouvernance
+### 5.1 Valeurs du collectif ou principes managériaux
 
-### 5.1  Pilotage de soi 
+#### Repères du schéma
 
-#### Raison d’être
+- Garder, développer :
+  - Notre base, que nous voulons consolider
+  - Patrimoine identitaire : « C’est nous »
+  - Notre étoile, vers quoi nous voulons tendre
+  - Imagination, innovation
+- Abandonner, minimiser :
+  - Les deuils à envisager, ce que nous étions
+  - Les rêves qui passent en second plan
 
-Ecouter les personnes qui sont en tension interne, notamment par rapport à des décisions qui ont été prises. 
+#### Intention
 
-Aider la personne à restaurer sa puissance d’agir et à décider ce qu’elle veut engager pour réduire sa tension.
+Soutenir un temps de conversation pour qu’un collectif s’accorde sur ses valeurs.
 
-Accueillir, apporter de l’empathie, de la chaleur humaine. 
+Bien sûr, chacun·e conservera en parallèle ses valeurs personnelles.
 
-#### Préparation 
+Il est possible d’utiliser cet élément pour s’accorder sur des principes managériaux en remplaçant « valeurs » par « principes managériaux » pour les organismes avec fonctions managériales ou pour aborder la façon d’exercer le rôle pilotage.
 
-Ce process peut être utilisé :  
- - par une personne impactée (seule, ou en se faisant accompagner),
- - lors de discussions entre collègues avec l’accord de la personne. 
+#### Qu’est-ce qu’une valeur ?
 
-#### Process
+Le sujet des valeurs d’un collectif parle de qui nous sommes et de qui nous voulons être. Comme la raison d’être, les valeurs sont des guides pour les décisions, l’adaptation des processus et les comportements des membres de l’équipe. Elles nécessitent d’être transformées en éléments concrets pour réellement exister. Il est préférable de ne pas évaluer l’application des valeurs par quelqu’un car cela risque d’entraîner une exigence déplacée sur la personne. La gestion par tension est une meilleure réponse quand il y a besoin d’ajustements, avec en particulier le « temps de circuit des demandes ».
 
-Le rôle facilitation passe par différentes étapes.
+#### Inclusion
 
-1. Réalité : rappelle ce qu'il s’est passé, les faits.
-2. Vécu : qu’as-tu éprouvé pendant la prise de décision ?
-3. Aspiration : comment aurais-tu aimé que cela se passe ? 
-4. Attente : qu’aurais-tu aimé que les autres fassent ? 
+Chacun nomme comment il arrive.
 
-Les prochaines fois...
+*Le processus peut être différent*
 
-5. Décision /soi : parmi ce que tu attendais des autres, que peux tu/veux tu faire directement toi-même ?
-6. Décision /autres : que vas-tu demander ? A qui ? Dans quel rôle ? 
+#### Processus
 
-7. Décision : maintenant que tu as clarifié cela, que choisis tu de faire par rapport à cette décision qui a déjà été prise et avec laquelle tu n’étais pas serein ? 
+Ce processus nécessite un rôle facilitation qui peut participer. Le temps nécessaire va de 30 minutes à quelques heures.
 
-##### Clôture   
+Deux cartes dynamiques sont préparées : une pour les comportements et une pour les valeurs.
 
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+Temps comportements : en sous-groupe, chacun·e écrit en silence sur des post-its 3 comportements qui leur ressemblent. Ensuite ils mettent en commun leurs productions et synthétisent. Chaque sous groupe colle ses post-its sur la carte dynamique des comportements du collectif avec ou sans commentaires. Tous les participants prennent connaissance du résultat.
+
+Une sélection peut être effectuée à ce stade en gardant les comportements les plus parlants
+
+Temps valeurs : En sous groupes, mise en commun et discussion sur les valeurs qui sont révélées par ces comportements. Puis les participants répartissent les valeurs précédentes sur la carte des valeurs du collectif et les regroupent. S’il y a plusieurs sous-groupes, la restitution en plénière est effectuée à ce stade. Ils vérifient que ce choix est cohérent avec la raison d’être. Ils améliorent le résultat en ajoutant ou retirant des valeurs. Ils repèrent les convergences et les désaccords. Quand les différents points de vue sont suffisamment clairs, les participants peuvent passer à une décision collective (par exemple en décision par consentement consolidée en concordance) pour retenir quelques valeurs.
+
+temps de palabre (30’) : pour évoquer comment ces valeurs prennent forme concrètement dans l’organisme (par exemple dans l’organisation, ou dans les relations internes, ou dans la stratégie commerciale, etc).
+
+Un quatrième temps, éventuellement décalé ou animé dans chaque cercle, permet de préparer une proposition sur la carte dynamique des comportements pour clarifier comment on attend que ces valeurs s’expriment en termes de comportements.
+
+#### Clôture
+
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
 ### 5.2 Création raison d’être
 
-#### Raison d’être 
-Co-construire une raison d’être quand elle ne s’actualise pas suffisamment par itérations spontanées. 
+#### Raison d’être
 
-#### Méthode    
-Le processus peut être différent, celui-ci présente l’intérêt de dépasser les capacité du mental.
+Co-construire une raison d’être quand elle ne s’actualise pas suffisamment par itérations spontanées.
 
-#### Inclusion  
+#### Méthode
+
+*Le processus peut être différent, celui-ci présente l’intérêt de dépasser les capacités du mental.*
+
+#### Inclusion
+
 Les invités sont les personnes (ou leurs représentants) concernées et celles compétentes pour le sujet.
 
 Tour d’inclusion : comment je me sens en arrivant ?
 
 #### Processus
-Passer par le dessin (feutres de couleurs, sous groupes de 5-6) :
 
-1. Dessiner d’où vient votre organisme, son histoire (sous groupes « historiques » s’il y a lieu).
-   Repérer ce que vous avez laissé derrière vous aux étapes clefs.
-2. Restitution.
-3. Dessiner l'organisme actuel (éventuellement modifier les groupes).
-   Repérer les tensions.
-4. Dessiner le futur organisme (mélanger les membres ou collègues  des différents groupes historiques).
-   Repérer les différences par rapport à aujourd’hui.
-   Qu’allez-vous devoir abandonner ? Qu’allez-vous gagner au changement ? 
-5. Restitutions.
-6. Créer une phrase de raison d’être en mode consentement consolidée par concordance comprenant : 
-   - ce que l'organisme va apporter (nous allons créer…),
-   - comment elle va procéder (en…),
-   - la motivation de fond (parce que nous considérons important de…).
+Passer par le dessin (feutres de couleurs, sous-groupes de 5-6) :
+
+- Dessiner d’où vient votre organisme, son histoire (sous-groupes « historiques » s’il y a lieu). Repérer ce que vous avez laissé derrière vous aux étapes clefs.
+- Restitution.
+- Dessiner l’organisme actuel (éventuellement modifier les groupes). Repérer les tensions.
+- Dessiner le futur organisme (mélanger les membres ou collègues des différents groupes historiques). Repérer les différences par rapport à aujourd’hui. Qu’allez-vous devoir abandonner ? Qu’allez-vous gagner au changement ?
+- Restitutions.
+- Créer une phrase de raison d’être en mode consentement consolidée par concordance comprenant :
+  - ce que l’organisme va apporter (nous allons créer…),
+  - comment elle va procéder (en…),
+  - la motivation de fond (parce que nous considérons important de…).
 
 #### Elégance
 
-Nous avons entendu cette pratique géniale qui consiste à s’engager auprès des jeunes générations autour d’un petit « feu des enfants » au moment des décisions à fort enjeu. Ce feu symbolise les 7 générations futures. Cette coutume issue des Indiens Lakotas interdit de prendre une décision qui nuirait aux générations futures. 
-Elle paraît particulièrement pertinente pour réfléchir à la raison d’être d’un organisme à l’heure actuelle. 
+Nous avons entendu cette pratique géniale qui consiste à s’engager auprès des jeunes générations autour d’un petit « feu des enfants » au moment des décisions à fort enjeu. Ce feu symbolise les 7 générations futures. Cette coutume issue des Indiens Lakotas interdit de prendre une décision qui nuirait aux générations futures. Elle paraît particulièrement pertinente pour réfléchir à la raison d’être d’un organisme à l’heure actuelle.
 
-#### Clôture   
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
+#### Clôture
 
-### 5.3 Valeurs du collectif
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-![image](https://github.com/jeanlucchristin/La_demarche_gouvernance_cellulaire/assets/38285180/93031459-9d20-4a54-bc1d-4256697cead3)
+### 5.3 Feedback
 
-Figure  5.3 Carte des valeurs du collectif
+#### Raison d’être
 
-#### Intention :
-Soutenir un temps de conversation pour qu’un collectif s’accorde sur ses valeurs. 
+Donner des informations aux autres pour qu’ils gagnent en conscience sur ce que leurs actions ou comportements déclenchent
 
-Bien sûr, chacun·e conservera en parallèle ses valeurs personnelles. 
-
-Il est possible d’utiliser cet élément pour s’accorder sur des principes managériaux en remplaçant « valeurs » par « principes managériaux » pour les organismes avec fonctions managériales ou pour aborder la façon d’exercer le rôle pilotage.
-
-#### Qu’est-ce qu’une valeur ?
-Le sujet des valeurs d’un collectif parle de qui nous sommes et de qui nous voulons être. Comme la raison d’être, les valeurs sont des guides pour les décisions, l’adaptation des processus et les comportements des membres de l’équipe. Elles nécessitent d’être transformées en éléments concrets pour réellement exister. Il est préférable de ne pas évaluer l’application des valeurs par quelqu’un car cela risque d’entraîner une exigence déplacée sur la personne. La gestion par tension est une meilleure réponse quand il y a besoin d’ajustements, avec en particulier le « temps d’opération ». 
-
-#### Inclusion  
-Chacun nomme comment il arrive.
-
-Le processus peut être différent.
-
-#### Processus :
-Ce processus nécessite un rôle facilitation et un temps confortable (2 à 4 heures). Selon la taille de l’organisme, il sera réalisé par tous ou par un échantillon représentatif ou par un cercle (ancrage par exemple). 
-
- - **Temps préparatoire** : en sous-groupe de 12 maximum, chacun·e écrit 3 comportements « Ca, c’est vraiment nous » et 3 comportements « Ca, c’est vraiment pas nous ».
-   - Mise en commun et discussion sur les valeurs qui sont révélées par ces deux types de comportements.
- - Dans un **second temps**, les participants répartissent les valeurs précédentes sur la carte des valeurs du collectif et  les regroupent. Ils vérifient que ce choix est cohérent avec la raison d’être. Ils améliorent le résultat en ajoutant ou retirant des valeurs. Ils repèrent les convergences et les désaccords.
- - S’il y a plusieurs sous-groupes, la restitution en plénière est effectuée à ce stade.
- - Quand les différents points de vue sont suffisamment clairs, les participants peuvent passer à une décision collective (par exemple en GPC consolidée en concordance) pour retenir quelques valeurs.
- - Un **troisième temps** de palabre (30’) permet d’évoquer comment ces valeurs prennent forme concrètement dans l’organisme (par exemple sur l’organisation, ou sur les relations internes, ou sur la stratégie commerciale, etc).
- - Un **quatrième temps**, éventuellement décalé ou animé dans chaque cercle permet de choisir comment déployer ces valeurs. 
-
-Clôture
-Chacun nomme en une fois comment il a vécu ce temps du point de vue de l’efficacité, du lien humain et de ses valeurs.
-
-### 5.4 Feedback
-
-#### Raison d’être 
-
-Donner des informations aux autres pour qu’ils gagnent en conscience sur ce que leurs actions ou comportements déclenchent.
-
-Reconnaître nos collègues dans ce qu’ils apportent.
+Reconnaitre nos collègues dans ce qu’ils apportent.
 
 #### Préparation
 
-Il nous faut être attentifs au fait que notre perception des actions et comportements d’un collègue est biaisée par : 
+Être attentif au fait que notre perception des actions et comportements d’un collègue est biaisée par : la sympathie ou antipathie que l’on éprouve pour la personne ; la prégnance de la dernière observation au détriment de toutes les précédentes ; les difficultés rencontrées récemment sur d’autres sujets (avec ou sans ce collègue) ; la quantité de contact ; ce que nous croyons savoir de cette personne plus ou moins consciemment ; notre propre estime de soi à cet instant ; nos idées préconçues ; notre absence de distanciation.
 
-la sympathie ou antipathie que l’on éprouve pour la personne ; la prégnance de la dernière observation au détriment de toutes les précédentes ; les difficultés rencontrées récemment sur d’autres sujets (avec ou sans ce collègue) ; la quantité de contact ; ce que nous croyons savoir de cette personne plus ou moins consciemment ; notre propre estime de soi à cet instant ; nos idées préconçues ; notre absence de distanciation.
-
-#### Intention 
+#### Intention
 
 Clarifier notre intention avant de faire un feedback et peut-être la nommer évite beaucoup de faux pas involontaires.
 
 #### Process
-Un feedback utile professionnellement comporte :
- - une observation (tu as fait ceci…),
- - ses conséquences pour soi (j’ai apprécié / pas apprécié parce que cela reconnaît / nie mon travail…),
- - une demande éventuelle (c’est top, continue / une autre fois merci de…).
 
-#### Indigestion 
+Un feedback utile professionnellement comporte :
+
+- une observation (tu as fait ceci…),
+- ses conséquences pour soi (j’ai apprécié / pas apprécié parce que cela reconnaît / nie mon travail…),
+- une demande éventuelle (c’est top, continue / une autre fois merci de…).
+
+#### Indigestion
 
 Comme pour la nourriture, chacun a ses besoins et ses limites en termes de feedbacks (qui sont des signes de reconnaissance).
 
@@ -2108,118 +2086,289 @@ Il importe de ne pas forcer le receveur : lui demander s’il est d’accord pou
 
 Il est bénéfique de considérer ses propres besoins : demander un feedback, s’en donner à soi-même.
 
-### 5.5 Variantes décisions collectives 
+### 5.4 Pilotage de soi
 
-#### Variante « Vote au Carton »
+#### Raison d’être
 
-Il s’agit d’une variation de la décision par consentement adaptée aux grandes assemblées proposée par l’université du nous à la FPGT (Fédération des Professionnels de la Gestalt Thérapie) qui l’utilise ainsi : 
+Soutenir les personnes qui sont en tension interne, notamment par rapport à des décisions qui ont été prises.
 
-La proposition est présentée.
+Aider la personne à restaurer sa puissance d’agir et à décider ce qu’elle veut engager pour réduire sa tension.
 
-Les personnes lèvent un carton parmi trois couleurs : 
- - Vert = je suis d’accord.
- - Jaune = j’ai envie d’exprimer quelque chose et je suis d’accord.
- - Rouge = Une raison impérieuse m’oblige à bloquer cette décision, j’ai une objection.
+Accueillir, apporter de l’empathie, de la chaleur humaine.
 
-Le processus de GPC reprend ensuite avec les étapes de test des objections, de bonification et de re-décision. Une version 2 peut-être crée par le rôle proposition même si il n’y a eu que des cartons verts et jaunes. 
+#### Préparation
 
-#### Variante réorganisation : « boite à idée » 
+Ce process peut être utilisé :
 
-Le rôle facilitation distribue la parole selon les étapes suivantes : 
+- par une personne impactée (seule, ou en se faisant accompagner),
+- lors de discussions entre collègues avec l’accord de la personne.
 
-1. Demandeur, quelle tension souhaites-tu réduire ? 
-2. Tous, avez-vous des besoins de clarification ?
-3. Chacun en une seule fois : quelle est votre meilleure idée, quelles sont vos réactions, préférences, influences, ressentis ?
-4. Demandeur, quelle est ta proposition ?
-5. Le processus redevient celui du consentement après la V2. Chacun se questionne : puis-je composer avec cette proposition ou ne puis-je pas ? Ceux qui ne peuvent pas ont une objection.
+#### Process
 
-#### Variante à la levée des objections : « inspiration Université Du Nous »
+Le rôle facilitation passe par différentes étapes.
 
-Après avoir rédigé sa version 2 (étape 7), le proposeur abandonne son rôle. 
+- Réalité : rappelle ce qu’il s’est passé, les faits.
+- Vécu : qu’as-tu éprouvé pendant la prise de décision ?
+- Aspiration : comment aurais-tu aimé que cela se passe ?
+- Attentes : qu’aurais-tu aimé que les autres fassent ?
 
-Toute l’équipe est en charge de lever les éventuelles objections en répondant à la fois à la tension exprimée au départ et à la tension exprimée lors de l’objection. Cette variante n’est habituellement pas utilisée en réorganisation.
+Les prochaines fois…
 
-### 5.6 Curseur managérial, que fait le rôle pilotage de votre cercle ?
+- Décision /soi : parmi ce que tu attendais des autres, que peux-tu/veux-tu faire directement toi-même ?
+- Décision /autres : que vas-tu demander ? A qui ? Dans quel rôle ?
 
-#### Système 
+Décision : maintenant que tu as clarifié cela, que choisis-tu de faire par rapport à cette décision qui a déjà été prise et avec laquelle tu n’étais pas serein ?
 
-L’organisation cellulaire est compatible avec une organisation pyramidale. 
+#### Clôture
 
-#### Les points communs entre les systèmes pyramidal et cellulaire  
+Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
- - La raison d’être et les redevabilités du cercle répondent aux besoins de l’équipe amont.
- - Le rôle lead cellulaire et le rôle manager ont pour redevabilités : veiller au cap ; choisir les priorités stratégiques ; résoudre les conflits de priorités ; répartir les ressources disponibles ; affecter des membres ; construire une organisation de départ. 
+### 5.5 Variantes décisions collectives
 
-#### Les différences 
+#### Variante « simplicité »
 
- - Le manager pyramidal a pour redevabilités complémentaires : percevoir l’environnement ; orienter la raison d’être ; organiser l’équipe ; définir les priorités ; prendre en compte les demandes des membres ; donner du feedback et recadrer ; finaliser les décisions ; il est affecté au **rôle prendre soin des personnes**.
- - Des redevabilités peuvent être ajoutées au manager pyramidal.
- - En calage cellulaire, des redevabilités du manager pyramidal ont été déléguées aux membres du cercle.
+Les équipes qui souhaitent mobiliser peu d’énergie à l’apprentissage peuvent traiter en même temps l’étape 2 (Clarification) et l’étape 3 (Réactions). Cette variante est plus difficile pour le rôle proposition.
+
+#### Variante « multi-réactions»
+
+Quand un participant l’estime nécessaire, il demande un nouveau tour de réactions après l’amélioration de la proposition.
+
+#### Variante « Vote au Carton »
+
+Pour les grandes assemblées. Après présentation de la proposition, les personnes lèvent un carton parmi trois couleurs :
+
+- Vert = je suis d’accord
+- Jaune = j’ai envie d’exprimer quelque chose et je suis d’accord
+- Rouge = Une raison impérieuse m’oblige à bloquer cette décision, j’ai une objection
+
+Ensuite, soit le processus de GPC reprend avec les étapes de test des objections, de bonification et de re-décision, soit, en complément, les cartons jaunes sont écrits, collectés et confiés à une équipe en charge de décider d’une amélioration.
+
+#### Variante « boite à idée »
+
+Le rôle facilitation distribue la parole selon les étapes suivantes :
+
+- Demandeur, quelle tension souhaites-tu réduire ?
+- Tous, avez-vous des besoins de clarification ?
+- Chacun en une seule fois : quelle est votre meilleure idée, quelles sont vos réactions, préférences, influences, ressentis ?
+- Demandeur, quelle est ta proposition ?
+
+Le processus redevient celui du consentement après la V2. Chacun se questionne : puis-je composer avec cette proposition ou ne puis-je pas ? Ceux qui ne peuvent pas ont une objection.
+
+#### Variante « blocages »
+
+La situation et une proposition sont expliquées. Chacun se questionne : Dois-je bloquer cette proposition ? ( reprise à l’étape 5).
+
+#### Schéma de la variante « simplicité »
+
+1. Présenter la proposition V1
+   - Propositions individuelles & arguments
+2. Tour de questions et réactions
+   - En une fois : ressentis, avis, pensées, préférences, suggestions. Influencer
+3. Amélioration de la proposition (V2 ?)
+   - la même que la V1, ou modifiée, ou retrait
+   - Explications
+4. Tour de blocage (objections impératives)
+   - Puis-je composer avec ?
+   - Existe-t-il une raison qui nous causerait du tort ou nous ferait régresser ?
+5. Intégration des objections
+   - Quel est le danger concrètement ? Enrichissement en intelligence collective jusqu’à résolution
+
+### 5.6 Curseur managérial : que fait le rôle pilotage de votre cercle ?
+
+#### Schéma : rôle lead, manager pyramidal et équipe
+
+##### rôle lead
+
+- Veiller au cap
+- Choisir les priorités stratégiques
+- Résoudre les conflits de priorité
+- Répartir les ressources disponibles
+- Affecter des membres
+- Construire une organisation de départ
+
+##### manager pyramidal (compléments)
+
+*En complément du rôle lead :*
+
+- Percevoir l’environnement
+- Ajuster la raison d’être
+- Applique le rôle prendre soin des personnes
+- Organiser l’équipe
+- Définir les priorités
+- Prendre en compte les demandes des membres
+- Evaluer, donner du feedback et recadrer
+- Soutenir les membres dans la réalisation de leurs rôles
+- Veiller au développement des compétences dans l’équipe
+- Valider les congés et les évolutions de rémunération
+- Finaliser les décisions
+- Rendre compte à l’équipe amont
+
+##### équipe
+
+Toutes les redevabilités peuvent être attribuées à l’équipe plutôt qu’au manager/rôle lead. L’équipe choisit alors comment elle réalise chaque redevabilité : soit en l’inscrivant dans les redevabilités d’un rôle de l’équipe (existant ou à créer), soit en l’inscrivant dans les redevabilités de toute l’équipe (avec un processus de décision : élections sans candidats, décisions collectives, temps spécifiques…)
+
+En complément, chaque membre d’équipe doit :
+
+- Energiser les redevabilités et objectifs de ses rôles
+- Tenir compte des priorités stratégiques de l’équipe
+- Agir en fonction des décisions prises
+- Respecter la constitution ou les codes de l’équipe si il y en a
+
+#### Systèmes
+
+L’organisation cellulaire est compatible avec une organisation pyramidale.
+
+#### Les points communs entre les systèmes pyramidal et cellulaire
+
+La raison d’être et les redevabilités du cercle répondent aux besoins du cercle amont.
+
+Les redevabilités listées ici peuvent être réservées au cercle amont (ou au manageur supérieur).
+
+Le rôle lead cellulaire et le rôle manager ont pour redevabilités de : veiller au cap, choisir les priorités stratégiques, résoudre les conflits de priorités, répartir les ressources disponibles, affecter des membres, construire une organisation de départ.
+
+#### Les différences
+
+Le manager pyramidal peut avoir pour redevabilités complémentaires de : percevoir l’environnement, orienter la raison d’être, organiser l’équipe, définir les priorités, prendre en compte les demandes des membres, donner du feedback et recadrer, finaliser les décisions, soutenir les membres dans la réalisation de leurs rôles, veiller au développement des compétences dans l’équipe, valider les congés et les évolutions de rémunération et il est affecté au rôle prendre soin des personnes. (liste non exhaustive).
 
 #### Que fait le rôle pilotage de votre cercle ?
 
 Le rôle pilotage de l’équipe est décrit en cumulant des redevabilités du manager pyramidal et du rôle lead cellulaire.
 
-Les redevabilités restantes sont déléguées à l’équipe (si l’équipe les accepte).
+Toutes les redevabilités peuvent être attribuées à l’équipe plutôt qu’au rôle pilotage (si l’équipe les accepte). L’équipe choisit alors comment elle réalise chaque redevabilité :
 
-Les redevabilités prises en charge par l’équipe sont précisées. Elles seront affectées : 
- - soit à un rôle,
- - soit à toute l’équipe (ce qui implique d’utiliser un processus de décision collective). 
+- soit en l’inscrivant dans les redevabilités d’un rôle de l’équipe (existant ou à créer),
+- soit en l’inscrivant dans les redevabilités de toute l’équipe (avec un processus de décision associé : élections sans candidats, décisions collectives, temps spécifiques…)
 
-Ces réglages sont amenés à évoluer dans le temps. 
+Ces réglages peuvent évoluer dans le temps.
 
 ### 5.7 Niveaux d’autonomie
 
-#### Raison d’être 
+#### Tableau des niveaux d’autonomie
+
+|  | Réflexion | Décision | Action | Evaluation |
+| --- | --- | --- | --- | --- |
+| 0 | Manager | Manager | Manager | Manager |
+| 1 | Manager | Manager | Acteur | Manager |
+| 2 | Ensemble | Manager | Acteur | Manager |
+| 3 | Ensemble | Ensemble | Acteur | Manager |
+| 4 | Ensemble | Ensemble | Acteur | Ensemble |
+| 5 | Ensemble | Ensemble | Ensemble | Ensemble |
+| 6 | Ensemble | Acteur | Acteur | Ensemble |
+| 7 | Ensemble | Ensemble | Acteur | Acteur |
+| 8 | Acteur | Acteur | Acteur | Ensemble |
+| 9 | Ensemble | Acteur | Acteur | Acteur |
+| C | Rôle ou Acteur | Rôle ou Acteur | Rôle ou Acteur | Rôle ou Acteur |
+
+#### Repères du schéma
+
+- actuel ?
+- ambition ?
+- Pyramidal
+- Cellulaire
+- DECISION
+- ACTION
+- PERCEPTION
+- Pouvoir au manager
+- Pouvoir au groupe
+- Pouvoir au rôle
+
+#### Raison d’être
+
 Clarifier le niveau d’autonomie dans chaque rôle pour éviter que des incompréhensions ne déclenchent des conflits ou des lenteurs inutiles.
 
 #### Processus
+
 Le leader seul ou avec l’équipe évalue le niveau de délégation et d’autonomie réellement vécu et celui souhaité. Le niveau de délégation correspond à la latitude d’action et à la responsabilité donnée aux personnes qui sont affectées à un rôle, le niveau de liberté correspond à la latitude d’action prise par celles-ci.
 
 Le niveau d’autonomie est la résultante de ces deux dynamiques.
 
-Le niveau d’autonomie est clarifié en fonction de qui réfléchit à la meilleure option, qui décide de celle retenue, qui agit et qui évalue l’effet de l’action. 
-Ces quatre phases sont celles de l’ajustement continu APOD : agir, percevoir, s’orienter, décider (cf culture essai-apprentissage).
+Le niveau d’autonomie est clarifié en fonction de qui réfléchit à la meilleure option, qui décide de celle retenue, qui agit et qui évalue l’effet de l’action.
 
-Chacune de ces quatre phases peut être assurée soit par le manager seul, soit ensemble, soit par le collaborateur/acteur seul. 
-« Ensemble » signifie soit le manager et le collaborateur soit toute l’équipe.
+Ces quatre phases sont celles de l’ajustement continu APOD : agir, percevoir, s’orienter, décider (cf culture agir-apprendre).
+
+Chacune de ces quatre phases peut être assurée soit par le manager seul, soit ensemble, soit par le collaborateur/acteur seul. « Ensemble » signifie soit le manager et le collaborateur, soit toute l’équipe.
 
 #### Calage pyramidal
-Quand le manager assure la réflexion, la décision et l’évaluation, les collaborateurs dépendent de leur manager pour savoir quoi faire. Le réglage est dit de « pouvoir au manager ».
+
+Quand le manager assure la réflexion, la décision et l’évaluation, les collaborateurs dépendent de leur manager pour savoir quoi faire. Le réglage est dit de « pouvoir au manager ».
 
 #### Calage collectif
-Quand le groupe assure la réflexion, la décision et l’évaluation, les acteurs dépendent de leur collectif pour savoir quoi faire. 
-Le réglage est dit de « pouvoir au groupe ». 
+
+Quand le groupe assure la réflexion, la décision et l’évaluation, les acteurs dépendent de leur collectif pour savoir quoi faire. Le réglage est dit de « pouvoir au groupe ».
 
 #### Calage cellulaire
-Quand l'acteur assume la liberté de réfléchir, décider, agir (ou laisser agir) et évaluer l’impact de son action, l’équipe est en calage cellulaire. La liberté est telle qu’il y a peu besoin de s’accorder. Le réglage est dit de « pouvoir au rôle ».
 
-####  Réglage
+Quand l’acteur assume la liberté de réfléchir, décider, agir (ou laisser agir) et d’évaluer l’impact de son action, l’équipe est en calage cellulaire. La liberté est telle qu’il y a peu besoin de s’accorder. Le réglage est dit de « pouvoir au rôle ».
+
+#### Réglage
+
 Le niveau d’autonomie idéal est celui choisi par l’équipe et son leader. Il peut varier dans le temps.
 
-### 5.8 Composer avec nos différences 
+### 5.8 Exemple : gestion de projet
 
-#### Raison d’être 
+#### Roles chantiers Internes
+
+*Chaque rôle délivre sa raison d’être et assure sa cohérence interne*
+
+- Les meilleures solutions opérationnelles sont trouvées et mises en œuvre
+- Décisions de terrain
+- Coordination des membres affectés au rôle et des opérations du chantier
+- Escalade en gouvernance des décisions et informations qui le nécessitent
+
+#### Rôles pilotage de chantiers internes
+
+*Les choix au sein du projet sont cohérents entre eux, alignés avec les objectifs politiques et avec le pilotage de projet*
+
+- Décisions au niveau des rôles concernés
+- Contractualise avec chaque chantier du projet
+- Arbitrages et priorisation entre besoins/propositions des chantiers
+- Cohérences d’ensemble
+- Escalade au rôle pilotage des décisions et informations qui le concernent
+
+#### Rôle pilotage du projet
+
+*Le projet est mené et livré, aligné avec la stratégie transmise par le cercle*
+
+- Garant de la raison d’être et de la gouvernance du projet
+- Pilote : assure livrables, coûts, délais, en alignement à la stratégie
+- Coordonne l’ensemble des rôles du projet
+- Regard critique sur le projet
+- Participe à la gouvernance
+- Représente le projet au sein du cercle
+
+#### Cercle
+
+*Le projet est soutenu, rendu possible, et cohérent avec l’ensemble des activités du cercle*
+
+- La raison d’être du projet est définie
+- Les décisions sont prises, par des rôles ou par le cercle
+- Arbitrages et priorisation entre besoins/propositions du projet et le reste du cercle
+- Relai des décisions prises dans les autres cercles concernés
+- Cohérences d’ensemble avec le projet politique du cercle
+
+*Une même personne peut tenir plusieurs rôles, en particulier les deux rôles pilotage pour des projet à taille humaine*
+
+### 5.9 Composer avec nos différences
+
+#### Raison d’être
 
 Découvrir les modes de fonctionnement étonnamment différents d’un collègue à l’autre.
 
-Apprendre à découvrir ceux des autres pour mieux travailler avec eux.
-
-Savoir expliquer son propre fonctionnement à nos collègues. 
+Apprendre à découvrir ceux des autres pour mieux travailler avec eux. Savoir expliquer son propre fonctionnement à nos collègues.
 
 #### Limite
 
 Une fois n’est pas coutume, pour cet élément nous ne connaissons pas d’autre moyen que de travailler avec un accompagnement extérieur. L’intervenant vient avec sa méthode et son expertise de la mise en œuvre.
 
-S’agissant de décrire les différentes modalités humaines, il nous paraît précieux de se doter de cette aide.
+S’agissant de décrire les différentes modalités humaines, il nous parait précieux de se doter de cette aide.
 
-#### Approche 
+#### Approche
 
-Nous pensons que l’humain est riche de ses comportements et talents, de sa singularité. Les connaître permet de répondre aux besoins de l’équipe et de l'organisme de manière appropriée et efficace.
+Nous pensons que l’humain est riche de ses comportements et talents, de sa singularité. Les connaître permet de répondre aux besoins de l’équipe et de l’organisme de manière appropriée et efficace.
 
-Pour ce faire, une multitude d’outils existent. Nous privilégions les approches « positives » et « bienveillantes » qui permettent de nous faire apparaître tel que nous sommes, de révéler nos talents et de rechercher les voies nécessaires pour composer ensemble avec nos différences (telles des opportunités d’enrichissement).
+Pour ce faire, une multitude d’outils existent. Nous privilégions les approches « positives » et « bienveillantes » qui permettent de nous faire apparaître tel que nous sommes, de révéler nos talents et de rechercher les voies nécessaires pour composer ensemble avec nos différences (telles des opportunités d’enrichissement).
 
-#### Exemples    
+#### Exemples
 
 Nous pensons par exemple au MBTI, au DISC, à Process Com, à Com Color, à Ennéagramme, etc.
 
@@ -2227,112 +2376,88 @@ Par ailleurs, Will Schutz a développé une approche centrée sur la compatibili
 
 Plus d’infos [ici](http://elementhumain-france.fr/liste-des-praticiens-cycle-element-humain/)
 
-### 5.9 Trollisme et antidotes
+### 5.10 Repères pendant le changement
 
-#### Intention 
-Observer le fonctionnement humain de trollisme et savoir agir sereinement dans un collectif sans laisser mettre en danger le projet ou les relations en profondeur. Le but n’est pas d’interdire le trollisme qui est une caractéristique humaine, mais de savoir le stopper quand il entraine des conséquences non souhaitables. 
+#### Repères du schéma
 
-#### Trollisme
-Le trollisme est un comportement humain captant l’attention par des comportements ou par l’expression et la création de ressentis négatifs qui créent une polémique au profit de ses préférences, aux dépens de l’équilibre du collectif et des saines discussions. Il vise à conquérir les cœurs avant de conquérir les accords. 
-
-Le trollisme peut-être involontaire ou conscient, sans conséquence ou dangereux, ponctuel ou habituel.
-
-Selon ses conséquences sur le projet du collectif ou sur les membres, il sera nécessaire de limiter son impact et de privilégier les conditions de la coopération. 
-
-#### Antidote collectif 
-L’antidote le plus efficace est un collectif compréhensif et aidant, capable de reconnaitre une forte émotion ou un comportement déstabilisant et de proposer son aide sans se coller à l’émotion, c’est-à-dire sans considérer les affirmations trolls comme des vérités. Concrètement, l’aide proposée peut prendre une forme du style de : « Je vois que tu es touché·e, nous pouvons en parler. Puis : va au bout, tu as une tension, parles en, fait une demande, vois la réponse. Je peux t’aider pour construire une demande si tu veux ».
-
-#### Antidote personnel 
-L’antidote personnel consiste à se laisser guider par l’intention de restaurer la coopération. Dans un premier temps,
-  - prendre du recul sur ses certitudes de l’instant en nettoyant ses prêts d’intention, en relativisant ses interprétations et jugements et en en cessant ses tentatives de contrainte puis
-  - exprimer son point de vue en séparant son vécu intérieur et ses enjeux personnels des faits observables et des conséquences sur la relation ou sur l’activité pour aboutir à une demande concrète faite à une personne ou à un rôle.
- 
-Un prêt d’intention est quand on croit deviner la motivation de l’autre, par exemple en l’accusant de chercher à nuire
-Une interprétation ou un jugement sont quand on confond la réalité avec notre perception en déformant les faits ou leurs conséquences, en portant des jugements de valeur sur les personnes.
-
-Une tentative de contrainte est quand on cherche à imposer aux autres notre préférence, à les forcer ou à les empêcher de faire quelque chose, par exemple avec du chantage affectif. 
-
-### 5.10 Changement
+- Energie et adhésion à l’idée
+- Idée pour un meilleur fonctionnement
+- Enthousiasme
+- 1ers essais
+- Colère
+- Peurs, rejet
+- Déceptions
+- Expérimentations
+- Apprentissages
+- Maîtrise
+- Ajustements
+- Nouvelle idée
+- Contact avec la réalité
 
 #### Intention
 
-Donner des repères sur les étapes que traversent souvent les équipes quand des changements apparaissent avec une focale « évolution vers une gouvernance de type démarche gouvernance cellulaire ».
+Donner des repères sur les étapes que traversent souvent les équipes quand des changements apparaissent avec une focale « évolution vers une gouvernance de type cellulaire ».
 
-#### Etapes de changement 
+#### Etapes de changement
 
 Il ne s’agit pas ici de vérités mais de ce que nous avons souvent observé et qui a été abondamment documenté.
 
 Cette liste sert de repère, l’ordre peut être différent, des séquences peuvent ne pas apparaître dans une équipe.
 
-1.  Enthousiasme : l’équipe voit les difficultés quotidiennes que la nouvelle façon de faire permet de dépasser.
-2.  Premiers essais : l’épreuve du réel.
+1. Enthousiasme : l’équipe voit les difficultés quotidiennes que la nouvelle façon de faire permet de dépasser.
+2. Premiers essais : l’épreuve du réel.
+3. Colère : la nouvelle façon de faire présente aussi des inconvénients qui peuvent être difficiles.
+4. Peur : va-t-on pouvoir continuer à choisir comment nous voulons procéder ?
+5. Déception : la nouvelle façon de faire ne répond pas à toutes les frustrations, des illusions tombent.
 
-3.  Colère : la nouvelle façon de faire présente aussi des inconvénients qui peuvent être difficiles.
-4.  Peur : va-t-on pouvoir continuer à choisir comment nous voulons procéder ? 
-5.  Déception : la nouvelle façon de faire ne répond pas à toutes les frustrations, des illusions tombent.
+*« 3, 4 et 5 » correspondent à un point bas dans la dynamique de changement pendant lequel il peut être approprié de se rappeler pourquoi ce changement va être utile à l'équipe et quelle est la réalité de la méthode choisie (ce stade est facilement porteur d’un effet fantasme).*
 
-*« 3, 4 et 5 » correspondent à un point bas dans la dynamique de changement pendant lequel il peut être approprié de se rappeler pourquoi ce changement va être utile à l'équipe et quelle est la réalité de la méthode choisie (ce stade est facilement porteur d’un effet fantasme).*
-
-6.  Expérimentation : le niveau de compétence sur la nouvelle façon de faire augmente, la sérénité revient.
-7.  Maîtrise : le collectif sait se servir de la nouvelle façon de faire, bénéficie des atouts, évite les points faibles, utilise les marges de manœuvre habilement.
-
-8.  Désir : une tension vers quelque chose de mieux apparaît, un nouveau changement est en cours, etc.
+6. Expérimentation : le niveau de compétence sur la nouvelle façon de faire augmente, la sérénité revient.
+7. Maîtrise : le collectif sait se servir de la nouvelle façon de faire, bénéficie des atouts, évite les points faibles, utilise les marges de manœuvre habilement.
+8. Désir : une tension vers quelque chose de mieux apparaît, un nouveau changement est en cours, etc.
 
 ### 5.11 Accompagnement extérieur
 
-### Technicité 
+#### Technicité
 
-Un accompagnement extérieur par un spécialiste de la démarche gouvernance Cellulaire peut être utile pour permettre une montée en compétence rapide des équipes impliquées. 
-Il n’est pas indispensable. 
+Un accompagnement extérieur par un spécialiste de la démarche gouvernance Cellulaire peut être utile pour permettre une montée en compétence rapide des équipes impliquées.
+
+Il n’est pas indispensable.
+
 A chaque équipe d’expérimenter et de décider si une aide serait utile pour progresser plus facilement et plus rapidement.
 
-### Changement culturel
+#### Changement culturel
 
 Le changement culturel est très facile à comprendre intellectuellement, beaucoup plus délicat à mettre en œuvre pour chacun de nous.
 
-Adopter une posture professionnelle (inclusive, disciplinée et ouverte) nécessite le temps de désapprendre ses habitudes pour en adopter d’autres. 
-Ce changement est sans doute le plus délicat à mener. 
-Il n’est pas impératif d’être accompagné pour le vivre, mais cela peut rendre les choses plus fluides et efficaces. 
-Le moment le plus délicat nous semble apparaître lorsque les premières équipes s’essaient à la pratique de la démarcheg gouvernance Cellulaire.
-Les équipes suivantes bénéficieront d’interlocuteurs internes ayant éprouvé la méthode dans leur vécu qui pourront apporter leur éclairage.
+Adopter une posture professionnelle (inclusive, disciplinée et ouverte) nécessite le temps de désapprendre ses habitudes pour en adopter d’autres. Ce changement est sans doute le plus délicat à mener. Il n’est pas impératif d’être accompagné pour le vivre, mais cela peut rendre les choses plus fluides et efficaces. Le moment le plus délicat nous semble apparaître lorsque les premières équipes s’essaient à la pratique de la démarche gouvernance Cellulaire. Les équipes suivantes bénéficieront d’interlocuteurs internes ayant éprouvé la méthode dans leur vécu qui pourront apporter leur éclairage.
 
 ### 5.12 Numérique
 
-#### Raison d’être 
+#### Raison d’être
 
 La démarche gouvernance cellulaire est rendue beaucoup plus facile grâce aux outils numériques offrant une possibilité de traçabilité simple, en temps réel et accessible.
 
-#### Exemple 
+#### Exemple
 
-Open my organisation (Suisse) offre une solution libre à votre disposition que nous recommandons : 
+Open my organisation (Suisse) offre une solution libre à votre disposition que nous recommandons : [https://openmyorganization.org/](https://openmyorganization.org/).
 
-https://openmyorganization.org/ 
+Vous pouvez visionner l’organisation de l’équipe gouvernance cellulaire par ce lien : [https://openmyorganization.org/org/GC](https://openmyorganization.org/org/GC).
 
-Vous pouvez visionner l’organisation de l’équipe gouvernance cellulaire par ce lien :
-
-https://openmyorganization.org/org/GC
-
-Des outils plus puissants payants permettent de continuer l'aventure ensuite 
-
-Un tableau trello préconstruit propose une autre solution à recopier avec ce lien :
-
-https://trello.com/b/002WfWqn
+Un tableau trello préconstruit propose une autre solution à recopier avec ce lien : [https://trello.com/b/002WfWqn](https://trello.com/b/002WfWqn).
 
 Des outils payants existent également, les plus connus sont Glassfrog (USA) et holaspirit (France) :
 
-https://www.glassfrog.com/,
+- [https://www.glassfrog.com/](https://www.glassfrog.com/)
+- [https://www.holaspirit.com/](https://www.holaspirit.com/)
 
-https://www.holaspirit.com.
+### 5.13 Elément magique
 
+#### Raison d’être
 
-### 5.13 Elément magique 
+Répondre au besoin de votre cercle
 
-#### Raison d’être : 
-
-Répondre au besoin de votre cercle 
-
-A vous de jouer !  
-
+A vous de jouer !
 ## 6  CONSTITUTION : Bibliographie et glossaire 
 
 #### 6.1  Bibliographie et références
