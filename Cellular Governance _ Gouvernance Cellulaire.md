@@ -2576,39 +2576,10 @@ Notre méthodologie avec une personne source (Jeanluc Christin, auteur principal
 
 Le droit français impose de nommer un auteur avant de mettre le contenu en licence libre, ce à quoi nous consentons même si notre visée est que l’œuvre vive par elle-même.
 
-### 7.2 Contributeurs
+### 7.2 Contributeur·ices
 
-#### Equipe gouvernance cellulaire
+Différents contributeurs et contributrice ont participé à ce document. Voici la liste avec la version entre parentaise (V3.5) pour celle-ci. Les clients accompagnés et les utilisateurs ont également apporté des réflexions précieuses qui ont permis ces améliorations successives.
 
-Depuis septembre 2019, une équipe est active pour tester, améliorer, transmettre et faire connaitre la méthode. L’équipe est aujourd’hui organisée en 5 cercles.
-
-#### cercle laboratoire
-
-*Apporter à une communauté de praticiens-chercheurs des ressources pour expérimenter en sécurité la gouvernance cellulaire, dans son sens et ses processus.*
-
-Olivier Daniel Thomas, Jean-Christophe Ciceron, Christophe Hérault, Anne Hervé-Minvielle, Stéphanie De Susanne, Georges Comby, David Drayer (rôle lead).
-
-#### cercle rayonnement
-
-*Inspirer et enchanter le monde de l'organisme et ses acteurs par la plateforme d'expression et d'animation de la communauté gouvernance cellulaire.*
-
-Marion Rigaux, David Drayer, Georges Comby, Olivier Soudieux, Nicolas Begel (rôle lead).
-
-#### cercle sève : le cercle qui prend soin de la vie du collectif
-
-*Avec l'énergie du vivant, soutenir le collectif dans son déploiement et prendre soin des individus dans leur capacité à œuvrer en son sein.*
-
-Juliette Le Roy, Laurent Favia, Nicolas Begel, Mathilda Gentil, Jean-Christophe Ciceron (rôle lead).
-
-#### cercle ancrage
-
-*A travers la connaissance précise de la démarche gouvernance cellulaire et de ses évolutions, stimuler la vie organique du collectif.*
-
-Christophe Hérault, David Drayer, Jean-Christophe Ciceron, Nicolas Begel (cercle sans rôle lead).
-
-#### Relecture
-
-Damien Richard
-
+Nicolas Begel, Ineco-Transitions (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0, V2.1), Sylvie Chapel, Co’effy (V3.5), Rose Christin, Co’effy (V3.5, 3.4, V3.3, V3.2, V3.1, V3.0, V2.1, V2, V1.2), Jean-Christophe Ciceron (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0), Georges Comby (V3.5, V3.4, V3.3), Maylis De Almeida, L’incongrue (V3.5), David Drayer, Instant Z (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0), Christophe Hérault, Co’effy (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0), Nathalie Jeauffroy, Co’effy (V3.5), Yasmine Kraan, Co’effy (V3.5), Ariane Thiran-Guibert, Management-Humain-Durable (V3.5), Benoît Thiran-Guibert, Management-Humain-Durable (V3.5), Olivier Daniel Thomas, ARaymond (V3.4, V3.3, V3.2, V3.1, V3.0, V2.1), Stéphanie De Susanne (V3.4, V3.3), Laurent Favia (V3.4, V3.3, V3.2, V3.1, V3.0), Mathilda Gentil (V3.4), Anne Hervé-Minvielle (V3.4), Juliette Le Roy (V3.4, V3.3, V3.2, V3.1, V3.0), Damien Richard, INSEEC (V3.4, V3.3, V2.1), Marion Rigaux (V3.4, V3.3, V3.2, V3.1), Olivier Soudieux (V3.4), Virginie Angove (V3.2, V3.1, V3.0, V2.1), Yann Crespel, DlmB (V3.2, V3.1, V3.0, V2.1), Camille Lambert, Université Du Nous (V3.2), Jerome Michelet (V3.2, V3.1), Thierry Perrier, Sagarana (V3.2, V3.1, V3.0, V2.1), Candice Sottas (V3.2), Yvan Schallenberger, Instant Z (V3.1, V3.0), Yves Christol (V3.0), Juliette Mouy, Instant Z (V3.0), Corinne Vialle (V3.0), Yann Bresson, Orange Campus (V2.1), Frédéric Castoldi, CdG 38 (V2.1), Gilles Christin, le Habert du Pain (V2.1), Philippe Clément, Stratégial (V2.1), Guillaume Dorvaux, Université Du Nous (V2.1), Colin Dujardin (V2.1), Béatrice Francou, Be&Do (V2.1), Elisabeth Georges, DIS Développement (V2.1), Philippe Kuhn, Euroasis (V2.1), Philippe Le Van, Kibatic (V2.1), Thierry Malo (V2.1), Laurent Marseault (V2.1), Lydia Pizzoglio, Université Du Nous (V2.1)
 #### Relecture
 Damien Richard
