@@ -89,14 +89,14 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 
 1. Valeurs du collectif
 2. Création raison d’être
-3. Feedback
-4. Pilotage de soi
-5. Variantes décisions collectives
-6. Curseur managérial ( que fait le rôle pilotage de votre cercle ?)
-7. Niveaux d’autonomie
-8. Exemple : gestion de projet
-9. Repères pendant le changement
-10. Composer avec nos différences
+3. Composer avec nos différences
+4. Feedback
+5. Pilotage de soi
+6. Variantes décisions collectives
+7. Curseur managérial ( que fait le rôle pilotage de votre cercle ?)
+8. Niveaux d’autonomie
+9. Exemple : gestion de projet
+10. Repères pendant le changement
 11. Accompagnement extérieur
 12. Numérique
 13. Elément magique
@@ -110,7 +110,7 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 
 1. Licence CCbySA
 2. Contributeur·ices
-
+   
 # 1 Introduction
 
 ### 1.1 Présentation de ce document
