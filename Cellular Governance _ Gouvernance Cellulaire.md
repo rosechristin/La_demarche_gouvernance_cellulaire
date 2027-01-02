@@ -42,7 +42,7 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 1. Raison d’être
 2. Actualisation de la raison d’être
 3. Temps de décision éthique
-4. Ralage et antidotes
+4. Râlage et antidotes
 5. Régulation « marcher-parler »
 6. Roue du changement de regard
 7. Rétrospective relationnelle
