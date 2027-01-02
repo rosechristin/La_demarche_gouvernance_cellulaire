@@ -10,9 +10,10 @@ La démarche Gouvernance Cellulaire est définie dans ce document et déposée e
 
 Marque, logos et ce document sont en accès libre. Vous devez simplement inclure un lien vers https://gouvernancecellulaire.org/ quand vous l’utilisez.
 
-# Table des matières 
+# Table des matières
 
 ### 1 Introduction
+
 1. Présentation de ce document
 2. La démarche gouvernance cellulaire
 3. Philosophie
@@ -20,81 +21,95 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 5. Raison d’être de la démarche gouvernance cellulaire
 
 ### 2 Les principes fondamentaux
+
 1. L’efficacité-humaniste & son autodiagnostic
-2. L’estime de soi
-3. Principe de choix - souveraineté
-4. Culture essai-apprentissage
-5. Responsabilité de tension
-6. Non violence active 
-7. Responsabilités de membre gouvernant
-8. Réciprocité
-9. Souveraineté et lien
-10. Distinction humain / rôle
-11. Egrégore
-12. Contentement
-13. Frustration
+2. Culture agir-apprendre
+3. Principe de liberté personnelle
+4. Souveraineté et lien
+5. Frustration
+6. Contentement
+7. Egrégore & lancement d’équipe
+8. L’estime de soi
+9. Distinction personne / rôle
+10. Assertivité radicale
+11. Responsabilité de tension
+12. Responsabilités de membre
+13. Réciprocité
 
 ### 3 Constitution repère
+
 0. Vision globale
 1. Raison d’être
 2. Actualisation de la raison d’être
 3. Temps de décision éthique
-4. Rétrospective et re-décision, orientations prioritaires
-5. Rétrospective relationnelle
-6. Régulation « marcher-parler »
-7. Exigence de solidarité
-8. Création de rituel
-9. Temps d’opération (processus de triage)
-10. Décision collective (processus de gestion par consentement)
-11. Temps de réorganisation
-12. Election sans candidat
-13. Rôle et cercle
-14. Rôle lead
-15. Rôle facilitation
-16. Rôle mémoire
-17. Rôle représentation
-18. Séparation
-19. Création de sa constitution 
+4. Ralage et antidotes
+5. Régulation « marcher-parler »
+6. Roue du changement de regard
+7. Rétrospective relationnelle
+8. Rétrospective et re-décisions, priorités
+9. Exigence de solidarité
+10. Les réunions et leurs rituels
+11. Circuit des demandes (processus de triage)
+12. Décision collective (processus de gestion par consentement)
+13. Temps de réorganisation
+14. Election sans candidat
+15. Rôle et cercle
+16. Rôle lead
+17. Rôle mémoire
+18. Rôle facilitation
+19. Rôle représentation
+20. Séparation
+21. Créer sa constitution
+22. Réunion et activités métiers
 
 ### 4 Eléments optionnels (pour enrichir votre constitution)
-0. Contrat de liberté d’agir & signature constitution
+
+0. Eléments optionnels
 1. Palabre
-2. Roue du changement de regard
-3. Régulation CNV
-4. Déblocage 180°
-5. Fusion d’équipes
-6. Droit de recours
+2. Charte relationnelle
+3. Auto-défense verbale
+4. TI-DESC
+5. Régulation CNV
+6. Déblocage 180°
 7. Consolidation par concordance
-8. Décision hors réunion*
-9. Rôle prendre soin
-10. Rôle source
-11. Rôle urgentiste
-12. Rôle ami renfort
-13. Rôle protection
-14. Entretien annuel
-15. Légèreté-simplicité 
+8. Décision hors réunion
+9. Cadrage dans un rôle
+10. Rôle prendre soin
+11. Rôle source
+12. Rôle protection
+13. Rôle ami renfort
+14. Rôle urgentiste
+15. Contrat de liberté d’agir & signature constitution
+16. Entretien annuel
+17. Droit de recours
+18. Légèreté-simplicité
+19. Fusion d’équipes
 
 ### 5 Méthodes (Pour concevoir et utiliser votre gouvernance)
-1. Pilotage de soi
+
+1. Valeurs du collectif
 2. Création raison d’être
-3. Valeurs du collectif
-4. Feedback
+3. Feedback
+4. Pilotage de soi
 5. Variantes décisions collectives
 6. Curseur managérial ( que fait le rôle pilotage de votre cercle ?)
 7. Niveaux d’autonomie
-8. Composer avec nos différences
-9. Trollisme et antidotes
-10. Accompagnement extérieur
-11. Numérique
-12. Elément magique 
+8. Exemple : gestion de projet
+9. Repères pendant le changement
+10. Composer avec nos différences
+11. Accompagnement extérieur
+12. Numérique
+13. Elément magique
 
 ### 6 Bibliographie et glossaire
-1. Bibliographie
+
+1. Bibliographie et références
 2. Glossaire
 
 ### 7 Licence et contributeur.ices
-1. Licence
-2. Contributeur.ices
+
+1. Licence CCbySA
+2. Contributeur·ices
 
 # 1 Introduction
 
