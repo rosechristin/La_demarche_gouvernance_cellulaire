@@ -927,8 +927,7 @@ Les alternatives peuvent être :
 
 Au-delà de cette posture d’exigence de solidarité, un organisme doit être capable de se protéger des membres qui n’arrivent pas à se recadrer pour respecter les processus et les règles communes. A minima, ceux-ci doivent finir par être écartés de la gouvernance. Le rôle protection peut être mis en place pour cela. Plus de réflexions [ici](https://youtu.be/8T7aMMD4mu8).
 
-### 3.10 Création de rituels
-
+### 3.10 Les réunions et leurs rituels
 
 #### Créer le rituel d’une réunion
 
