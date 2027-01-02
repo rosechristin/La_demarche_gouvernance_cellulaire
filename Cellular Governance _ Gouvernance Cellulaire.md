@@ -2069,7 +2069,35 @@ Nous avons entendu cette pratique géniale qui consiste à s’engager auprès d
 
 Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-### 5.3 Feedback
+### 5.3 Composer avec nos différences
+
+#### Raison d’être
+
+Découvrir les modes de fonctionnement étonnamment différents d’un collègue à l’autre.
+
+Apprendre à découvrir ceux des autres pour mieux travailler avec eux. Savoir expliquer son propre fonctionnement à nos collègues.
+
+#### Limite
+
+Une fois n’est pas coutume, pour cet élément nous ne connaissons pas d’autre moyen que de travailler avec un accompagnement extérieur. L’intervenant vient avec sa méthode et son expertise de la mise en œuvre.
+
+S’agissant de décrire les différentes modalités humaines, il nous parait précieux de se doter de cette aide.
+
+#### Approche
+
+Nous pensons que l’humain est riche de ses comportements et talents, de sa singularité. Les connaître permet de répondre aux besoins de l’équipe et de l’organisme de manière appropriée et efficace.
+
+Pour ce faire, une multitude d’outils existent. Nous privilégions les approches « positives » et « bienveillantes » qui permettent de nous faire apparaître tel que nous sommes, de révéler nos talents et de rechercher les voies nécessaires pour composer ensemble avec nos différences (telles des opportunités d’enrichissement).
+
+#### Exemples
+
+Nous pensons par exemple au MBTI, au DISC, à Process Com, à Com Color, à Ennéagramme, etc.
+
+Par ailleurs, Will Schutz a développé une approche centrée sur la compatibilité des équipes qui permet aux membres de s’autoévaluer et d’identifier leurs besoins de changement pour aller au plus proche de leur idéal. Elle s’adresse à des équipes peu nombreuses.
+
+Plus d’infos [ici](http://elementhumain-france.fr/liste-des-praticiens-cycle-element-humain/)
+
+### 5.4 Feedback
 
 #### Raison d’être
 
@@ -2101,7 +2129,7 @@ Il importe de ne pas forcer le receveur : lui demander s’il est d’accord pou
 
 Il est bénéfique de considérer ses propres besoins : demander un feedback, s’en donner à soi-même.
 
-### 5.4 Pilotage de soi
+### 5.5 Pilotage de soi
 
 #### Raison d’être
 
@@ -2138,7 +2166,7 @@ Décision : maintenant que tu as clarifié cela, que choisis-tu de faire par rap
 
 Chacun nomme en une fois comment il a vécu ce temps du point de vue de l'utilité, du lien humain et de ses valeurs.
 
-### 5.5 Variantes décisions collectives
+### 5.6 Variantes décisions collectives
 
 #### Variante « simplicité »
 
@@ -2188,7 +2216,7 @@ La situation et une proposition sont expliquées. Chacun se questionne : Dois-je
 5. Intégration des objections
    - Quel est le danger concrètement ? Enrichissement en intelligence collective jusqu’à résolution
 
-### 5.6 Curseur managérial : que fait le rôle pilotage de votre cercle ?
+### 5.7 Curseur managérial : que fait le rôle pilotage de votre cercle ?
 
 #### Schéma : rôle lead, manager pyramidal et équipe
 
@@ -2256,7 +2284,7 @@ Toutes les redevabilités peuvent être attribuées à l’équipe plutôt qu’
 
 Ces réglages peuvent évoluer dans le temps.
 
-### 5.7 Niveaux d’autonomie
+### 5.8 Niveaux d’autonomie
 
 #### Tableau des niveaux d’autonomie
 
@@ -2319,7 +2347,7 @@ Quand l’acteur assume la liberté de réfléchir, décider, agir (ou laisser a
 
 Le niveau d’autonomie idéal est celui choisi par l’équipe et son leader. Il peut varier dans le temps.
 
-### 5.8 Exemple : gestion de projet
+### 5.9 Exemple : gestion de projet
 
 #### Roles chantiers Internes
 
@@ -2363,7 +2391,7 @@ Le niveau d’autonomie idéal est celui choisi par l’équipe et son leader. I
 
 *Une même personne peut tenir plusieurs rôles, en particulier les deux rôles pilotage pour des projet à taille humaine*
 
-### 5.9 Repères pendant le changement
+### 5.10 Repères pendant le changement
 
 #### Repères du schéma
 
@@ -2402,34 +2430,6 @@ Cette liste sert de repère, l’ordre peut être différent, des séquences peu
 6. Expérimentation : le niveau de compétence sur la nouvelle façon de faire augmente, la sérénité revient.
 7. Maîtrise : le collectif sait se servir de la nouvelle façon de faire, bénéficie des atouts, évite les points faibles, utilise les marges de manœuvre habilement.
 8. Désir : une tension vers quelque chose de mieux apparaît, un nouveau changement est en cours, etc.
-
-### 5.10 Composer avec nos différences
-
-#### Raison d’être
-
-Découvrir les modes de fonctionnement étonnamment différents d’un collègue à l’autre.
-
-Apprendre à découvrir ceux des autres pour mieux travailler avec eux. Savoir expliquer son propre fonctionnement à nos collègues.
-
-#### Limite
-
-Une fois n’est pas coutume, pour cet élément nous ne connaissons pas d’autre moyen que de travailler avec un accompagnement extérieur. L’intervenant vient avec sa méthode et son expertise de la mise en œuvre.
-
-S’agissant de décrire les différentes modalités humaines, il nous parait précieux de se doter de cette aide.
-
-#### Approche
-
-Nous pensons que l’humain est riche de ses comportements et talents, de sa singularité. Les connaître permet de répondre aux besoins de l’équipe et de l’organisme de manière appropriée et efficace.
-
-Pour ce faire, une multitude d’outils existent. Nous privilégions les approches « positives » et « bienveillantes » qui permettent de nous faire apparaître tel que nous sommes, de révéler nos talents et de rechercher les voies nécessaires pour composer ensemble avec nos différences (telles des opportunités d’enrichissement).
-
-#### Exemples
-
-Nous pensons par exemple au MBTI, au DISC, à Process Com, à Com Color, à Ennéagramme, etc.
-
-Par ailleurs, Will Schutz a développé une approche centrée sur la compatibilité des équipes qui permet aux membres de s’autoévaluer et d’identifier leurs besoins de changement pour aller au plus proche de leur idéal. Elle s’adresse à des équipes peu nombreuses.
-
-Plus d’infos [ici](http://elementhumain-france.fr/liste-des-praticiens-cycle-element-humain/)
 
 ### 5.11 Accompagnement extérieur
 
