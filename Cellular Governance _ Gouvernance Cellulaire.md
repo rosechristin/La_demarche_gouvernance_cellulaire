@@ -95,8 +95,8 @@ Marque, logos et ce document sont en accès libre. Vous devez simplement inclure
 6. Curseur managérial ( que fait le rôle pilotage de votre cercle ?)
 7. Niveaux d’autonomie
 8. Exemple : gestion de projet
-9. Repères pendant le changement
-10. Composer avec nos différences
+9. Composer avec nos différences
+10. Repères pendant le changement
 11. Accompagnement extérieur
 12. Numérique
 13. Elément magique
@@ -2363,35 +2363,7 @@ Le niveau d’autonomie idéal est celui choisi par l’équipe et son leader. I
 
 *Une même personne peut tenir plusieurs rôles, en particulier les deux rôles pilotage pour des projet à taille humaine*
 
-### 5.9 Composer avec nos différences
-
-#### Raison d’être
-
-Découvrir les modes de fonctionnement étonnamment différents d’un collègue à l’autre.
-
-Apprendre à découvrir ceux des autres pour mieux travailler avec eux. Savoir expliquer son propre fonctionnement à nos collègues.
-
-#### Limite
-
-Une fois n’est pas coutume, pour cet élément nous ne connaissons pas d’autre moyen que de travailler avec un accompagnement extérieur. L’intervenant vient avec sa méthode et son expertise de la mise en œuvre.
-
-S’agissant de décrire les différentes modalités humaines, il nous parait précieux de se doter de cette aide.
-
-#### Approche
-
-Nous pensons que l’humain est riche de ses comportements et talents, de sa singularité. Les connaître permet de répondre aux besoins de l’équipe et de l’organisme de manière appropriée et efficace.
-
-Pour ce faire, une multitude d’outils existent. Nous privilégions les approches « positives » et « bienveillantes » qui permettent de nous faire apparaître tel que nous sommes, de révéler nos talents et de rechercher les voies nécessaires pour composer ensemble avec nos différences (telles des opportunités d’enrichissement).
-
-#### Exemples
-
-Nous pensons par exemple au MBTI, au DISC, à Process Com, à Com Color, à Ennéagramme, etc.
-
-Par ailleurs, Will Schutz a développé une approche centrée sur la compatibilité des équipes qui permet aux membres de s’autoévaluer et d’identifier leurs besoins de changement pour aller au plus proche de leur idéal. Elle s’adresse à des équipes peu nombreuses.
-
-Plus d’infos [ici](http://elementhumain-france.fr/liste-des-praticiens-cycle-element-humain/)
-
-### 5.10 Repères pendant le changement
+### 5.9 Repères pendant le changement
 
 #### Repères du schéma
 
@@ -2430,6 +2402,34 @@ Cette liste sert de repère, l’ordre peut être différent, des séquences peu
 6. Expérimentation : le niveau de compétence sur la nouvelle façon de faire augmente, la sérénité revient.
 7. Maîtrise : le collectif sait se servir de la nouvelle façon de faire, bénéficie des atouts, évite les points faibles, utilise les marges de manœuvre habilement.
 8. Désir : une tension vers quelque chose de mieux apparaît, un nouveau changement est en cours, etc.
+
+### 5.10 Composer avec nos différences
+
+#### Raison d’être
+
+Découvrir les modes de fonctionnement étonnamment différents d’un collègue à l’autre.
+
+Apprendre à découvrir ceux des autres pour mieux travailler avec eux. Savoir expliquer son propre fonctionnement à nos collègues.
+
+#### Limite
+
+Une fois n’est pas coutume, pour cet élément nous ne connaissons pas d’autre moyen que de travailler avec un accompagnement extérieur. L’intervenant vient avec sa méthode et son expertise de la mise en œuvre.
+
+S’agissant de décrire les différentes modalités humaines, il nous parait précieux de se doter de cette aide.
+
+#### Approche
+
+Nous pensons que l’humain est riche de ses comportements et talents, de sa singularité. Les connaître permet de répondre aux besoins de l’équipe et de l’organisme de manière appropriée et efficace.
+
+Pour ce faire, une multitude d’outils existent. Nous privilégions les approches « positives » et « bienveillantes » qui permettent de nous faire apparaître tel que nous sommes, de révéler nos talents et de rechercher les voies nécessaires pour composer ensemble avec nos différences (telles des opportunités d’enrichissement).
+
+#### Exemples
+
+Nous pensons par exemple au MBTI, au DISC, à Process Com, à Com Color, à Ennéagramme, etc.
+
+Par ailleurs, Will Schutz a développé une approche centrée sur la compatibilité des équipes qui permet aux membres de s’autoévaluer et d’identifier leurs besoins de changement pour aller au plus proche de leur idéal. Elle s’adresse à des équipes peu nombreuses.
+
+Plus d’infos [ici](http://elementhumain-france.fr/liste-des-praticiens-cycle-element-humain/)
 
 ### 5.11 Accompagnement extérieur
 
@@ -2596,5 +2596,3 @@ Le droit français impose de nommer un auteur avant de mettre le contenu en lice
 Différents contributeurs et contributrice ont participé à ce document. Voici la liste avec la version entre parentaise (V3.5) pour celle-ci. Les clients accompagnés et les utilisateurs ont également apporté des réflexions précieuses qui ont permis ces améliorations successives.
 
 Nicolas Begel, Ineco-Transitions (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0, V2.1), Sylvie Chapel, Co’effy (V3.5), Rose Christin, Co’effy (V3.5, 3.4, V3.3, V3.2, V3.1, V3.0, V2.1, V2, V1.2), Jean-Christophe Ciceron (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0), Georges Comby (V3.5, V3.4, V3.3), Maylis De Almeida, L’incongrue (V3.5), David Drayer, Instant Z (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0), Christophe Hérault, Co’effy (V3.5, V3.4, V3.3, V3.2, V3.1, V3.0), Nathalie Jeauffroy, Co’effy (V3.5), Yasmine Kraan, Co’effy (V3.5), Ariane Thiran-Guibert, Management-Humain-Durable (V3.5), Benoît Thiran-Guibert, Management-Humain-Durable (V3.5), Olivier Daniel Thomas, ARaymond (V3.4, V3.3, V3.2, V3.1, V3.0, V2.1), Stéphanie De Susanne (V3.4, V3.3), Laurent Favia (V3.4, V3.3, V3.2, V3.1, V3.0), Mathilda Gentil (V3.4), Anne Hervé-Minvielle (V3.4), Juliette Le Roy (V3.4, V3.3, V3.2, V3.1, V3.0), Damien Richard, INSEEC (V3.4, V3.3, V2.1), Marion Rigaux (V3.4, V3.3, V3.2, V3.1), Olivier Soudieux (V3.4), Virginie Angove (V3.2, V3.1, V3.0, V2.1), Yann Crespel, DlmB (V3.2, V3.1, V3.0, V2.1), Camille Lambert, Université Du Nous (V3.2), Jerome Michelet (V3.2, V3.1), Thierry Perrier, Sagarana (V3.2, V3.1, V3.0, V2.1), Candice Sottas (V3.2), Yvan Schallenberger, Instant Z (V3.1, V3.0), Yves Christol (V3.0), Juliette Mouy, Instant Z (V3.0), Corinne Vialle (V3.0), Yann Bresson, Orange Campus (V2.1), Frédéric Castoldi, CdG 38 (V2.1), Gilles Christin, le Habert du Pain (V2.1), Philippe Clément, Stratégial (V2.1), Guillaume Dorvaux, Université Du Nous (V2.1), Colin Dujardin (V2.1), Béatrice Francou, Be&Do (V2.1), Elisabeth Georges, DIS Développement (V2.1), Philippe Kuhn, Euroasis (V2.1), Philippe Le Van, Kibatic (V2.1), Thierry Malo (V2.1), Laurent Marseault (V2.1), Lydia Pizzoglio, Université Du Nous (V2.1)
-#### Relecture
-Damien Richard
